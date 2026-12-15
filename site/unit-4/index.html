@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Securing Devices · AP Cybersecurity</title>
+  <meta name="description" content="You harden real (lab) computers, see why salted password hashes matter, and read login logs like an analyst. AI is a helper whose findings you test.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-4/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="Securing Devices · AP Cybersecurity">
+  <meta property="og:description" content="You harden real (lab) computers, see why salted password hashes matter, and read login logs like an analyst. AI is a helper whose findings you test.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/" aria-current="page">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow">Unit 4 · January–March (CED: ~23 class periods) · ~30 days</p>
+        <h1>Securing Devices</h1>
+        <p class="lede">You harden real (lab) computers, see why salted password hashes matter, and read login logs like an analyst. AI is a helper whose findings you test.</p>
+      </header>
+      
+    <section class="panel"><div class="panel-bar"><span>You will be able to</span></div><div class="panel-body"><ul>
+      <li>identify device types and malware, explain how device vulnerabilities are exploited, and assess device risk</li><li>explain password hashing and salting, password attacks and authentication factors, and configure login settings</li><li>choose managerial controls, explain anti-malware and updates, and configure a host firewall</li><li>choose and evaluate device detection, and find password-attack indicators in logs</li><li>use AI to suggest rules and read logs, verifying every finding</li></ul></div></section>
+    <section><h2>Labs and project</h2><div class="grid quick">
+      <a class="panel card " href="/unit-4/hashing-demo/"><span class="panel-bar">Lab files</span><span class="card-body"><b>Hashing Demo: Why Passwords Are Stored as Salted Hashes</b></span></a>
+      <a class="panel card accent" href="/unit-4/project/"><span class="panel-bar">Unit project</span><span class="card-body"><b>S4 - Securing Devices</b><span>Choose one of three device security jobs and do it the way a professional would. Hand over the deliverable your case asks for, show your own analysis next to an AI&#39;s, and answer one practice exam question using your case.</span></span></a>
+    </div></section>
+    
+    <section><h2>Vela labs</h2><p class="muted">Hands-on labs on the Vela SOC platform. They open in the Parallax Labs guides.</p><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-11-connected-tractor"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 11: The connected tractor</b><span>Scenario 4A</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-12-lock-the-door"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 12: Lock the door</b><span>Scenario 4B</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-13-read-the-logs"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 13: Read the logs</b><span>Scenario 4C</span></span></a></div></section>
+    <section><h2>Lessons</h2><p class="muted">Open a lesson to see what you will be able to do by the end of it.</p><details class="lesson">
+      <summary><span class="num">4.1</span> Device vulnerabilities and attacks <span class="muted small">4.1 (4.1.A–4.1.D) · 6 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>identify types of computing devices: servers, personal computers, handheld devices, embedded computers, IoT devices (4.1.A)</li>
+<li>identify malware types: viruses, worms, trojans (including RATs), ransomware, spyware, keyloggers, logic bombs, rootkits, fileless malware (4.1.B)</li>
+<li>explain how adversaries exploit device vulnerabilities: unpatched software, weak authentication, missing BIOS/UEFI passwords, autorun, open ports, missing or misconfigured firewalls, no anti-malware (4.1.C)</li>
+<li>assess and document device risk as high, moderate or low, by the device&#39;s criticality and data (4.1.D)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">4.2</span> Authentication <span class="muted small">4.2 (4.2.A–4.2.D) · 7 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>explain why passwords are stored as hashes: fixed-length, repeatable outputs; collision and pre-image resistance; deprecated functions (MD5, SHA-1); and unique random salts (4.2.A)</li>
+<li>explain how password attacks exploit vulnerabilities: online vs. offline attacks, password reuse, spraying, credential stuffing, brute force and dictionary attacks, rainbow tables against unsalted hashes (4.2.B)</li>
+<li>determine the type of authentication used: knowledge, possession, biometric and location factors; MFA as two or more different factors (4.2.C)</li>
+<li>configure login settings to make a device more secure: complexity, minimum length, maximum age (noting that some standards discourage forced periodic changes), history, lockout (4.2.D)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">4.3</span> Protecting devices <span class="muted small">4.3 (4.3.A–4.3.D) · 6 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>identify managerial controls for device security: acceptable use, password and software installation policies (4.3.A)</li>
+<li>explain how anti-malware software makes a device more secure: scheduled scans, signature databases, quarantine and removal (4.3.B)</li>
+<li>explain why keeping the OS and software updated improves security (updates and patches fix known flaws) (4.3.C)</li>
+<li>configure a host-based firewall: ordered rules, inbound and outbound filtering, closing unneeded ports and services (4.3.D)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">4.4</span> Detecting attacks on devices <span class="muted small">4.4 (4.4.A–4.4.D) · 6 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>explain how to detect attacks against devices: system and authentication logs; host-based, file-based and behavior-based indicators of compromise (4.4.A)</li>
+<li>determine detection controls for a device, weighing performance (embedded devices may not run detection), cost (EDR) and criticality (hybrid detection for critical devices) (4.4.B)</li>
+<li>evaluate the impact of a device detection method: speed, false positives, evasion, and device-level detection as the last line (4.4.C)</li>
+<li>identify password-attack indicators in logs: an online attack on one user, logins from unexpected places or times, spraying, credential stuffing; and explain why offline attacks can&#39;t be seen in logs (4.4.D)</li>
+</ul>
+
+    </details></section>
+    <section class="prose"><h2>AI in this unit</h2><table>
+<thead>
+<tr>
+<th>AI type</th>
+<th>Used in</th>
+<th>No-AI alternative</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chat assistant (requirements and made-up excerpts only) or local model</td>
+<td>Lessons 4.3, 4.4; project</td>
+<td>Printed AI output to verify</td>
+</tr>
+</tbody></table>
+</section>
+    <section class="prose"><h2>How this unit is assessed</h2><ul>
+<li><strong>Formative:</strong> exit checks, the configuration verifications, log findings, verification logs.</li>
+<li><strong>Summative:</strong> the scenario project with free-response practice, and the Unit 4 check.</li>
+</ul>
+</section>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

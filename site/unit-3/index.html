@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Securing Networks · AP Cybersecurity</title>
+  <meta name="description" content="You lock down a real network (wireless, segments, firewalls), read the evidence attacks leave behind, and learn how AI helps defenders, including how to set it so it doesn t miss attacks or cry wolf.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-3/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="Securing Networks · AP Cybersecurity">
+  <meta property="og:description" content="You lock down a real network (wireless, segments, firewalls), read the evidence attacks leave behind, and learn how AI helps defenders, including how to set it so it doesn t miss attacks or cry wolf.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/" aria-current="page">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow">Unit 3 · November–January (CED: ~26 class periods) · ~34 days</p>
+        <h1>Securing Networks</h1>
+        <p class="lede">You lock down a real network (wireless, segments, firewalls), read the evidence attacks leave behind, and learn how AI helps defenders, including how to set it so it doesn&#39;t miss attacks or cry wolf.</p>
+      </header>
+      
+    <section class="panel"><div class="panel-bar"><span>You will be able to</span></div><div class="panel-body"><ul>
+      <li>identify network attacks, explain how they exploit vulnerabilities, and assess risk with scanner evidence</li><li>write network policies and configure wireless security</li><li>explain and apply segmentation</li><li>choose, place and configure firewalls with ordered ACLs</li><li>choose and evaluate detection methods, analyze logs and captures for attack indicators, and explain how AI scores threats and why thresholds matter</li><li>use AI to review defenses, verifying every finding</li></ul></div></section>
+    <section><h2>Labs and project</h2><div class="grid quick">
+      <a class="panel card " href="/unit-3/lab-3a/"><span class="panel-bar">Lab 3A</span><span class="card-body"><b>AI Reviews Our Firewall</b></span></a><a class="panel card " href="/unit-3/lab-3b/"><span class="panel-bar">Lab 3B</span><span class="card-body"><b>Set the Threshold: AI Threat Detection</b></span></a><a class="panel card " href="/unit-3/lab-3b-tool/"><span class="panel-bar">Lab files</span><span class="card-body"><b>Lab 3B Tool: Threshold Lab</b></span></a>
+      <a class="panel card accent" href="/unit-3/project/"><span class="panel-bar">Unit project</span><span class="card-body"><b>S3 - Securing a Network</b><span>Choose one of three clients and secure its network. Hand the client a network security design for its case, prove the core of it works in the lab, and show the risks you found with and without AI and the laws and policies your design follows.</span></span></a>
+    </div></section>
+    
+    <section><h2>Vela labs</h2><p class="muted">Hands-on labs on the Vela SOC platform. They open in the Parallax Labs guides.</p><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-06-scan-before-they-do"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 6: Scan before they do</b><span>Scenario 3A</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-07-on-the-path"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 7: On the path</b><span>Scenario Topics</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-08-three-lans-one-hull"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 8: Three LANs, one hull</b><span>Scenario 3C</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-09-two-firewalls"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 9: Two firewalls for the clinic</b><span>Scenario 3A</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-10-shelter-wifi"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 10: Shelter Wi-Fi</b><span>Scenario 3B</span></span></a></div></section>
+    <section><h2>Lessons</h2><p class="muted">Open a lesson to see what you will be able to do by the end of it.</p><details class="lesson">
+      <summary><span class="num">3.1</span> Network vulnerabilities and attacks <span class="muted small">3.1 (3.1.A–3.1.C) · 5 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>identify common network attacks: ARP poisoning and MAC spoofing (on-path), MAC flooding, DNS poisoning, Smurf and DDoS (3.1.A)</li>
+<li>explain how adversaries exploit network vulnerabilities: missing or misconfigured firewalls, compromised devices used to reach others, open data ports, signal leakage, no device or user authentication, rogue access points, weak wireless encryption (3.1.B)</li>
+<li>assess and document network risk, using automated vulnerability scanner reports and how hard each flaw is to exploit (3.1.C)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">3.2</span> Managerial controls and wireless security <span class="muted small">3.2 (3.2.A, 3.2.B) · 4 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>identify managerial controls for network security: router, switch, VPN and wireless policies (centralized authentication, disabling unneeded services, port security and MAC filtering, VPN role limits and strong authentication, EAP authentication and strong AES encryption) (3.2.A)</li>
+<li>configure wireless security features: beacon behavior, limiting signal strength and direction, strong encryption (WPA3 strongest; WEP, WPS and original WPA insecure), MAC filtering and user authentication (3.2.B)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">3.3</span> Segmentation <span class="muted small">3.3 (3.3.A, 3.3.B) · 3 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>identify segmentation techniques: screened subnets (DMZ), subnetting, VLANs (3.3.A)</li>
+<li>explain why segmentation increases security: isolated subnets contain attacks, different segments get different policies, and port security limits addresses per port to prevent MAC flooding (3.3.B)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">3.4</span> Firewalls <span class="muted small">3.4 (3.4.A–3.4.D) · 7 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>identify network firewall types: stateless (header filtering), stateful (connection tracking), next-generation (adds IPS, deep packet inspection, application filtering); hardware or built into another device (3.4.A)</li>
+<li>explain how a firewall uses an ACL: ordered rules, first match wins; each entry has a direction, a criterion and an action (3.4.B)</li>
+<li>determine firewall placement: a firewall per segment with its own security level, and at every entry and exit point to the Internet (3.4.C)</li>
+<li>configure a firewall to manage traffic flow from written requirements, with rule order in mind (3.4.D)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">3.5</span> Detecting network attacks <span class="muted small">3.5 (3.5.A–3.5.E) · 6 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>identify automated detection tools: log analysis, NIDS (detect and alert), NIPS (detect and block), and SIEM (collect, correlate, alert analysts) (3.5.A)</li>
+<li>explain how organizations use AI to enhance detection and response: too many logs for people, AI models that classify activity, probability outputs, and threshold tradeoffs (3.5.B)</li>
+<li>determine a detection method (signature, anomaly or hybrid) by traffic volume, consistency and sensitivity (3.5.C)</li>
+<li>evaluate the impact of a detection method: speed, cost, false positives and alert fatigue, false negatives (3.5.D)</li>
+<li>apply detection techniques to logs and packet captures: evil twins (duplicate SSIDs), jamming, ARP poisoning (duplicate MACs; check the gateway&#39;s ARP table), MAC flooding (check the switch MAC table), DNS poisoning cues, Smurf (an ICMP surge to broadcast), and indicators of compromise (3.5.E)</li>
+</ul>
+
+    </details></section>
+    <section class="prose"><h2>AI in this unit</h2><table>
+<thead>
+<tr>
+<th>AI type</th>
+<th>Used in</th>
+<th>No-AI alternative</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chat assistant (made-up configurations only) or the local model (lab configurations)</td>
+<td>Lab 3A; project</td>
+<td>Printed AI review</td>
+</tr>
+<tr>
+<td>AI-enabled detection tool output</td>
+<td>Lesson 3.5; Lab 3B</td>
+<td>Printed scored events</td>
+</tr>
+</tbody></table>
+</section>
+    <section class="prose"><h2>How this unit is assessed</h2><ul>
+<li><strong>Formative:</strong> exit checks, configuration verifications, evidence findings.</li>
+<li><strong>Scored on the AI target rubrics:</strong> <a href="https://parallax-labs.org/ai-edu/rubrics-ap-cybersecurity/#sec-4--use-ai-in-cyber-defense" rel="noopener">SEC-4</a> in Lab 3A; <a href="https://parallax-labs.org/ai-edu/rubrics-ap-cybersecurity/#sec-5--ai-threat-detection-and-alert-thresholds" rel="noopener">SEC-5</a> in Lab 3B.</li>
+<li><strong>Summative:</strong> the scenario project and the Unit 3 check.</li>
+</ul>
+</section>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hashing Demo: Why Passwords Are Stored as Salted Hashes · AP Cybersecurity</title>
+  <meta name="description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-4/hashing-demo/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="Hashing Demo: Why Passwords Are Stored as Salted Hashes · AP Cybersecurity">
+  <meta property="og:description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" aria-current="page" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+        <h1>Hashing Demo: Why Passwords Are Stored as Salted Hashes</h1>
+        
+      </header>
+      <article class="prose"><p>A short Python script for <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/units/04-securing-devices/lesson-02-authentication/" rel="noopener">Lesson 4.2</a>. It runs offline with Python 3 and no extra packages, and it uses <strong>only made-up passwords for made-up users</strong>.</p>
+<p>It shows that a hash is a fixed-length, repeatable fingerprint (EK 4.2.A.1–4.2.A.3). Unsalted, identical passwords give identical hashes, and a precomputed table of common-password hashes (the idea behind rainbow tables, EK 4.2.B.7) finds them instantly. With a unique random salt per user (EK 4.2.A.6), the same table finds nothing.</p>
+<pre><code class="language-python">&quot;&quot;&quot;hash_demo.py: why passwords are stored as salted hashes (Lesson 4.2).
+
+Uses ONLY made-up passwords for made-up users. It shows:
+  1. A hash is a fixed-length fingerprint, and the same input gives the same hash.
+  2. Unsalted: identical passwords give identical hashes, and a precomputed
+     table (like a rainbow table) of common-password hashes finds them instantly.
+  3. Salted: each user gets a random salt, so identical passwords give different
+     hashes and the precomputed table no longer matches anything.
+
+Run:  python hash_demo.py
+&quot;&quot;&quot;
+import hashlib
+import secrets
+
+USERS = {  # made-up accounts and made-up passwords
+    &quot;avery&quot;: &quot;sunshine1&quot;,
+    &quot;blake&quot;: &quot;Tr0mb0ne!Kite-Harbor-42&quot;,
+    &quot;casey&quot;: &quot;sunshine1&quot;,
+    &quot;devon&quot;: &quot;password123&quot;,
+}
+COMMON = [&quot;123456&quot;, &quot;password123&quot;, &quot;sunshine1&quot;, &quot;qwerty&quot;, &quot;letmein&quot;]  # a tiny &quot;common passwords&quot; list
+
+
+def sha256(text):
+    return hashlib.sha256(text.encode()).hexdigest()
+
+
+print(&quot;1) Fixed length and repeatable&quot;)
+for word in [&quot;a&quot;, &quot;sunshine1&quot;, &quot;a much longer passphrase with many words&quot;]:
+    print(f&quot;   {word!r:45} -&gt; {sha256(word)[:16]}... ({len(sha256(word))} hex chars)&quot;)
+
+print(&quot;\n2) Unsalted storage&quot;)
+unsalted = {user: sha256(pw) for user, pw in USERS.items()}
+table = {sha256(pw): pw for pw in COMMON}  # precomputed once, reused forever
+for user, h in unsalted.items():
+    found = table.get(h)
+    print(f&quot;   {user:6} {h[:16]}...  lookup: {&#39;FOUND &#39; + repr(found) if found else &#39;not in table&#39;}&quot;)
+
+print(&quot;\n3) Salted storage (a random salt per user)&quot;)
+salted = {}
+for user, pw in USERS.items():
+    salt = secrets.token_hex(8)
+    salted[user] = (salt, sha256(salt + pw))
+for user, (salt, h) in salted.items():
+    found = table.get(h)
+    print(f&quot;   {user:6} salt={salt} {h[:16]}...  lookup: {&#39;FOUND&#39; if found else &#39;not in table&#39;}&quot;)
+
+print(&quot;\nNotice: avery and casey share a password. Unsalted, their hashes match;&quot;)
+print(&quot;salted, they don&#39;t. The long, unusual passphrase was never in the table either way.&quot;)
+</code></pre>
+</article>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

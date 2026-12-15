@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 3B Tool: Threshold Lab · AP Cybersecurity</title>
+  <meta name="description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-3/lab-3b-tool/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="Lab 3B Tool: Threshold Lab · AP Cybersecurity">
+  <meta property="og:description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" aria-current="page" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+        <h1>Lab 3B Tool: Threshold Lab</h1>
+        
+      </header>
+      <article class="prose"><p>A short Python script for <a href="/unit-3/lab-3b/">Lab 3B</a>. It runs offline on a lab computer. It uses a file of 200 made-up network events, each scored by an AI detection model with a probability of being malicious, and counts what happens at the threshold you choose.</p>
+<p><strong>Setup (teacher):</strong> Python 3 (no extra packages). Save the script and run <code>python threshold_lab.py make</code> once to create <code>scored_events.csv</code>. The file includes the answer column (<code>actually_malicious</code>). For the student version, give students only the event and score columns for Part A, and reveal the full file in Part B.</p>
+<pre><code class="language-python">&quot;&quot;&quot;threshold_lab.py: practice choosing an alert threshold for AI threat detection (Lab 3B).
+
+An AI detection model has scored 200 made-up network events with a probability
+that each is malicious (0.00 to 1.00). This script counts, for a threshold you
+choose, how many real attacks you would catch or miss and how many harmless
+events would raise false alarms.
+
+Usage:
+  python threshold_lab.py make          # create scored_events.csv (teacher, once)
+  python threshold_lab.py 0.70          # try a threshold
+  python threshold_lab.py table         # compare thresholds 0.10 to 0.90
+&quot;&quot;&quot;
+import csv
+import random
+import sys
+
+FILE = &quot;scored_events.csv&quot;
+
+
+def make():
+    random.seed(11)
+    rows = []
+    for i in range(1, 201):
+        malicious = i % 10 == 0  # 20 real attacks among 200 events
+        if malicious:
+            score = min(0.99, max(0.05, random.gauss(0.78, 0.15)))
+        else:
+            score = min(0.95, max(0.01, random.gauss(0.22, 0.15)))
+        rows.append({&quot;event&quot;: f&quot;E{i:03d}&quot;, &quot;ai_score&quot;: round(score, 2),
+                     &quot;actually_malicious&quot;: &quot;yes&quot; if malicious else &quot;no&quot;})
+    with open(FILE, &quot;w&quot;, newline=&quot;&quot;) as f:
+        w = csv.DictWriter(f, fieldnames=[&quot;event&quot;, &quot;ai_score&quot;, &quot;actually_malicious&quot;])
+        w.writeheader()
+        w.writerows(rows)
+    print(f&quot;wrote {FILE}: 200 events, 20 real attacks&quot;)
+
+
+def counts(threshold):
+    caught = missed = false_alarms = quiet = 0
+    with open(FILE) as f:
+        for r in csv.DictReader(f):
+            alert = float(r[&quot;ai_score&quot;]) &gt;= threshold
+            bad = r[&quot;actually_malicious&quot;] == &quot;yes&quot;
+            if alert and bad:
+                caught += 1
+            elif bad:
+                missed += 1
+            elif alert:
+                false_alarms += 1
+            else:
+                quiet += 1
+    return caught, missed, false_alarms, quiet
+
+
+if __name__ == &quot;__main__&quot;:
+    arg = sys.argv[1] if len(sys.argv) &gt; 1 else &quot;table&quot;
+    if arg == &quot;make&quot;:
+        make()
+    elif arg == &quot;table&quot;:
+        print(&quot;threshold  alerts  caught  missed  false_alarms&quot;)
+        for t in [x / 10 for x in range(1, 10)]:
+            c, m, fa, _ = counts(t)
+            print(f&quot;   {t:.1f}      {c + fa:4}    {c:4}    {m:4}      {fa:4}&quot;)
+    else:
+        t = float(arg)
+        c, m, fa, q = counts(t)
+        print(f&quot;threshold {t:.2f}: {c + fa} alerts -&gt; {c} real attacks caught, &quot;
+              f&quot;{m} missed, {fa} false alarms ({q} harmless events correctly quiet)&quot;)
+</code></pre>
+</article>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>S3 - Securing a Network · AP Cybersecurity</title>
+  <meta name="description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-3/project/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="S3 - Securing a Network · AP Cybersecurity">
+  <meta property="og:description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/" aria-current="page">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow"><a href="/unit-3/">Unit 3</a> · Scenario 3 · Choose one of three cases</p>
+        <h1>S3 - Securing a Network</h1>
+        
+      </header>
+      <div class="project-head">
+        <ul class="stats"><li><b>3</b><span>cases to choose from</span></li><li><b>1</b><span>design built in the lab</span></li><li><b>4</b><span>days</span></li></ul>
+        <a class="button" href="/unit-3/project/s3-network-security-choice-student.pdf" download>Download the printable brief (PDF)</a>
+      </div>
+      <article class="prose"><blockquote>
+<p><strong>Your mission</strong></p>
+<p>Choose one of three clients and secure its network. Hand the client a <strong>network security design</strong> for its case, prove the core of it works in the lab, and show the risks you found with and without AI and the laws and policies your design follows.</p>
+</blockquote>
+<blockquote>
+<p><strong>The situation</strong></p>
+<p>You work on a security consulting team. This week, three clients asked for help, and each needs a network that keeps the wrong people away from what matters most. Your team leader wants each team to take one client:</p>
+<p>&quot;Pick the case your team can do best, and treat it like a real job. The client will ask what you protected, how you know it works, and whether you followed the rules for their data.&quot;</p>
+<p>Which client will you take, and how will you secure its network?</p>
+</blockquote>
+<h2 id="at-a-glance"><a class="anchor" href="#at-a-glance" aria-hidden="true" tabindex="-1">#</a>At a glance</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Organization</td>
+<td>Your choice of the three clients above</td>
+</tr>
+<tr>
+<td>Your role</td>
+<td>Security consultants</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>4 days</td>
+</tr>
+<tr>
+<td>Deliverable</td>
+<td>A network security design, a lab proof, a risk analysis with and without AI, and a law and policy note</td>
+</tr>
+</tbody></table>
+<h2 id="what-you-have"><a class="anchor" href="#what-you-have" aria-hidden="true" tabindex="-1">#</a>What you have</h2>
+<p>Three cases. Your team chooses one.</p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>The client</th>
+<th>What they need</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A · Patient records</strong></td>
+<td>Riverbend Community Hospital</td>
+<td>A public web app for appointments and bills, and an internal file server with patient records. Place two new firewalls and set their rules.</td>
+</tr>
+<tr>
+<td><strong>B · Shelter Wi-Fi</strong></td>
+<td>The county emergency office, which has turned a school gym into a shelter</td>
+<td>Secure Wi-Fi on a satellite Internet link. Describe the wireless setup, recommend detective controls that watch the network and alert on malicious activity, and explain their impact.</td>
+</tr>
+<tr>
+<td><strong>C · Submarine network</strong></td>
+<td>A navy submarine crew</td>
+<td>Three networks: weapons systems, secure official operations and crew recreation. Recommend security features for each, and draw a diagram that shows them.</td>
+</tr>
+</tbody></table>
+<p>Your teacher gives you the full details for the case your team chooses. All three clients and their details are made up.</p>
+<h2 id="constraints"><a class="anchor" href="#constraints" aria-hidden="true" tabindex="-1">#</a>Constraints</h2>
+<ul>
+<li><strong>Your design must deliver what your case asks for</strong> (the &quot;What they need&quot; column above).</li>
+<li><strong>Risk analysis with and without AI.</strong> Use sections 2 to 4 of the <a href="/handouts/risk-report-template/">risk report template</a>: your team&#39;s analysis first, then the AI&#39;s, then what each caught or missed. If your team works without AI, your teacher gives you a printed AI analysis to compare against.</li>
+<li><strong>Lab proof.</strong> Build the core of your design on the lab network or in RouterOS virtual machines and show that it works: the firewall rules (case A), the access point and its monitoring (case B), or the separate networks and their isolation (case C).</li>
+<li><strong>Law and policy note.</strong> Name the laws or policies that apply to the data in your case, such as rules for health records in case A, and show how your design follows them.</li>
+<li><strong>What goes to AI.</strong> Prompts to an outside chat assistant use only the made-up case details. Anything from your lab setup goes only to the class&#39;s local model.</li>
+</ul>
+<blockquote>
+<p><strong>Heads up</strong></p>
+<p>Build and test only on your team&#39;s assigned lab equipment and virtual machines, on the isolated lab network. Never scan, test or configure the school network or any outside system. Lab configurations, captures and passwords never go into an outside AI tool. If anything you do seems to reach outside the lab, stop and tell your teacher right away.</p>
+</blockquote>
+<h2 id="checkpoints"><a class="anchor" href="#checkpoints" aria-hidden="true" tabindex="-1">#</a>Checkpoints</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>By the end of the day</th>
+<th>Show your teacher</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 · Choose and analyze</td>
+<td>Your team has chosen a case and finished its own risk analysis.</td>
+<td>Template section 2</td>
+</tr>
+<tr>
+<td>2 · Compare and design</td>
+<td>The AI analysis and your comparison are done, and your design is drawn.</td>
+<td>Template sections 3 and 4; design</td>
+</tr>
+<tr>
+<td>3 · Build</td>
+<td>The core of your design works in the lab.</td>
+<td>Your test evidence</td>
+</tr>
+<tr>
+<td>4 · Finish</td>
+<td>The law and policy note is written, and every part is checked by the team.</td>
+<td>Final design package</td>
+</tr>
+</tbody></table>
+<h2 id="questions-to-investigate"><a class="anchor" href="#questions-to-investigate" aria-hidden="true" tabindex="-1">#</a>Questions to investigate</h2>
+<ol>
+<li>What is the most valuable thing on this network, and who should never reach it?</li>
+<li>Which traffic must be allowed, and what should be blocked by default?</li>
+<li>How would the client know if someone broke in? What would raise the alarm?</li>
+<li>What did the AI&#39;s analysis miss about this particular client?</li>
+<li>Which law or policy limits what the client may do with its data, and how does your design respect it?</li>
+</ol>
+<h2 id="toolbox"><a class="anchor" href="#toolbox" aria-hidden="true" tabindex="-1">#</a>Toolbox</h2>
+<p>Use what you need. You won&#39;t need all of these, and you may find others.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it&#39;s for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>MikroTik lab router and access point, or RouterOS virtual machines</td>
+<td>Building and testing your design</td>
+</tr>
+<tr>
+<td><code>/ip firewall filter</code> in RouterOS</td>
+<td>Firewall rules (case A, and isolation in case C)</td>
+</tr>
+<tr>
+<td>Wireless security and logging settings</td>
+<td>Case B&#39;s access point and alerts</td>
+</tr>
+<tr>
+<td><code>ping</code> and a port check from a lab client</td>
+<td>Proving what can and can&#39;t get through</td>
+</tr>
+<tr>
+<td>A network diagram app</td>
+<td>Your design diagram</td>
+</tr>
+<tr>
+<td>The class&#39;s local model</td>
+<td>AI help with anything based on your lab setup</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Tip</strong></p>
+<p>Test what should fail as well as what should work. A firewall that lets the right traffic through but also lets everything else through hasn&#39;t been tested.</p>
+</blockquote>
+<h2 id="turn-in"><a class="anchor" href="#turn-in" aria-hidden="true" tabindex="-1">#</a>Turn in</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Your network security design, with what your case asks for.</li>
+<li><input disabled="" type="checkbox"> Your lab proof: screenshots or exported test results, with passwords removed.</li>
+<li><input disabled="" type="checkbox"> Your risk analysis (template sections 2 to 4).</li>
+<li><input disabled="" type="checkbox"> Your law and policy note.</li>
+<li><input disabled="" type="checkbox"> Your AI-use log, and your reflection, typed in the boxes below.</li>
+</ul>
+<h2 id="reflection"><a class="anchor" href="#reflection" aria-hidden="true" tabindex="-1">#</a>Reflection</h2>
+<ol>
+<li>Why did your team choose this case, and what turned out harder than you expected?</li>
+<li>Which risk did your team catch that the AI missed, or the other way around?</li>
+<li>How did a law or policy change a decision in your design?</li>
+</ol>
+<h2 id="how-youll-be-scored"><a class="anchor" href="#how-youll-be-scored" aria-hidden="true" tabindex="-1">#</a>How you&#39;ll be scored</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Beginning</th>
+<th>Developing</th>
+<th>Proficient</th>
+<th>Advanced</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Design</td>
+<td>Missing parts of the case</td>
+<td>Covers the case, with gaps</td>
+<td>Delivers everything the case asks for, with reasons</td>
+<td>Also plans for failures and future growth</td>
+</tr>
+<tr>
+<td>Lab proof</td>
+<td>Not built</td>
+<td>Built, but not tested</td>
+<td>Built and tested; evidence shows it works as claimed</td>
+<td>Also shows what is blocked, and why</td>
+</tr>
+<tr>
+<td>Risk with and without AI</td>
+<td>Copied the AI&#39;s analysis</td>
+<td>Both analyses, but a thin comparison</td>
+<td>Both analyses; shows what each caught or missed</td>
+<td>Explains a pattern in what the AI missed and changes the team&#39;s process</td>
+</tr>
+<tr>
+<td>Law and policy</td>
+<td>Missing</td>
+<td>Rules named but not applied</td>
+<td>Rules applied to the design and explained</td>
+<td>The client could adopt the recommendation as written</td>
+</tr>
+<tr>
+<td>Teamwork</td>
+<td>No shared goals</td>
+<td>Goals or roles unclear</td>
+<td>Shared goals, clear roles, work finished</td>
+<td>Roles worked well and the team met every checkpoint</td>
+</tr>
+</tbody></table>
+<p>Credits: the clients, their people and their case details are made up for this course. The three cases follow the College Board&#39;s Unit 3 scenarios: Protecting Patient Medical Data, Configuring a Secure Wireless Network and Protecting a Naval Submarine Network. Part of the AI Education guide · <a href="https://parallax-labs.org/ai-edu/" rel="noopener">parallax-labs.org/ai-edu</a></p>
+</article>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

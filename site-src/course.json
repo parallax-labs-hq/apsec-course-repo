@@ -1,0 +1,36 @@
+{
+  "name": "AP Cybersecurity",
+  "host": "https://ap-cybersecurity.parallax-labs.org",
+  "repo": "parallax-labs-hq/apsec-course-repo",
+  "curriculum": "https://parallax-labs.org/ai-edu/ap-cybersecurity-course/",
+  "aiEd": "https://parallax-labs.org/ai-edu/",
+  "velaCourse": "apcyb",
+  "lean": "--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);",
+  "eyebrow": "Student site · Digital Technology pathway, course 3",
+  "lede": "Everything you need for AP Cybersecurity in one place: units, labs, projects, handouts and tools. Find, stop and detect attacks, only on lab systems the class owns.",
+  "facts": ["Course", "Grade band", "Length", "Prerequisites", "Lab platform"],
+  "footerNote": "Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.",
+  "hideSections": ["What students should see", "What students should notice", "Tested output", "Expected output"],
+  "startCard": "Attack-lab safety, the lab company, AI rules and the lab agreement.",
+  "startLede": "Read these before your first lab. You sign the lab agreement before any hands-on work.",
+  "startToc": [["#lab-agreement", "Lab agreement"]],
+  "start": [
+    { "heading": "Attack-lab safety", "file": "course-guide/attack-lab-safety.md" },
+    { "heading": "Our lab company", "file": "course-guide/lab-company.md" },
+    { "heading": "AI rules", "file": "course-guide/ai-in-this-course.md", "drop": ["What the College Board expects"] }
+  ],
+  "handoutsCard": "AI-use log, finding verification log, risk report template.",
+  "tools": {
+    "title": "Tools and Vela labs",
+    "card": "The lab platform, analyst tools and the Vela SOC labs.",
+    "lede": "What you work with in the lab, with official links only. Install software only on devices your teacher approves.",
+    "equipment": { "file": "course-guide/lab-platform.md", "keep": ["Parts"] },
+    "links": [
+      ["Wireshark (read packet captures)", "https://www.wireshark.org/download.html", "User guide", "https://www.wireshark.org/docs/"],
+      ["OpenSSL (hashing and encryption from the terminal)", "https://openssl.org/docs", "", ""],
+      ["Python", "https://www.python.org/downloads/", "Python documentation", "https://docs.python.org/3/"],
+      ["RouterOS documentation", "https://help.mikrotik.com/docs/", "WinBox", "https://mikrotik.com/download/winbox"],
+      ["AP Cybersecurity (for students)", "https://apstudents.collegeboard.org/courses/ap-cybersecurity/about", "", ""]
+    ]
+  }
+}

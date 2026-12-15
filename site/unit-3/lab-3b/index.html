@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 3B · Set the Threshold: AI Threat Detection · AP Cybersecurity</title>
+  <meta name="description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-3/lab-3b/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="Lab 3B · Set the Threshold: AI Threat Detection · AP Cybersecurity">
+  <meta property="og:description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/" aria-current="page">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+        <h1>Lab 3B · Set the Threshold: AI Threat Detection</h1>
+        
+      </header>
+      <article class="prose"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Unit</strong></td>
+<td>3 · Securing Networks</td>
+</tr>
+<tr>
+<td><strong>Duration</strong></td>
+<td>2 periods (after Lesson 3.5)</td>
+</tr>
+<tr>
+<td><strong>CB topics / skills</strong></td>
+<td>3.5 (LO 3.5.B; EK 3.5.B.1–3.5.B.4; LO 3.5.D); skills 3.B, 3.C</td>
+</tr>
+<tr>
+<td><strong>AI targets</strong></td>
+<td><a href="https://parallax-labs.org/ai-edu/cte-ap-cybersecurity/#sec-5--ai-threat-detection-and-alert-thresholds-cb" rel="noopener">SEC-5</a> — <strong>assessed</strong> (<a href="https://parallax-labs.org/ai-edu/rubrics-ap-cybersecurity/#sec-5--ai-threat-detection-and-alert-thresholds" rel="noopener">rubric</a>)</td>
+</tr>
+<tr>
+<td><strong>AI type</strong></td>
+<td>AI-enabled detection tool output (scored events), analyzed with the <a href="/unit-3/lab-3b-tool/">threshold tool</a></td>
+</tr>
+<tr>
+<td><strong>No-AI alternative</strong></td>
+<td>A printed table of the 200 scored events with tally sheets</td>
+</tr>
+</tbody></table>
+<h2 id="goal"><a class="anchor" href="#goal" aria-hidden="true" tabindex="-1">#</a>Goal</h2>
+<p>Students explain what an AI detection score means, choose an alert threshold for a stated organization, count the missed attacks and false alarms it produces, and defend the choice.</p>
+<h2 id="attack-lab-safety"><a class="anchor" href="#attack-lab-safety" aria-hidden="true" tabindex="-1">#</a>Attack-lab safety</h2>
+<ul>
+<li><strong>Authorization and isolation:</strong> analysis of made-up scored events only. No live traffic.</li>
+<li><strong>Consent:</strong> no real people&#39;s data.</li>
+</ul>
+<h2 id="steps-student"><a class="anchor" href="#steps-student" aria-hidden="true" tabindex="-1">#</a>Steps (student)</h2>
+<p><strong>Part A · What does a score mean? (Day 1)</strong></p>
+<ol>
+<li>An AI model scored event E042 at 0.83. In your own words: what does the model think, and what does it <strong>not</strong> know for sure? (EK 3.5.B.2–3.5.B.3.)</li>
+<li>Sort the events by score. Where do most harmless events sit? Where would you expect most attacks?</li>
+<li>Predict what happens to missed attacks and false alarms as the threshold rises (EK 3.5.B.4).</li>
+</ol>
+<p><strong>Part B · Choose and defend (Days 1–2)</strong></p>
+<ol start="4">
+<li>Run <code>python threshold_lab.py table</code>, or use the printed table with the answer column revealed.</li>
+<li>Your organization card (from the teacher) is one of: a hospital with a 24/7 security team; a small business with one part-time IT person; a school district at night with no staff on duty. Choose a threshold.</li>
+<li>Report the alerts, attacks caught, attacks missed and false alarms at your threshold.</li>
+<li>Defend the choice: the cost of a missed attack vs. the cost of alert fatigue for <strong>this</strong> organization. Which other control would you add to cover what the threshold misses (for example, a signature-based NIDS, Lesson 3.5)?</li>
+<li><strong>Advanced:</strong> recommend different thresholds for different assets or times (for example, the records server vs. the guest Wi-Fi; school hours vs. overnight), with reasons.</li>
+</ol>
+<h2 id="record"><a class="anchor" href="#record" aria-hidden="true" tabindex="-1">#</a>Record</h2>
+<table>
+<thead>
+<tr>
+<th>Organization</th>
+<th>Threshold</th>
+<th>Alerts</th>
+<th>Caught</th>
+<th>Missed</th>
+<th>False alarms</th>
+<th>Why this threshold</th>
+</tr>
+</thead>
+</table>
+<h2 id="assessment"><a class="anchor" href="#assessment" aria-hidden="true" tabindex="-1">#</a>Assessment</h2>
+<p>Score with the <strong>SEC-5 rubric</strong>. <strong>Proficient:</strong> explains probabilistic detection scores, sets a threshold for a scenario, counts the missed attacks and false alarms, and defends the choice. <strong>Advanced:</strong> recommends different thresholds for different assets or times.</p>
+</article>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

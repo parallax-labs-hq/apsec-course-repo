@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start here · AP Cybersecurity</title>
+  <meta name="description" content="Read these before your first lab. You sign the lab agreement before any hands-on work.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/start/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="Start here · AP Cybersecurity">
+  <meta property="og:description" content="Read these before your first lab. You sign the lab agreement before any hands-on work.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/" aria-current="page">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/" aria-current="page">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow">Week 1</p>
+        <h1>Start here</h1>
+        <p class="lede">Read these before your first lab. You sign the lab agreement before any hands-on work.</p>
+      </header>
+      <nav class="toc panel"><div class="panel-bar"><span>On this page</span></div><div class="panel-body"><ol>
+      <li><a href="#attack-lab-safety">Attack-lab safety</a></li><li><a href="#our-lab-company">Our lab company</a></li><li><a href="#ai-rules">AI rules</a></li><li><a href="#lab-agreement">Lab agreement</a></li></ol></div></nav>
+      <article class="prose"><h2 id="attack-lab-safety">Attack-lab safety</h2><p>Cybersecurity students learn how attacks work so they can detect and stop them. That knowledge comes with responsibility. These rules apply to every hands-on lab in this course, and every lab page restates the ones that matter for it. They put into practice the AI Education guide&#39;s <a href="https://parallax-labs.org/ai-edu/cte-ap-cybersecurity/#safety-in-the-attack-labs" rel="noopener">safety rules for attack labs</a>.</p>
+<h2 id="the-three-rules"><a class="anchor" href="#the-three-rules" aria-hidden="true" tabindex="-1">#</a>The three rules</h2>
+<ol>
+<li><strong>Authorization.</strong> Attack techniques are used <strong>only</strong> against systems the class owns and the teacher has assigned for that lab: the lab&#39;s target virtual machines and containers, lab MikroTik equipment, and the local-model sandbox. Never against school systems, outside websites or services, home networks, or other people&#39;s devices or accounts. In the real world, testing without written permission is illegal.</li>
+<li><strong>Isolation.</strong> Attack labs run on the <strong>isolated lab network</strong>, which has no route to the school network. During attack labs, the teacher-controlled Internet gateway is off. AI models and agents used for attack practice run locally on the lab server, with no access to real accounts or data.</li>
+<li><strong>Consent.</strong> No one&#39;s real voice, face, name or identity is cloned, imitated or used in a lab. Demonstrations use synthetic examples, public examples that are already labeled or fact-checked, or the teacher&#39;s own consented samples.</li>
+</ol>
+<h2 id="also-never-allowed"><a class="anchor" href="#also-never-allowed" aria-hidden="true" tabindex="-1">#</a>Also never allowed</h2>
+<ul>
+<li>Using any technique from this course outside the lab, &quot;just to see if it works.&quot;</li>
+<li>Copying attack tools, captures, hashes or lab credentials to personal devices or accounts.</li>
+<li>Attacking another team&#39;s lab systems unless the teacher has set up that exercise.</li>
+<li>Sharing captured data, logs or cracked passwords outside the class folder, or putting them into outside AI tools.</li>
+<li>Using real passwords anywhere in a lab. Every password in this course is made up.</li>
+</ul>
+<h2 id="what-students-learn-vs-what-they-do"><a class="anchor" href="#what-students-learn-vs-what-they-do" aria-hidden="true" tabindex="-1">#</a>What students learn vs. what they do</h2>
+<p>Lessons explain how attacks work, what evidence they leave and how to prevent them. Labs use only teacher-prepared targets, scripts and data inside the lab. Students aren&#39;t taught to find or attack real-world systems, and the course doesn&#39;t provide general-purpose attack instructions.</p>
+<h2 id="professional-norms-and-the-law"><a class="anchor" href="#professional-norms-and-the-law" aria-hidden="true" tabindex="-1">#</a>Professional norms and the law</h2>
+<p>Security professionals follow professional codes of ethics and laws on computer access and data (for example, laws on unauthorized access; PII, health, student and financial data; and PCI DSS for payment cards). The course introduces them in Lesson 1.0 and returns to them throughout, as the CED asks. Students who find a real vulnerability outside class (for example, on a school system) report it to the teacher and don&#39;t test it.</p>
+<h2 id="if-something-goes-wrong"><a class="anchor" href="#if-something-goes-wrong" aria-hidden="true" tabindex="-1">#</a>If something goes wrong</h2>
+<ul>
+<li>If a lab action reaches anything outside the lab, or seems to, <strong>stop and tell the teacher immediately</strong>. No penalty for reporting honestly.</li>
+<li>If you see a classmate breaking these rules, tell the teacher.</li>
+<li>Consequences for breaking the rules follow school discipline policy and can include losing lab access.</li>
+</ul>
+<h2 id="lab-agreement"><a class="anchor" href="#lab-agreement" aria-hidden="true" tabindex="-1">#</a>Lab agreement</h2>
+<p><em>I understand the authorization, isolation and consent rules. I will use course techniques only on lab systems assigned by my teacher, never outside the lab. I will not copy or share lab tools, data or credentials. I will report anything that goes wrong.</em></p>
+<p>Student: ____________________ Date: __________</p>
+<p>Family signature: ____________________ Date: __________</p>
+<p>Teachers keep signed agreements on file. No student starts a hands-on lab until both signatures are in.</p>
+
+<h2 id="our-lab-company">Our lab company</h2><p>Scenarios, projects and labs in this course use the same made-up companies, so students follow them through the year and build on what they already know. <strong>Snapgram</strong> is the default. When a case needs a <strong>brick-and-mortar store</strong>, it uses <strong>WorstBuy</strong>. Chosen by the owner on 2026-12-08.</p>
+<p>College Board cases with a setting neither company fits (a hospital, a shelter, a submarine, a utility) keep that setting, with a made-up name, in the student version.</p>
+<h2 id="who-snapgram-is"><a class="anchor" href="#who-snapgram-is" aria-hidden="true" tabindex="-1">#</a>Who Snapgram is</h2>
+<ul>
+<li><strong>What it does:</strong> a photo- and video-sharing app with user accounts, messages, a content feed, a web site, mobile apps and its own servers.</li>
+<li><strong>What it protects:</strong> user accounts and personal data, photos and messages, payment records for paid features, source code, prototype devices, and its offices, labs and data center.</li>
+<li><strong>Why it works for this course:</strong> it has something to protect in every unit: spaces (Unit 2), networks (Unit 3), devices (Unit 4), and applications and data (Unit 5).</li>
+</ul>
+<p>People, offices, buildings and evidence are made up for each scenario. Keep each company&#39;s details consistent from one document to the next.</p>
+<h2 id="worstbuy"><a class="anchor" href="#worstbuy" aria-hidden="true" tabindex="-1">#</a>WorstBuy</h2>
+<ul>
+<li><strong>What it is:</strong> a chain of electronics stores with registers and card payments, a stockroom, an inventory system, a store network with staff and guest Wi-Fi, security cameras, and an online order-pickup counter.</li>
+<li><strong>What it protects:</strong> payment card data, customer and loyalty-program records, inventory and prices, the stores themselves and the stock in them.</li>
+</ul>
+<h2 id="rules"><a class="anchor" href="#rules" aria-hidden="true" tabindex="-1">#</a>Rules</h2>
+<ul>
+<li><strong>Our own look only.</strong> Both names are parodies. Its logo, colors, slogans and screens are our own; never copy a real company&#39;s.</li>
+<li><strong>Example domains only.</strong> Addresses use the reserved <code>.example</code> domain: <code>snapgram.example</code>, <code>security@snapgram.example</code>, <code>worstbuy.example</code>. Never use a real domain.</li>
+<li><strong>Lab addresses.</strong> Network addresses in Snapgram documents come from the lab&#39;s private ranges or the documentation ranges (<code>192.0.2.0/24</code>, <code>198.51.100.0/24</code>, <code>203.0.113.0/24</code>).</li>
+<li><strong>It&#39;s made up, and documents say so.</strong> Every scenario&#39;s credits line says the company, people and evidence are made up.</li>
+<li><strong>College Board scenarios.</strong> When a unit scenario is based on a College Board scenario with its own company, the student version uses Snapgram or WorstBuy where one fits, and the credits name the College Board scenario by topic. Relabel any College Board materials you hand out, or say in class which company they describe.</li>
+</ul>
+<p><em>Name check (2026-12-08): no real company, trademark or cybercrime group named Snapgram or WorstBuy was found; Snapgram appears only in student and tutorial projects. Names rejected for conflicts: Evil Corp (a fictional brand, and a real sanctioned cybercrime group), ClipClop (an existing trademark for educational materials), MeTube (a real video platform and app), FaceTube (a real adult face-swap app).</em></p>
+
+<h2 id="ai-rules">AI rules</h2><p>How students use AI in AP Cybersecurity, and the rules that keep that use safe. The pathway-wide best practices are on the guide&#39;s <a href="https://parallax-labs.org/ai-edu/cte-ai-tool-access/#best-practices" rel="noopener">AI tool access</a> page. Each lesson adds its own safeguards.</p>
+<h2 id="access"><a class="anchor" href="#access" aria-hidden="true" tabindex="-1">#</a>Access</h2>
+<ul>
+<li><strong>District-approved, district-provisioned only.</strong> School-managed accounts; no personal accounts.</li>
+<li><strong>Age terms.</strong> Students are 13 or older. Confirm the provider terms for students 13–17, and turn on education or teen settings.</li>
+<li><strong>Local model.</strong> The lab&#39;s open-weight model runs on a teacher-managed server inside the isolated lab, with no student accounts (see <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/course-guide/lab-platform/" rel="noopener">lab platform</a>).</li>
+</ul>
+<h2 id="ai-types-used"><a class="anchor" href="#ai-types-used" aria-hidden="true" tabindex="-1">#</a>AI types used</h2>
+<table>
+<thead>
+<tr>
+<th>AI type</th>
+<th>Where it&#39;s used</th>
+<th>No-AI alternative</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chat assistant</td>
+<td>Risk analysis (SEC-1), defense reviews (SEC-4)</td>
+<td>Printed saved AI responses</td>
+</tr>
+<tr>
+<td>Notebook assistant</td>
+<td>Research for law, policy and careers (SEC-6, SEC-7); team documentation</td>
+<td>Teacher-curated reading packet</td>
+</tr>
+<tr>
+<td>Coding assistant</td>
+<td>Code review in Unit 5 (SEC-4)</td>
+<td>Printed AI review to verify</td>
+</tr>
+<tr>
+<td>AI-enabled detection tool</td>
+<td>Threshold lab (SEC-5)</td>
+<td>Printed scored events</td>
+</tr>
+<tr>
+<td>Open-weight or local model</td>
+<td>The prompt-injection lab (SEC-3), on the lab server only</td>
+<td>The mock vulnerable AI app</td>
+</tr>
+<tr>
+<td>Agentic tool</td>
+<td>Only in the SEC-3 sandbox, with least-privilege limits</td>
+<td>The mock app&#39;s simulated agent</td>
+</tr>
+</tbody></table>
+<h2 id="rules-1"><a class="anchor" href="#rules-1" aria-hidden="true" tabindex="-1">#</a>Rules</h2>
+<ol>
+<li><strong>Lab data stays in the lab.</strong> Captures, logs, hashes, configurations and anything from the lab never go into an outside AI tool. Redact and summarize first, or use the local model.</li>
+<li><strong>Verify every AI finding.</strong> Students record each AI security finding as <strong>confirmed</strong>, <strong>rejected</strong> or <strong>needs evidence</strong>, using the <a href="/handouts/finding-verification-log/">finding-verification log</a> (SEC-4).</li>
+<li><strong>No AI-generated impersonation.</strong> Students don&#39;t use AI to clone voices or faces, or to write phishing aimed at real people. AI-enabled attacks are studied through synthetic, consented or public labeled examples (SEC-2).</li>
+<li><strong>Attacks on AI happen only in the sandbox.</strong> Prompt injection and similar techniques are practiced only against the class&#39;s sandboxed AI app (SEC-3), never against school, district or outside AI services.</li>
+<li><strong>Log and credit.</strong> The course <a href="/handouts/ai-use-log/">AI-use log</a>, plus credit in reports.</li>
+</ol>
+</article>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

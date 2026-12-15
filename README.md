@@ -1,5 +1,7 @@
 # AP Cybersecurity — Course Repository
 
+**Students:** everything for the course is on the student site, <https://ap-cybersecurity.parallax-labs.org>.
+
 The full AP Cybersecurity course for the Digital Technology pathway (AP CSP → AP Networking → AP Cybersecurity): units, lessons, labs, projects and handouts.
 
 | | |

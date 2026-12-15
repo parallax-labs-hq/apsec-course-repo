@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secure It, End to End · AP Cybersecurity</title>
+  <meta name="description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-6/project/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="Secure It, End to End · AP Cybersecurity">
+  <meta property="og:description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/" aria-current="page">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow"><a href="/unit-6/">Unit 6</a> · Capstone project</p>
+        <h1>Secure It, End to End</h1>
+        
+      </header>
+      <div class="project-head">
+        <ul class="stats"><li><b>4</b><span>spaces to secure</span></li><li><b>1</b><span>live demo</span></li><li><b>4</b><span>days</span></li></ul>
+        <a class="button" href="/unit-6/project/capstone-student.pdf" download>Download the printable brief (PDF)</a>
+      </div>
+      <article class="prose"><blockquote>
+<p><strong>Your mission</strong></p>
+<p>Your team is the security consultant for one company. Write a <strong>security plan</strong> that covers all four spaces from the course: physical spaces, the network, devices, and applications and data. Then prove one of your controls works in a <strong>live demo</strong> in the lab.</p>
+<p>This is everything from the year in one job, the way a real security team would put it together.</p>
+</blockquote>
+<h2 id="what-youll-make"><a class="anchor" href="#what-youll-make" aria-hidden="true" tabindex="-1">#</a>What you&#39;ll make</h2>
+<p>Two things, for the company&#39;s leadership:</p>
+<ul>
+<li><strong>A security plan, 4 to 6 pages.</strong> For each of the four spaces: the top risks, rated high, moderate or low; the controls you recommend, in priority order; how an attack would be detected; and where AI helps and where it adds risk.</li>
+<li><strong>A live demo, 5 minutes, in the lab.</strong> One control your team configured, and proof that it works. Examples: a firewall rule set on the lab router, a hardened virtual machine, access permissions, or layered controls on a sandboxed AI app.</li>
+</ul>
+<h2 id="requirements"><a class="anchor" href="#requirements" aria-hidden="true" tabindex="-1">#</a>Requirements</h2>
+<p>Every capstone must have these:</p>
+<ul>
+<li><input disabled="" type="checkbox"> <strong>All four spaces.</strong> The plan covers physical spaces, the network, devices, and applications and data.</li>
+<li><input disabled="" type="checkbox"> <strong>Rated risks.</strong> Every risk is rated high, moderate or low, with a reason.</li>
+<li><input disabled="" type="checkbox"> <strong>Layered controls.</strong> Managerial, technical and physical controls, in priority order.</li>
+<li><input disabled="" type="checkbox"> <strong>Detection.</strong> For each space, how the company would know an attack is happening.</li>
+<li><input disabled="" type="checkbox"> <strong>AI, both sides.</strong> Where AI helps the company&#39;s security, and where it adds risk.</li>
+<li><input disabled="" type="checkbox"> <strong>A working demo.</strong> One control, configured by your team in the lab, with proof that it works and that what it should block is blocked.</li>
+<li><input disabled="" type="checkbox"> <strong>AI targets.</strong> Evidence for SEC-1 (risk with and without AI) and at least one of SEC-3, SEC-4 or SEC-5.</li>
+</ul>
+<h2 id="your-choices"><a class="anchor" href="#your-choices" aria-hidden="true" tabindex="-1">#</a>Your choices</h2>
+<table>
+<thead>
+<tr>
+<th>You choose</th>
+<th>Options</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The company</td>
+<td><strong>Snapgram</strong>, the photo- and video-sharing company from Scenario 2A, or <strong>WorstBuy</strong>, the electronics store chain. Both are the course&#39;s made-up <a href="/start/">lab companies</a>.</td>
+</tr>
+<tr>
+<td>Your demo</td>
+<td>Any control from the course that fits your plan and runs in the lab</td>
+</tr>
+<tr>
+<td>Your second AI target</td>
+<td>SEC-3 (attacks on AI systems), SEC-4 (AI in cyber defense) or SEC-5 (AI threat detection). You may add more.</td>
+</tr>
+</tbody></table>
+<h2 id="milestones"><a class="anchor" href="#milestones" aria-hidden="true" tabindex="-1">#</a>Milestones</h2>
+<table>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>Due</th>
+<th>What&#39;s done by then</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 · Map the risks</td>
+<td>End of day 1</td>
+<td>Company chosen; top risks in all four spaces, rated; AI targets chosen</td>
+</tr>
+<tr>
+<td>2 · Plan the defense</td>
+<td>End of day 2</td>
+<td>Controls in priority order and detection for each space; demo control chosen</td>
+</tr>
+<tr>
+<td>3 · Build</td>
+<td>End of day 3</td>
+<td>Demo control configured and tested in the lab; AI target evidence collected</td>
+</tr>
+<tr>
+<td>4 · Present</td>
+<td>Day 4</td>
+<td>Live demo given; plan and logs submitted</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>AI use</strong></p>
+<p>You may use the class&#39;s local model or your district-provisioned chat assistant. Outside tools get only made-up company details; anything from the lab goes only to the local model. Record every use in your AI-use log, verify every AI claim before it goes in the plan, and credit AI help in the plan. Your risk ratings, your control choices and your demo are your team&#39;s own work. Working without AI? Your teacher gives you printed AI output for any target that needs a comparison.</p>
+</blockquote>
+<h2 id="questions-to-plan-with"><a class="anchor" href="#questions-to-plan-with" aria-hidden="true" tabindex="-1">#</a>Questions to plan with</h2>
+<ol>
+<li>What does your company have that is most worth protecting in each space?</li>
+<li>Which one attack would hurt your company most, and how far would it get through your controls?</li>
+<li>Which control would you fund first if the budget allowed only one?</li>
+<li>Which control can your team show working in 5 minutes, and how will the audience see that it works?</li>
+<li>Where would you trust AI in your company&#39;s defense, and where wouldn&#39;t you?</li>
+</ol>
+<h2 id="toolbox"><a class="anchor" href="#toolbox" aria-hidden="true" tabindex="-1">#</a>Toolbox</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it&#39;s for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Your Scenario 2 to 5 work</td>
+<td>Starting points for each space</td>
+</tr>
+<tr>
+<td>The <a href="/handouts/risk-report-template/">risk report template</a></td>
+<td>Risks, ratings and the with-and-without-AI comparison</td>
+</tr>
+<tr>
+<td>The <a href="/handouts/finding-verification-log/">finding-verification log</a></td>
+<td>Recording AI findings as confirmed, rejected or needing evidence</td>
+</tr>
+<tr>
+<td>The lab router, virtual machines and local-model sandbox</td>
+<td>Building and testing your demo</td>
+</tr>
+<tr>
+<td>The <a href="https://parallax-labs.org/ai-edu/rubrics-ap-cybersecurity/" rel="noopener">AP Cybersecurity rubrics</a></td>
+<td>What each AI target looks like at each level</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Tip</strong></p>
+<p>Plan the demo backwards: decide what the audience must see to believe the control works, then build only what it takes to show that.</p>
+</blockquote>
+<blockquote>
+<p><strong>Heads up</strong></p>
+<p>Every demo runs on the class lab equipment and virtual lab, under your lab agreement. Test controls only against your own team&#39;s lab setup, never another team&#39;s, the school network or any outside system. If anything seems to reach outside the lab, stop and tell your teacher right away.</p>
+</blockquote>
+<h2 id="turn-in"><a class="anchor" href="#turn-in" aria-hidden="true" tabindex="-1">#</a>Turn in</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Your security plan (4 to 6 pages).</li>
+<li><input disabled="" type="checkbox"> Your demo evidence: screenshots or exported test results, with passwords removed.</li>
+<li><input disabled="" type="checkbox"> Your AI-use log and AI target evidence.</li>
+<li><input disabled="" type="checkbox"> Your reflection, typed in the boxes below.</li>
+</ul>
+<h2 id="reflection"><a class="anchor" href="#reflection" aria-hidden="true" tabindex="-1">#</a>Reflection</h2>
+<ol>
+<li>Which space was hardest to secure for your company, and why?</li>
+<li>What did your demo prove, and what did it not prove?</li>
+<li>How has your thinking about AI in security changed since the start of the year?</li>
+</ol>
+<h2 id="how-youll-be-scored"><a class="anchor" href="#how-youll-be-scored" aria-hidden="true" tabindex="-1">#</a>How you&#39;ll be scored</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Beginning</th>
+<th>Developing</th>
+<th>Proficient</th>
+<th>Advanced</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Risks across the four spaces</td>
+<td>Spaces missing</td>
+<td>All spaces, ratings without reasons</td>
+<td>All four spaces; risks rated with reasons</td>
+<td>Risks ranked across the whole company</td>
+</tr>
+<tr>
+<td>Controls and detection</td>
+<td>Single controls</td>
+<td>Layers in some spaces</td>
+<td>Layered controls in priority order; detection for each space</td>
+<td>Shows how the layers work together against one attack</td>
+</tr>
+<tr>
+<td>Live demo</td>
+<td>Doesn&#39;t work</td>
+<td>Works, but not proven</td>
+<td>Works; proof shown, including what is blocked</td>
+<td>Also shows a limit of the control and how to cover it</td>
+</tr>
+<tr>
+<td>AI targets</td>
+<td>Missing</td>
+<td>Evidence thin</td>
+<td>SEC-1 and a second target at Proficient on their rubrics</td>
+<td>Advanced on at least one target</td>
+</tr>
+<tr>
+<td>Teamwork and presentation</td>
+<td>Unclear roles</td>
+<td>Uneven work</td>
+<td>Clear roles; clear plan and demo</td>
+<td>Polished; the team answers questions with evidence</td>
+</tr>
+</tbody></table>
+<p>Credits: Snapgram, WorstBuy and their details are made up for this course. Part of the AI Education guide · <a href="https://parallax-labs.org/ai-edu/" rel="noopener">parallax-labs.org/ai-edu</a></p>
+</article>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

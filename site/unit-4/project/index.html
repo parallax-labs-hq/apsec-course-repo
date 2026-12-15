@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>S4 - Securing Devices · AP Cybersecurity</title>
+  <meta name="description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-4/project/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="S4 - Securing Devices · AP Cybersecurity">
+  <meta property="og:description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/" aria-current="page">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow"><a href="/unit-4/">Unit 4</a> · Scenario 4 · Choose one of three cases</p>
+        <h1>S4 - Securing Devices</h1>
+        
+      </header>
+      <div class="project-head">
+        <ul class="stats"><li><b>3</b><span>cases to choose from</span></li><li><b>1</b><span>practice exam question</span></li><li><b>4</b><span>days</span></li></ul>
+        <a class="button" href="/unit-4/project/s4-device-security-choice-student.pdf" download>Download the printable brief (PDF)</a>
+      </div>
+      <article class="prose"><blockquote>
+<p><strong>Your mission</strong></p>
+<p>Choose one of three device security jobs and do it the way a professional would. Hand over the <strong>deliverable your case asks for</strong>, show your own analysis next to an AI&#39;s, and answer one practice exam question using your case.</p>
+</blockquote>
+<blockquote>
+<p><strong>The situation</strong></p>
+<p>Three requests landed in the security team&#39;s queue this morning. Each one is about devices: machines that connect to a network, the computers people log in to, and the logs those devices leave behind. Your manager forwarded all three with one line:</p>
+<p>&quot;Each team takes one. Write it up so the person who asked can act on it, and tell me what you would check twice.&quot;</p>
+<p>Which request will you take, and what will you hand back?</p>
+</blockquote>
+<h2 id="at-a-glance"><a class="anchor" href="#at-a-glance" aria-hidden="true" tabindex="-1">#</a>At a glance</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Organization</td>
+<td>Depends on the case you choose (below)</td>
+</tr>
+<tr>
+<td>Your role</td>
+<td>Security engineer, junior system administrator or forensic analyst</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>4 days</td>
+</tr>
+<tr>
+<td>Deliverable</td>
+<td>Your case&#39;s deliverable, a with-and-without-AI section, and one practice exam answer</td>
+</tr>
+</tbody></table>
+<h2 id="what-you-have"><a class="anchor" href="#what-you-have" aria-hidden="true" tabindex="-1">#</a>What you have</h2>
+<p>Three cases. Your team chooses one. Your teacher gives you the details and files for your case.</p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Your role and client</th>
+<th>What they need</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A · Connected farm equipment</strong></td>
+<td>Security engineer at Harvest Line Machinery, which makes Internet-connected tractors and sprayers</td>
+<td>Research how attackers could exploit connected farm machines, assess the risks, propose ways to reduce them, and write a report for your manager.</td>
+</tr>
+<tr>
+<td><strong>B · Login settings</strong></td>
+<td>Junior system administrator at Snapgram, the course&#39;s lab company</td>
+<td>Set the password and account-lockout rules on a drop-in office computer (a lab virtual machine) to match Snapgram&#39;s policy, and document and verify each setting.</td>
+</tr>
+<tr>
+<td><strong>C · Signs of an attack in logs</strong></td>
+<td>Forensic analyst for Ridgeway Parts, a factory</td>
+<td>Review device login logs from the factory network for signs of an attack, name the indicators of compromise, and report your findings and recommendations.</td>
+</tr>
+</tbody></table>
+<p>All three organizations, their people and their files are made up.</p>
+<h2 id="constraints"><a class="anchor" href="#constraints" aria-hidden="true" tabindex="-1">#</a>Constraints</h2>
+<ul>
+<li><strong>Your deliverable must do what your case asks for:</strong> a risk report (case A), configuration evidence with every setting verified (case B), or a forensic report (case C).</li>
+<li><strong>With and without AI.</strong> Do your own analysis first. Then ask AI, and record what each caught or missed. If your team works without AI, your teacher gives you a printed AI analysis to compare against.</li>
+<li><strong>What goes to AI.</strong> An outside chat assistant gets only made-up case details. Lab settings and log files go only to the class&#39;s local model.</li>
+<li><strong>Practice exam question.</strong> Answer one practice question in the style of the AP Exam&#39;s Device Security Analysis question, using your case.</li>
+<li><strong>Every finding needs evidence.</strong> A setting you didn&#39;t verify, or a log entry you can&#39;t point to, isn&#39;t a finding yet.</li>
+</ul>
+<blockquote>
+<p><strong>Heads up</strong></p>
+<p>Case A is research and analysis only: never test real farm equipment, vehicles or any real company&#39;s systems. Case B is done only on your assigned lab virtual machine. Case C&#39;s logs are made up and stay in the class folder. If anything you do seems to reach outside the lab, stop and tell your teacher right away.</p>
+</blockquote>
+<h2 id="checkpoints"><a class="anchor" href="#checkpoints" aria-hidden="true" tabindex="-1">#</a>Checkpoints</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>By the end of the day</th>
+<th>Show your teacher</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 · Choose and investigate</td>
+<td>Your team has chosen a case and finished its own analysis or first settings.</td>
+<td>Notes or settings list</td>
+</tr>
+<tr>
+<td>2 · Compare</td>
+<td>The AI analysis is done, and you have recorded what each caught or missed.</td>
+<td>Comparison</td>
+</tr>
+<tr>
+<td>3 · Deliver</td>
+<td>Your report or configuration evidence is drafted and checked against your evidence.</td>
+<td>Draft deliverable</td>
+</tr>
+<tr>
+<td>4 · Practice and submit</td>
+<td>The practice exam question is answered, and everything is final.</td>
+<td>Final deliverable and answer</td>
+</tr>
+</tbody></table>
+<h2 id="questions-to-investigate"><a class="anchor" href="#questions-to-investigate" aria-hidden="true" tabindex="-1">#</a>Questions to investigate</h2>
+<ol>
+<li>What can this device do, what can reach it, and what would an attacker gain?</li>
+<li>Which risks are most likely, and which would do the most damage?</li>
+<li>How would you prove that a setting or a fix actually works?</li>
+<li>Which log entries are normal, and which don&#39;t fit the pattern?</li>
+<li>What did the AI get wrong or leave out about your case?</li>
+</ol>
+<h2 id="toolbox"><a class="anchor" href="#toolbox" aria-hidden="true" tabindex="-1">#</a>Toolbox</h2>
+<p>Use what you need. You won&#39;t need all of these, and you may find others.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it&#39;s for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The <a href="/handouts/risk-report-template/">risk report template</a></td>
+<td>Case A&#39;s report</td>
+</tr>
+<tr>
+<td>Local password and lockout policy on the lab virtual machine (as in Lesson 4.2)</td>
+<td>Case B&#39;s settings</td>
+</tr>
+<tr>
+<td>A spreadsheet, or <code>grep</code> and <code>sort</code> on the lab virtual machine</td>
+<td>Sorting and filtering case C&#39;s logs</td>
+</tr>
+<tr>
+<td>The <a href="/handouts/finding-verification-log/">finding-verification log</a></td>
+<td>Recording each finding as confirmed, rejected or needing evidence</td>
+</tr>
+<tr>
+<td>The class&#39;s local model</td>
+<td>AI help with lab settings and log files</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Tip</strong></p>
+<p>Before you look for the attack in the logs, find out what a normal day looks like. The unusual entries stand out once you know the usual ones.</p>
+</blockquote>
+<h2 id="turn-in"><a class="anchor" href="#turn-in" aria-hidden="true" tabindex="-1">#</a>Turn in</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Your case&#39;s deliverable.</li>
+<li><input disabled="" type="checkbox"> Your with-and-without-AI section.</li>
+<li><input disabled="" type="checkbox"> Your practice exam answer.</li>
+<li><input disabled="" type="checkbox"> Your AI-use log, and your reflection, typed in the boxes below.</li>
+</ul>
+<h2 id="reflection"><a class="anchor" href="#reflection" aria-hidden="true" tabindex="-1">#</a>Reflection</h2>
+<ol>
+<li>What was the strongest piece of evidence in your work, and why?</li>
+<li>Describe one thing the AI got wrong or missed. How did you catch it?</li>
+<li>Which device security habit from this case would you use on your own devices?</li>
+</ol>
+<h2 id="how-youll-be-scored"><a class="anchor" href="#how-youll-be-scored" aria-hidden="true" tabindex="-1">#</a>How you&#39;ll be scored</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Beginning</th>
+<th>Developing</th>
+<th>Proficient</th>
+<th>Advanced</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Deliverable</td>
+<td>Missing parts of the case</td>
+<td>Covers the case, with gaps</td>
+<td>Delivers everything the case asks for, clear for the person who asked</td>
+<td>Clear, with recommendations ranked by risk</td>
+</tr>
+<tr>
+<td>Evidence and verification</td>
+<td>Claims without evidence</td>
+<td>Some findings or settings checked</td>
+<td>Every finding or setting backed by evidence</td>
+<td>Also shows what was ruled out, and why</td>
+</tr>
+<tr>
+<td>With and without AI</td>
+<td>Copied the AI&#39;s analysis</td>
+<td>Both analyses, but a thin comparison</td>
+<td>Both analyses; shows what each caught or missed</td>
+<td>Explains a pattern in what the AI missed and changes the team&#39;s process</td>
+</tr>
+<tr>
+<td>Practice exam answer</td>
+<td>Missing</td>
+<td>Answers part of the question</td>
+<td>Answers every part, using the case</td>
+<td>Precise answers with the right terms throughout</td>
+</tr>
+</tbody></table>
+<p>Your teacher may also score the practice exam answer with the College Board&#39;s published scoring approach.</p>
+<p>Credits: Harvest Line Machinery, Ridgeway Parts, Snapgram, their people and their files are made up for this course. The three cases follow the College Board&#39;s Unit 4 scenarios: Designing Secure Connected Farm Equipment, Configuring Authentication Settings and Analyzing Log Files for Indicators of Compromise. Part of the AI Education guide · <a href="https://parallax-labs.org/ai-edu/" rel="noopener">parallax-labs.org/ai-edu</a></p>
+</article>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

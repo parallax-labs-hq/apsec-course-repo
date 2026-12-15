@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Securing Applications and Data · AP Cybersecurity</title>
+  <meta name="description" content="You see how web apps and AI apps get tricked, then fix them. You lock down folders, encrypt files and messages, and spot attacks in logs.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-5/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="Securing Applications and Data · AP Cybersecurity">
+  <meta property="og:description" content="You see how web apps and AI apps get tricked, then fix them. You lock down folders, encrypt files and messages, and spot attacks in logs.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/" aria-current="page">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow">Unit 5 · March–April (CED: ~30 class periods) · ~40 days</p>
+        <h1>Securing Applications and Data</h1>
+        <p class="lede">You see how web apps and AI apps get tricked, then fix them. You lock down folders, encrypt files and messages, and spot attacks in logs.</p>
+      </header>
+      
+    <section class="panel"><div class="panel-bar"><span>You will be able to</span></div><div class="panel-body"><ul>
+      <li>explain how file and application vulnerabilities are exploited, and assess the risk</li><li>protect data by state and classification, choose access control models, and configure Linux permissions</li><li>apply symmetric and asymmetric encryption and explain key length</li><li>apply secure by design, secure by default and input sanitization, including for AI apps</li><li>detect attacks on data and applications with honeypots, hashes and log analysis</li><li>explain prompt injection against AI apps and layer controls to stop it</li></ul></div></section>
+    <section><h2>Labs and project</h2><div class="grid quick">
+      <a class="panel card " href="/unit-5/lab-5-module/"><span class="panel-bar">Lab files</span><span class="card-body"><b>Lab 5 Module · Mock Vulnerable AI App</b></span></a><a class="panel card " href="/unit-5/lab-5/"><span class="panel-bar">Lab 5</span><span class="card-body"><b>Prompt Injection and Layered Controls</b></span></a>
+      <a class="panel card accent" href="/unit-5/project/"><span class="panel-bar">Unit project</span><span class="card-body"><b>S5 - Securing Data</b><span>Choose one of two data security jobs and protect the data in the lab. Hand over a verified permission plan or proof of an encrypted message exchange, with a short risk summary and your own analysis next to an AI&#39;s.</span></span></a>
+    </div></section>
+    
+    <section><h2>Vela labs</h2><p class="muted">Hands-on labs on the Vela SOC platform. They open in the Parallax Labs guides.</p><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-14-need-to-know"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 14: Need to know</b><span>Scenario 5A</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-15-sealed-messages"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 15: Sealed messages</b><span>Scenario 5B</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-16-clean-the-inputs"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 16: Clean the inputs</b><span>Scenario Topics</span></span></a></div></section>
+    <section><h2>Lessons</h2><p class="muted">Open a lesson to see what you will be able to do by the end of it.</p><details class="lesson">
+      <summary><span class="num">5.1</span> Application and data vulnerabilities and attacks <span class="muted small">5.1 (5.1.A–5.1.C) · 6 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>explain how adversaries exploit file vulnerabilities: unencrypted drives, users with admin rights, weak access controls (5.1.A)</li>
+<li>explain how application attacks exploit vulnerabilities: SQL injection, cross-site scripting (reflected and stored), buffer overflow, directory traversal (5.1.B)</li>
+<li>assess and document risk from application and data vulnerabilities as high, moderate or low (5.1.C)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">5.2</span> Managerial controls and access controls <span class="muted small">5.2 (5.2.A–5.2.D) · 7 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>explain how a data&#39;s state (at rest, in transit, in use) and classification affect its protection, including regulated data such as PII, PHI and payment card data (5.2.A)</li>
+<li>identify managerial controls: cryptography policy and web application security policy (5.2.B)</li>
+<li>determine an access control model: role-based, rule-based, discretionary, mandatory (including Bell-LaPadula), and least privilege (5.2.C)</li>
+<li>configure Linux access controls with <code>ls -l</code>, <code>getfacl</code> and <code>chmod</code> (numeric and symbolic) (5.2.D)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">5.3</span> Protecting stored data with cryptography <span class="muted small">5.3 (5.3.A, 5.3.B) · 5 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>explain how encryption protects files: plaintext, key, ciphertext, keyspace, symmetric vs. asymmetric, block vs. stream ciphers (5.3.A)</li>
+<li>apply symmetric encryption (AES) to encrypt and decrypt a file with OpenSSL (5.3.B)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">5.4</span> Asymmetric cryptography <span class="muted small">5.4 (5.4.A–5.4.C) · 5 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>determine which key to use when sending or receiving encrypted data: encrypt with the receiver&#39;s public key; only the receiver&#39;s private key decrypts (5.4.A)</li>
+<li>explain why key length affects security: an n-bit key has 2ⁿ possible keys, guessing takes about half on average, recommended lengths rise over time, and lengths compare only within one algorithm (5.4.B)</li>
+<li>apply asymmetric encryption (RSA) with OpenSSL to generate a key pair and encrypt and decrypt a file (5.4.C)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">5.5</span> Protecting applications <span class="muted small">5.5 (5.5.A, 5.5.B) · 4 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>identify the secure by design and secure by default principles: security in every phase, ownership of customer security outcomes, transparency and accountability, leadership that prioritizes security, and protections turned on out of the box (5.5.A)</li>
+<li>explain how input sanitization protects applications by validating input and removing or rejecting dangerous characters, against SQL injection, XSS and directory traversal (5.5.B)</li>
+<li>explain why input filtering alone can&#39;t fully protect an AI app, and which other controls apply (SEC-3)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">5.6</span> Detecting attacks on data and applications <span class="muted small">5.6 (5.6.A–5.6.E) · 5 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>explain how to detect attacks on data: access logging and review, honeypot files, hash checks (5.6.A)</li>
+<li>determine detection controls by cost, data sensitivity and legal requirements (5.6.B)</li>
+<li>evaluate detection methods: speed, real-time vs. after the fact, and false negatives (5.6.C)</li>
+<li>identify whether a file was altered by verifying its hash (<code>sha256sum</code>, <code>Get-FileHash</code>, <code>shasum -a 256</code>) (5.6.D)</li>
+<li>identify SQL injection, XSS, buffer overflow and directory traversal in web server logs (5.6.E)</li>
+</ul>
+
+    </details></section>
+    <section class="prose"><h2>AI in this unit</h2><table>
+<thead>
+<tr>
+<th>AI type</th>
+<th>Used in</th>
+<th>No-AI alternative</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Local model (sandboxed helpdesk app on the lab server)</td>
+<td>Lab 5</td>
+<td>The mock vulnerable AI app</td>
+</tr>
+<tr>
+<td>Chat assistant (made-up excerpts only) or local model</td>
+<td>Lesson 5.6; project</td>
+<td>Printed AI output to verify</td>
+</tr>
+</tbody></table>
+</section>
+    <section class="prose"><h2>How this unit is assessed</h2><ul>
+<li><strong>Formative:</strong> query traces, permission plans, encryption evidence, log findings, verification logs.</li>
+<li><strong>Summative:</strong> Lab 5 security note (SEC-3), the scenario project, and the Unit 5 check.</li>
+</ul>
+</section>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

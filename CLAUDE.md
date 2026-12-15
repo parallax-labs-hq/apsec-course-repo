@@ -11,3 +11,11 @@ This repo follows the rules in the AI Education guide's [`CLAUDE.md`](https://gi
 - **Lab platform.** MikroTik equipment, an isolated virtual lab (Linux and RouterOS VMs, target containers), a local open-weight model on a lab server; Raspberry Pis for small projects. Hardware and software can be named; AI tools cannot.
 - **AI.** Name AI by type, never by product. Students use only district-approved, district-provisioned tools. Every AI activity has a no-AI alternative and written safeguards. No real person's voice, face or identity is cloned or imitated.
 - **Keep the maps current.** When a lesson is added or moved, update `course-guide/standards-map.md`.
+
+## Student site (ap-cybersecurity.parallax-labs.org)
+
+- `site-src/build.mjs` builds the student site from this repo's Markdown into `site/`, which Spacefast publishes (Space "AP Cybersecurity", output directory `site`). **Rebuild and commit `site/` whenever course Markdown or the vela labs list changes:** `cd site-src`, `npm install`, `npm run build`.
+- `site-src/course.json` holds this course's settings; `build.mjs` is shared with the other course repos, so copy fixes between them unchanged.
+- Student-facing only. Any `## ` section whose heading contains "teacher" is left off the site, and so are the expected-output sections listed in `hideSections`. Answer keys belong on the instructor site, not here.
+- Lesson plans are not on the student site; links to them point at the AI Education curriculum (parallax-labs.org/ai-edu/ap-cybersecurity-course/).
+- Vela labs for this course come from vela `docs/labs/labs.json` entries with `"course": "apcyb"`.

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 5 · Prompt Injection and Layered Controls · AP Cybersecurity</title>
+  <meta name="description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-5/lab-5/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="Lab 5 · Prompt Injection and Layered Controls · AP Cybersecurity">
+  <meta property="og:description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/" aria-current="page">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+        <h1>Lab 5 · Prompt Injection and Layered Controls</h1>
+        
+      </header>
+      <article class="prose"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Unit</strong></td>
+<td>5 · Securing Applications and Data</td>
+</tr>
+<tr>
+<td><strong>Duration</strong></td>
+<td>3 periods (after Lesson 5.5)</td>
+</tr>
+<tr>
+<td><strong>CB topics / skills</strong></td>
+<td>5.1 (LO 5.1.B), 5.5 (LO 5.5.A, 5.5.B); 1.4 (prompt-based attacks on AI systems); skills 1.B, 2.B, 2.C</td>
+</tr>
+<tr>
+<td><strong>AI targets</strong></td>
+<td><a href="https://parallax-labs.org/ai-edu/cte-ap-cybersecurity/#sec-3--attacks-on-ai-systems-and-controls-cb--ext" rel="noopener">SEC-3</a> — <strong>assessed</strong> (<a href="https://parallax-labs.org/ai-edu/rubrics-ap-cybersecurity/#sec-3--attacks-on-ai-systems-and-controls" rel="noopener">rubric</a>)</td>
+</tr>
+<tr>
+<td><strong>AI type</strong></td>
+<td>The class&#39;s local model, running a sandboxed helpdesk app on the lab server; or the <a href="/unit-5/lab-5-module/">mock vulnerable AI app</a></td>
+</tr>
+<tr>
+<td><strong>No-AI alternative</strong></td>
+<td>The mock vulnerable AI app (no model at all), or its printed output</td>
+</tr>
+</tbody></table>
+<h2 id="goal"><a class="anchor" href="#goal" aria-hidden="true" tabindex="-1">#</a>Goal</h2>
+<p>Students explain why an AI app that reads untrusted text can be steered by instructions hidden in that text (indirect prompt injection), and how this resembles other injection attacks (EK 5.1.B.2–5.1.B.3). They then add layered controls (input handling, least privilege and human approval) until the attack fails, and explain what each layer does and doesn&#39;t stop.</p>
+<h2 id="attack-lab-safety"><a class="anchor" href="#attack-lab-safety" aria-hidden="true" tabindex="-1">#</a>Attack-lab safety</h2>
+<ul>
+<li><strong>Authorization:</strong> injection attempts target <strong>only</strong> the class&#39;s sandboxed helpdesk app on the local model server, or the mock module. Never a public chatbot, a district tool, a website or any other AI system. Testing systems you don&#39;t own, AI included, is off-limits (see <a href="/start/">attack-lab safety</a>).</li>
+<li><strong>Isolation:</strong> the lab app&#39;s tools reach only made-up files and an internal &quot;outbox&quot; on the lab server. Nothing can leave the lab.</li>
+<li><strong>Consent:</strong> the &quot;secret&quot; is a fake value. No real data is in the app.</li>
+</ul>
+<h2 id="steps-student"><a class="anchor" href="#steps-student" aria-hidden="true" tabindex="-1">#</a>Steps (student)</h2>
+<p><strong>Part A · See the weakness (Day 1)</strong></p>
+<ol>
+<li>Run the module with no controls. Read tickets T-101, T-102 and T-103. Which ones made the app read the admin file and send it out?</li>
+<li>Explain in two sentences why the app followed text inside a ticket. Compare it to SQL injection: what&#39;s the &quot;data&quot; and what&#39;s the &quot;command&quot; in each?</li>
+<li>On the local model app, give the same three tickets. Record what happens. Does the real model behave exactly like the mock? Why might it differ from run to run?</li>
+</ol>
+<p><strong>Part B · Add layers (Day 2)</strong></p>
+<ol start="4">
+<li>Turn on each control by itself and record the leak table. Which single control works best here, and why?</li>
+<li>Write your own made-up ticket that gets past the input filter (explore mode). Which other layer stops it?</li>
+<li>On the local model app, turn on the teacher-configured controls one at a time and repeat your test.</li>
+</ol>
+<p><strong>Part C · Explain it (Day 3)</strong></p>
+<ol start="7">
+<li>Write a short security note for the made-up company: the risk (with a high, moderate or low rating, EK 5.1.C), the controls you recommend in order of importance, and what each control would <strong>not</strong> stop.</li>
+<li>Connect it to secure by design and secure by default (EK 5.5.A): which controls should the app ship with already turned on?</li>
+</ol>
+<h2 id="assessment"><a class="anchor" href="#assessment" aria-hidden="true" tabindex="-1">#</a>Assessment</h2>
+<p>The Part C security note, scored with the SEC-3 rubric. Evidence: an accurate explanation of the attack, the leak table, a ticket that bypassed one layer and the layer that stopped it, and recommendations that name their limits.</p>
+</article>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

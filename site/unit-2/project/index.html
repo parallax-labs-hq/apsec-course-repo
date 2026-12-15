@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>S2A - Snapgram Labs · AP Cybersecurity</title>
+  <meta name="description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-2/project/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="S2A - Snapgram Labs · AP Cybersecurity">
+  <meta property="og:description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/" aria-current="page">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow"><a href="/unit-2/">Unit 2</a> · Scenario 2A · Physical security risk report</p>
+        <h1>S2A - Snapgram Labs</h1>
+        
+      </header>
+      <div class="project-head">
+        <ul class="stats"><li><b>1</b><span>new lab building</span></li><li><b>2</b><span>analyses to compare</span></li><li><b>4</b><span>days</span></li></ul>
+        <a class="button" href="/unit-2/project/s2a-snapgram-labs-student.pdf" download>Download the printable brief (PDF)</a>
+      </div>
+      <article class="prose"><blockquote>
+<p><strong>Your mission</strong></p>
+<p>Assess the physical security of a research lab your company is buying. Hand leadership a <strong>risk report</strong> that names the building&#39;s weak spots, rates the risk from each, recommends layered controls and shows where to place monitoring equipment.</p>
+</blockquote>
+<blockquote>
+<p><strong>The situation</strong></p>
+<p>You are on the physical security team at Snapgram, the photo- and video-sharing app. Snapgram is buying a small camera-technology startup in the same town, and the startup&#39;s lab building becomes Snapgram&#39;s on the first of next month. The building holds prototype cameras and test phones, a small server room, and the records of ongoing projects.</p>
+<p>The head of security, Ms. Reyes, sent your team the building plans and the list of controls the building has today, with this note: &quot;Before we move anything in, I need to know what could go wrong in that building and what we should fix first. Leadership will want to see your reasoning, not just a shopping list.&quot;</p>
+<p>What are the building&#39;s physical vulnerabilities, how serious is each one, and what should Snapgram do about them?</p>
+</blockquote>
+<h2 id="at-a-glance"><a class="anchor" href="#at-a-glance" aria-hidden="true" tabindex="-1">#</a>At a glance</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Organization</td>
+<td>Snapgram, a made-up photo- and video-sharing company, buying a startup&#39;s lab</td>
+</tr>
+<tr>
+<td>Your role</td>
+<td>Physical security team</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>4 days</td>
+</tr>
+<tr>
+<td>Deliverable</td>
+<td>A risk report, using the course risk report template</td>
+</tr>
+</tbody></table>
+<h2 id="what-you-have"><a class="anchor" href="#what-you-have" aria-hidden="true" tabindex="-1">#</a>What you have</h2>
+<ul>
+<li><strong>The building plans</strong> and <strong>the list of current controls</strong>, from your teacher.</li>
+<li><strong>The <a href="/handouts/risk-report-template/">risk report template</a>.</strong> Your report follows its six parts.</li>
+<li><strong>The <a href="/handouts/ai-use-log/">AI-use log</a>.</strong></li>
+</ul>
+<h2 id="constraints"><a class="anchor" href="#constraints" aria-hidden="true" tabindex="-1">#</a>Constraints</h2>
+<ul>
+<li><strong>Your report must cover:</strong> the assets, the physical vulnerabilities, a risk rating for each (likelihood and impact, with evidence from the plans), physical and managerial controls, where monitoring equipment goes on the plan, and the <strong>residual risk</strong> that is left after your controls.</li>
+<li><strong>Your own analysis comes first.</strong> Finish your team&#39;s analysis before you ask AI for one.</li>
+<li><strong>Then compare it with AI.</strong> Give the chat assistant only the made-up building description, ask for a risk analysis, and compare: what your team caught that the AI missed, what the AI caught that you missed, and which AI suggestions were wrong or didn&#39;t fit Snapgram.</li>
+<li><strong>No AI? There is another path.</strong> If your team works without AI, your teacher gives you a printed AI analysis of the same building to compare against.</li>
+<li><strong>Teamwork with AI is logged.</strong> If AI helps your team organize notes or draft sections, record it in your AI-use log and credit it in the report.</li>
+<li><strong>Defense in depth.</strong> No single control should be the only thing standing between an intruder and an asset.</li>
+</ul>
+<blockquote>
+<p><strong>Heads up</strong></p>
+<p>The building, the company and the plans are made up. Don&#39;t test locks, doors, badge readers or cameras at school or anywhere else, and don&#39;t map real buildings. If you notice a real security weakness at school, tell your teacher and don&#39;t test it.</p>
+</blockquote>
+<h2 id="checkpoints"><a class="anchor" href="#checkpoints" aria-hidden="true" tabindex="-1">#</a>Checkpoints</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>By the end of the day</th>
+<th>Show your teacher</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 · Your analysis</td>
+<td>Team goals and roles are set, and your team&#39;s own vulnerability and risk analysis is done.</td>
+<td>Template parts 1 and 2</td>
+</tr>
+<tr>
+<td>2 · Compare</td>
+<td>The AI-assisted analysis and your comparison are done.</td>
+<td>Template parts 3 and 4</td>
+</tr>
+<tr>
+<td>3 · Plan</td>
+<td>Your final controls are chosen, and monitoring is placed on the plan.</td>
+<td>Part 5 and the marked-up plan</td>
+</tr>
+<tr>
+<td>4 · Review and submit</td>
+<td>Every AI-drafted section has been checked against your own analysis.</td>
+<td>Final report</td>
+</tr>
+</tbody></table>
+<h2 id="questions-to-investigate"><a class="anchor" href="#questions-to-investigate" aria-hidden="true" tabindex="-1">#</a>Questions to investigate</h2>
+<ol>
+<li>What in this building is worth stealing, damaging or seeing, and who might want it?</li>
+<li>How could someone get from the street to the most valuable room? How many barriers would they pass?</li>
+<li>Which weak spots are likely, and which would do the most damage? Which matter most when you weigh both?</li>
+<li>Which controls stop a break-in, which slow it down, and which only tell you it happened?</li>
+<li>What did the AI miss about this particular building, and why might it have missed it?</li>
+</ol>
+<h2 id="toolbox"><a class="anchor" href="#toolbox" aria-hidden="true" tabindex="-1">#</a>Toolbox</h2>
+<p>Use what you need. You won&#39;t need all of these, and you may find others.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it&#39;s for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Your risk notes from Lessons 2.1 to 2.4</td>
+<td>Threats, vulnerabilities, likelihood and impact</td>
+</tr>
+<tr>
+<td>A copy of the building plan you can mark up</td>
+<td>Placing controls and monitoring</td>
+</tr>
+<tr>
+<td>Control types: physical, managerial, technical</td>
+<td>Making sure your plan has layers</td>
+</tr>
+<tr>
+<td>Risk strategies: mitigate, transfer, avoid, accept</td>
+<td>Deciding what to do with each risk</td>
+</tr>
+<tr>
+<td>Your district-provisioned chat assistant (optional)</td>
+<td>The AI-assisted analysis</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Tip</strong></p>
+<p>Walk the plan as an intruder would, from the outside in, and write down every door, window and gap you pass. Then walk it again as a cleaner, a delivery driver and an employee who stayed late.</p>
+</blockquote>
+<h2 id="turn-in"><a class="anchor" href="#turn-in" aria-hidden="true" tabindex="-1">#</a>Turn in</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Your risk report, using the template, with the marked-up building plan.</li>
+<li><input disabled="" type="checkbox"> Your AI-use log, or your comparison with the printed AI analysis.</li>
+<li><input disabled="" type="checkbox"> Your reflection, typed in the boxes below.</li>
+</ul>
+<h2 id="reflection"><a class="anchor" href="#reflection" aria-hidden="true" tabindex="-1">#</a>Reflection</h2>
+<ol>
+<li>Which risk did your team rate highest, and what evidence convinced you?</li>
+<li>What did comparing your analysis with the AI&#39;s teach you about where AI helps and where it falls short?</li>
+<li>Which control would you fund first if Snapgram could afford only one, and why?</li>
+</ol>
+<h2 id="how-youll-be-scored"><a class="anchor" href="#how-youll-be-scored" aria-hidden="true" tabindex="-1">#</a>How you&#39;ll be scored</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Beginning</th>
+<th>Developing</th>
+<th>Proficient</th>
+<th>Advanced</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Vulnerabilities and risk ratings</td>
+<td>Few found, no ratings</td>
+<td>Found, but ratings lack evidence</td>
+<td>Found and rated, with evidence from the plans</td>
+<td>Ranked, with clear reasons for each rating</td>
+</tr>
+<tr>
+<td>Controls and monitoring</td>
+<td>Missing</td>
+<td>Single controls; monitoring unclear</td>
+<td>Layered controls; monitoring placed where it detects breaches</td>
+<td>Layered, with residual risk and a strategy for each risk</td>
+</tr>
+<tr>
+<td>Analysis with and without AI</td>
+<td>Copied the AI&#39;s analysis</td>
+<td>Both analyses, but a thin comparison</td>
+<td>Both analyses; shows what each caught or missed; AI used well in team work</td>
+<td>Explains a pattern in what the AI missed and changes the team&#39;s process to cover it</td>
+</tr>
+<tr>
+<td>Report</td>
+<td>Missing parts</td>
+<td>Most parts, unclear</td>
+<td>Every template part, clear for leadership</td>
+<td>Clear, with recommendations tied to each risk</td>
+</tr>
+<tr>
+<td>Teamwork</td>
+<td>No shared goals</td>
+<td>Goals or roles unclear</td>
+<td>Shared goals, clear roles, work finished</td>
+<td>Roles worked well and the team met every checkpoint</td>
+</tr>
+</tbody></table>
+<p>Credits: Snapgram, its people, the building and the plans are made up for this course. The scenario follows the College Board&#39;s Unit 2 scenario, Securing Xtensr Labs. Part of the AI Education guide · <a href="https://parallax-labs.org/ai-edu/" rel="noopener">parallax-labs.org/ai-edu</a></p>
+</article>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

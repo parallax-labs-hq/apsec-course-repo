@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>S5 - Securing Data · AP Cybersecurity</title>
+  <meta name="description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-5/project/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="S5 - Securing Data · AP Cybersecurity">
+  <meta property="og:description" content="AP Cybersecurity: units, labs, projects and handouts for students.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/" aria-current="page">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow"><a href="/unit-5/">Unit 5</a> · Scenario 5 · Choose one of two cases</p>
+        <h1>S5 - Securing Data</h1>
+        
+      </header>
+      <div class="project-head">
+        <ul class="stats"><li><b>2</b><span>cases to choose from</span></li><li><b>2</b><span>people per pair</span></li><li><b>4</b><span>days</span></li></ul>
+        <a class="button" href="/unit-5/project/s5-data-security-choice-student.pdf" download>Download the printable brief (PDF)</a>
+      </div>
+      <article class="prose"><blockquote>
+<p><strong>Your mission</strong></p>
+<p>Choose one of two data security jobs and protect the data in the lab. Hand over a <strong>verified permission plan</strong> or <strong>proof of an encrypted message exchange</strong>, with a short risk summary and your own analysis next to an AI&#39;s.</p>
+</blockquote>
+<blockquote>
+<p><strong>The situation</strong></p>
+<p>Two organizations need help keeping data in the right hands. One has research files that only certain staff may open. The other needs engineers to send messages that no one else can read. Your security lead assigned the work:</p>
+<p>&quot;Each pair takes one job. Don&#39;t just tell me it&#39;s secure. Show me, and tell me what risk is still left.&quot;</p>
+<p>Which job will your pair take, and how will you prove the data is protected?</p>
+</blockquote>
+<h2 id="at-a-glance"><a class="anchor" href="#at-a-glance" aria-hidden="true" tabindex="-1">#</a>At a glance</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Organization</td>
+<td>Depends on the case you choose (below)</td>
+</tr>
+<tr>
+<td>Your role</td>
+<td>Security team member or security engineer</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>4 days</td>
+</tr>
+<tr>
+<td>Deliverable</td>
+<td>A verified permission plan or key-exchange evidence, a risk summary, and a with-and-without-AI section</td>
+</tr>
+</tbody></table>
+<h2 id="what-you-have"><a class="anchor" href="#what-you-have" aria-hidden="true" tabindex="-1">#</a>What you have</h2>
+<p>Two cases. Your pair chooses one. Your teacher gives you the details and your lab virtual machines.</p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Your role and client</th>
+<th>What they need</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A · Research files</strong></td>
+<td>Security team member at Calder Pharmaceuticals</td>
+<td>On a computer that is cut off from every network, set access controls on the research folders so only the right staff get the right access. You do this on a Linux lab virtual machine with made-up staff and folders.</td>
+</tr>
+<tr>
+<td><strong>B · Encrypted messages</strong></td>
+<td>Security engineer at Tri-Valley Power and Water, a utility</td>
+<td>With your partner, make key pairs, share public keys, and send each other encrypted messages. You do this on the lab virtual machines.</td>
+</tr>
+</tbody></table>
+<p>Both organizations, their people, folders and messages are made up.</p>
+<h2 id="constraints"><a class="anchor" href="#constraints" aria-hidden="true" tabindex="-1">#</a>Constraints</h2>
+<ul>
+<li><strong>Your deliverable must prove it works:</strong> a permission plan with evidence that each person has exactly the access they should (case A), or evidence of the key exchange and the encrypted messages, with a short explanation of how it works (case B).</li>
+<li><strong>Risk summary.</strong> Say what your controls protect and what risk remains, rated high, moderate or low.</li>
+<li><strong>With and without AI.</strong> Do your own risk analysis first. Then ask AI, and record what each caught or missed. If you work without AI, your teacher gives you a printed AI analysis to compare against.</li>
+<li><strong>What goes to AI.</strong> An outside chat assistant gets only the made-up case details. Never paste keys, passwords or lab files into an outside AI tool.</li>
+</ul>
+<blockquote>
+<p><strong>Heads up</strong></p>
+<p>Work only on your assigned lab virtual machines. Private keys stay in your lab accounts, are never shared or copied, and are deleted at the end of the unit. The staff, folders and messages are made up; never use real names or real data.</p>
+</blockquote>
+<h2 id="checkpoints"><a class="anchor" href="#checkpoints" aria-hidden="true" tabindex="-1">#</a>Checkpoints</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>By the end of the day</th>
+<th>Show your teacher</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 · Plan</td>
+<td>Your pair has chosen a case and planned who gets what access, or how keys will be shared.</td>
+<td>Plan</td>
+</tr>
+<tr>
+<td>2 · Build</td>
+<td>Permissions are set, or keys are made and public keys shared.</td>
+<td>Settings or keys (public only)</td>
+</tr>
+<tr>
+<td>3 · Prove it</td>
+<td>Every permission is tested, or messages are sent and read.</td>
+<td>Test evidence</td>
+</tr>
+<tr>
+<td>4 · Compare and submit</td>
+<td>The risk summary and the AI comparison are done.</td>
+<td>Final deliverable</td>
+</tr>
+</tbody></table>
+<h2 id="questions-to-investigate"><a class="anchor" href="#questions-to-investigate" aria-hidden="true" tabindex="-1">#</a>Questions to investigate</h2>
+<ol>
+<li>Who needs to read, change or run each file or message, and who must never see it?</li>
+<li>What is the least access each person needs to do their job?</li>
+<li>How would you prove that someone without access really can&#39;t get in?</li>
+<li>What could still go wrong after your controls are in place?</li>
+<li>What did the AI&#39;s analysis miss about your case?</li>
+</ol>
+<h2 id="toolbox"><a class="anchor" href="#toolbox" aria-hidden="true" tabindex="-1">#</a>Toolbox</h2>
+<p>Use what you need. You won&#39;t need all of these, and you may find others.</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it&#39;s for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>ls -l</code>, <code>chmod</code>, <code>chown</code>, <code>groups</code></td>
+<td>Case A: seeing and setting permissions</td>
+</tr>
+<tr>
+<td><code>su</code> or <code>sudo -u</code> to act as a test user</td>
+<td>Case A: testing access as each person</td>
+</tr>
+<tr>
+<td><code>openssl</code> (as in Lesson 5.4)</td>
+<td>Case B: key pairs, encryption and decryption</td>
+</tr>
+<tr>
+<td>The <a href="/handouts/risk-report-template/">risk report template</a></td>
+<td>Your risk summary and comparison</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Tip</strong></p>
+<p>Test as the person who should be blocked, not just as the person who should get in. A permission that lets everyone in passes the second test and fails the first.</p>
+</blockquote>
+<h2 id="turn-in"><a class="anchor" href="#turn-in" aria-hidden="true" tabindex="-1">#</a>Turn in</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Your permission plan with test evidence, or your key-exchange evidence and explanation.</li>
+<li><input disabled="" type="checkbox"> Your risk summary.</li>
+<li><input disabled="" type="checkbox"> Your with-and-without-AI section and AI-use log.</li>
+<li><input disabled="" type="checkbox"> Your reflection, typed in the boxes below.</li>
+</ul>
+<h2 id="reflection"><a class="anchor" href="#reflection" aria-hidden="true" tabindex="-1">#</a>Reflection</h2>
+<ol>
+<li>What surprised you when you tested your controls?</li>
+<li>What risk is still left, and what would you do about it next?</li>
+<li>Describe one thing the AI got wrong or missed about your case.</li>
+</ol>
+<h2 id="how-youll-be-scored"><a class="anchor" href="#how-youll-be-scored" aria-hidden="true" tabindex="-1">#</a>How you&#39;ll be scored</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Beginning</th>
+<th>Developing</th>
+<th>Proficient</th>
+<th>Advanced</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Controls</td>
+<td>Not set up</td>
+<td>Set up, with gaps</td>
+<td>Set up so each person has exactly the access they need, or messages are encrypted correctly</td>
+<td>Least access throughout, with reasons for each choice</td>
+</tr>
+<tr>
+<td>Proof</td>
+<td>No evidence</td>
+<td>Some tests</td>
+<td>Every permission or message tested; evidence shown</td>
+<td>Also shows that blocked users are really blocked</td>
+</tr>
+<tr>
+<td>Risk summary</td>
+<td>Missing</td>
+<td>Risks named, not rated</td>
+<td>What is protected and what remains, rated</td>
+<td>Remaining risks ranked, with next steps</td>
+</tr>
+<tr>
+<td>With and without AI</td>
+<td>Copied the AI&#39;s analysis</td>
+<td>Both analyses, but a thin comparison</td>
+<td>Both analyses; shows what each caught or missed</td>
+<td>Explains a pattern in what the AI missed and changes the pair&#39;s process</td>
+</tr>
+</tbody></table>
+<p>Credits: Calder Pharmaceuticals, Tri-Valley Power and Water, their people, folders and messages are made up for this course. The two cases follow the College Board&#39;s Unit 5 scenarios: Protecting Sensitive Data and Sending Encrypted Messages. Part of the AI Education guide · <a href="https://parallax-labs.org/ai-edu/" rel="noopener">parallax-labs.org/ai-edu</a></p>
+</article>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>

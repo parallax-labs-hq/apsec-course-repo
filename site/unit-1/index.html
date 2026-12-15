@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Introduction to Security · AP Cybersecurity</title>
+  <meta name="description" content="You learn the tricks attackers use on people, including new ones powered by AI, and how defenders use AI too, always with a person checking.">
+  <meta name="theme-color" content="#0f1020">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ap-cybersecurity.parallax-labs.org/unit-1/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Cybersecurity">
+  <meta property="og:title" content="Introduction to Security · AP Cybersecurity">
+  <meta property="og:description" content="You learn the tricks attackers use on people, including new ones powered by AI, and how defenders use AI too, always with a person checking.">
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/course.css">
+  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <script src="/assets/course.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/" aria-label="AP Cybersecurity home">
+        <img src="/assets/logo.svg" alt="" width="34" height="34">
+        <span><b>AP Cybersecurity</b><small>AI Education · Parallax Labs</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+      <nav id="top-nav" aria-label="Main"><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/start/">Start here</a></li>
+        <li><a href="/#units">Units</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="/handouts/">Handouts</a></li>
+        <li><a href="/tools/">Tools</a></li>
+      </ul></nav>
+      <div class="search" role="search">
+        <label class="sr-only" for="q">Search the course</label>
+        <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
+        <ol id="q-results" class="q-results" hidden></ol>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side" aria-label="Course">
+  <p class="side-head">Course</p>
+  <ul><li><a href="/start/">Start here</a></li><li><a href="/calendar/">Calendar</a></li><li><a href="/handouts/">Handouts</a></li><li><a href="/tools/">Tools and Vela labs</a></li></ul>
+  <p class="side-head"><a href="/unit-1/" aria-current="page">Unit 1 · Introduction to Security</a></p>
+  <ul><li><a href="/unit-1/lab-1/">Lab 1 · Spot the AI-Enabled Attack</a></li></ul>
+  <p class="side-head"><a href="/unit-2/">Unit 2 · Securing Spaces</a></p>
+  <ul><li><a href="/unit-2/project/">Project · Snapgram Labs</a></li></ul>
+  <p class="side-head"><a href="/unit-3/">Unit 3 · Securing Networks</a></p>
+  <ul><li><a href="/unit-3/lab-3a/">Lab 3A · AI Reviews Our Firewall</a></li><li><a href="/unit-3/lab-3b/">Lab 3B · Set the Threshold: AI Threat Detection</a></li><li><a href="/unit-3/lab-3b-tool/" class="sub">Lab 3B</a></li><li><a href="/unit-3/project/">Project · Securing a Network</a></li></ul>
+  <p class="side-head"><a href="/unit-4/">Unit 4 · Securing Devices</a></p>
+  <ul><li><a href="/unit-4/hashing-demo/" class="sub">Hashing Demo: Why Passwords Are Stored as Salted Hashes</a></li><li><a href="/unit-4/project/">Project · Securing Devices</a></li></ul>
+  <p class="side-head"><a href="/unit-5/">Unit 5 · Securing Applications and Data</a></p>
+  <ul><li><a href="/unit-5/lab-5-module/" class="sub">Lab 5</a></li><li><a href="/unit-5/lab-5/">Lab 5 · Prompt Injection and Layered Controls</a></li><li><a href="/unit-5/project/">Project · Securing Data</a></li></ul>
+  <p class="side-head"><a href="/unit-6/">Unit 6 · After the Exam</a></p>
+  <ul><li><a href="/unit-6/project/">Project · Secure It, End to End</a></li></ul>
+  
+</nav>
+    <main id="main">
+      <header class="page-head">
+        <p class="eyebrow">Unit 1 · August–September (CED: ~10 class periods) · ~16 days</p>
+        <h1>Introduction to Security</h1>
+        <p class="lede">You learn the tricks attackers use on people, including new ones powered by AI, and how defenders use AI too, always with a person checking.</p>
+      </header>
+      
+    <section class="panel"><div class="panel-bar"><span>You will be able to</span></div><div class="panel-body"><ul>
+      <li>follow the attack-lab safety rules and the professional norms and laws of security work</li><li>recognize social engineering, explain why it works, and describe its impacts</li><li>recognize signs of password attacks, and explain how weak authentication is exploited and strengthened</li><li>identify adversary types and wireless attacks, and protect data on public networks</li><li>explain how adversaries use AI to augment attacks, and how to protect against them</li><li>explain how defenders use AI to detect and respond faster, with a human reviewing its work</li></ul></div></section>
+    <section><h2>Labs and project</h2><div class="grid quick">
+      <a class="panel card " href="/unit-1/lab-1/"><span class="panel-bar">Lab 1</span><span class="card-body"><b>Spot the AI-Enabled Attack</b></span></a>
+      
+    </div></section>
+    
+    <section><h2>Vela labs</h2><p class="muted">Hands-on labs on the Vela SOC platform. They open in the Parallax Labs guides.</p><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-01-phish-in-the-queue"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 1: Phish in the queue</b><span>Scenario 1A</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-02-whos-guessing"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 2: Who&#39;s guessing?</b><span>Scenario 1B</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-03-twin-networks"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 3: Twin networks</b><span>Scenario 1C</span></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-04-machine-speed"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 4: Machine speed</b><span>Scenario 1D</span></span></a></div></section>
+    <section><h2>Lessons</h2><p class="muted">Open a lesson to see what you will be able to do by the end of it.</p><details class="lesson">
+      <summary><span class="num">1.0</span> Course launch: safety, norms, AI rules and the lab <span class="muted small">— · 2 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>explain the three attack-lab rules (authorization, isolation, consent) and why security professionals need them</li>
+<li>describe professional norms and the kinds of laws that apply to security work (unauthorized access; personal, health, student and financial data; payment card standards)</li>
+<li>describe the parts of the isolated cyber lab and how they&#39;re kept separate from the school network</li>
+<li>set team objectives and roles for the year</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">1.1</span> Understanding social engineering <span class="muted small">1.1 (1.1.A–1.1.C) · 2 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>recognize common social engineering indicators, including intimidation and urgency, in email, text and social media (1.1.A)</li>
+<li>explain how these tactics exploit human psychology: fear of consequences, and pressure to act before checking (1.1.B)</li>
+<li>describe the impacts on victims: personal details used for impersonation and security questions, one-time codes given away, and credentials stolen by malware or links (1.1.C)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">1.2</span> Suspicious website logins <span class="muted small">1.2 (1.2.A–1.2.C) · 2 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>recognize signs of an online password attack: many failed logins in a short time, logins at unusual hours, logins from unknown devices (1.2.A)</li>
+<li>explain how predictable passwords (names, pets, family, dates) are exploited by dictionaries built from personal information and by automated guessing (1.2.B)</li>
+<li>explain how to strengthen authentication: long, random, unique passwords or passphrases; a password manager; no personal words or dates; MFA (1.2.C)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">1.3</span> Best practices for public networks <span class="muted small">1.3 (1.3.A–1.3.C) · 2 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>identify the type of adversary behind an attack, by skill level (purchased tools vs. new tools and zero-days) and motive (greed, recognition, cause, revenge, politics, beliefs) (1.3.A)</li>
+<li>identify wireless attacks: evil twin (which can&#39;t read HTTPS traffic), jamming (a denial of service), war driving (1.3.B)</li>
+<li>describe how to protect data on public Wi-Fi: check the exact network name, consider the data&#39;s sensitivity on unencrypted networks (DNS queries can be exposed), and know what a VPN does and doesn&#39;t hide (1.3.C)</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">1.4</span> AI-based cybersecurity attacks <span class="muted small">1.4 (1.4.A, 1.4.B) · 3 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>explain how adversaries use AI to augment attacks (1.4.A):<ul>
+<li>voice and video impersonation built from samples, threatening money and voice-based authentication</li>
+<li>AI-written phishing in any language, without the old giveaways</li>
+<li>prompt extraction, which pulls sensitive information out of language models</li>
+<li>planting false content so it enters training data (data poisoning)</li>
+<li>AI-driven reconnaissance from public and social media data</li>
+<li>AI help writing malware and finding vulnerabilities</li>
+</ul>
+</li>
+<li>explain protections (1.4.B): a shared secret word for high-stakes requests, MFA (a voice alone shouldn&#39;t grant access), keeping personal and sensitive data out of AI tools that may train on inputs, and verifying AI output against reputable non-AI sources</li>
+</ul>
+
+    </details>
+<details class="lesson">
+      <summary><span class="num">1.5</span> Leveraging AI in cyber defense <span class="muted small">1.5 (1.5.A, 1.5.B) · 2 days</span></summary>
+      <p>Students will be able to:</p>
+<ul>
+<li>explain how defenders use AI (1.5.A): reviewing firewall rules and access controls, analyzing code for vulnerabilities, and suggesting detection rules, with a technician, programmer or detection engineer reviewing before anything is applied</li>
+<li>explain how AI enables faster, more accurate detection and response (1.5.B): there are more events than people can review, AI sorts likely malicious from harmless, and it alerts staff or triggers actions</li>
+<li>use AI as a collaboration tool on a team task (skill 4.C)</li>
+</ul>
+
+    </details></section>
+    <section class="prose"><h2>AI in this unit</h2><table>
+<thead>
+<tr>
+<th>AI type</th>
+<th>Used in</th>
+<th>No-AI alternative</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chat assistant</td>
+<td>Lessons 1.0 (risk practice), 1.5</td>
+<td>Printed saved AI responses</td>
+</tr>
+<tr>
+<td>None (teacher-prepared samples)</td>
+<td>Lesson 1.4; Lab 1</td>
+<td>—</td>
+</tr>
+</tbody></table>
+<p><strong>Consent rule:</strong> the voice and video samples in Lesson 1.4 and Lab 1 are synthetic (made with a teacher-controlled text-to-speech voice of a fictional person), the teacher&#39;s own consented samples, or public examples already labeled as fake. No student&#39;s or real person&#39;s voice, face or name is used.</p>
+</section>
+    <section class="prose"><h2>How this unit is assessed</h2><ul>
+<li><strong>Formative:</strong> exit checks; scenario cases 1A–1E.</li>
+<li><strong>Scored on the AI target rubrics:</strong> <a href="https://parallax-labs.org/ai-edu/rubrics-ap-cybersecurity/#sec-2--recognize-ai-enabled-attacks" rel="noopener">SEC-2</a> in Lab 1.</li>
+<li><strong>Summative:</strong> the Unit 1 check.</li>
+</ul>
+</section>
+    </main>
+  </div>
+  <footer class="foot">
+    <p>Part of the <a href="https://parallax-labs.org/ai-edu/ap-cybersecurity-course/">AI Education curriculum</a> (teacher lesson plans, AI targets and rubrics).
+    Source: <a href="https://github.com/parallax-labs-hq/apsec-course-repo">parallax-labs-hq/apsec-course-repo</a> · MIT License.</p>
+    <p class="muted">Parallax Labs · an independent project. Attack techniques are practiced only on lab systems the class owns, inside the isolated lab.</p>
+  </footer>
+</body>
+</html>
