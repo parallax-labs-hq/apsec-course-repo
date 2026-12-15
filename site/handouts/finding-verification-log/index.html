@@ -15,10 +15,11 @@
   <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/course.css">
-  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <style>:root{--lean: #f472d0; --lean-2: #f43f5e; --lean-gradient: linear-gradient(90deg, #f472d0, #f43f5e);}</style>
   <script src="/assets/course.js" defer></script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="icon-lean" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="48" y2="48"><stop offset="0" style="stop-color:var(--lean)"/><stop offset="1" style="stop-color:var(--lean-2)"/></linearGradient></defs></svg>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="top">
     <div class="top-inner">
@@ -36,6 +37,7 @@
         <li><a href="/tools/">Tools</a></li>
         <li><a href="/ap-exam/">AP Exam</a></li>
       </ul></nav>
+      <p class="clock" aria-hidden="true"><span class="status-dot"></span><span data-clock>--:--:--</span></p>
       <div class="search" role="search">
         <label class="sr-only" for="q">Search the course</label>
         <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
@@ -43,6 +45,7 @@
       </div>
     </div>
   </header>
+  
   <div class="layout">
     <nav class="side" aria-label="Course">
   <p class="side-head">Course</p>
@@ -63,6 +66,7 @@
 </nav>
     <main id="main">
       <header class="page-head">
+        
         <p class="eyebrow"><a href="/handouts/">Handouts</a></p>
         <h1>Finding-Verification Log (SEC-4)</h1>
         

@@ -270,6 +270,17 @@ async function velaLabs() {
   return (json?.labs || []).filter((l) => l.course === COURSE.velaCourse);
 }
 
+// ---------- art ----------
+// Course art lives in site-src/assets/art/: hero.webp (21:9) and unit-N.webp (16:9).
+// A missing unit picture falls back to a plain panel on cards and the hero on banners.
+const art = (name) => (existsSync(join(SRC, "assets", "art", `${name}.webp`)) ? `/assets/art/${name}.webp` : null);
+const MONTHS = ["august", "september", "october", "november", "december", "january", "february", "march", "april", "may", "june", "july"];
+// "October-December" -> [2, 4] (school-year month index, August = 0)
+const monthSpan = (text = "") => {
+  const found = (text.toLowerCase().match(/[a-z]+/g) || []).map((w) => MONTHS.findIndex((m) => m.startsWith(w.slice(0, 3)))).filter((i) => i >= 0);
+  return found.length ? [Math.min(...found), Math.max(...found)] : null;
+};
+
 // ---------- page shell ----------
 const NAV = [
   ["/", "Home"],
@@ -294,7 +305,7 @@ function sidebar(active) {
 </nav>`;
 }
 
-function page({ url, title, eyebrow = "", lede = "", body, search = "", wide = false }) {
+function page({ url, title, eyebrow = "", lede = "", body, search = "", wide = false, hero = "", banner = "" }) {
   const full = url === "/" ? `${COURSE.name} · Student site` : `${title} · ${COURSE.name}`;
   const desc = plain(lede || `${COURSE.name}: units, labs, projects and handouts for students.`).slice(0, 200);
   if (search !== null) searchIndex.push({ url, title, text: (search || plain(body)).slice(0, 4000) });
@@ -319,6 +330,7 @@ function page({ url, title, eyebrow = "", lede = "", body, search = "", wide = f
   <script src="/assets/course.js" defer></script>
 </head>
 <body>
+  ${ICON_DEFS}
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="top">
     <div class="top-inner">
@@ -330,6 +342,7 @@ function page({ url, title, eyebrow = "", lede = "", body, search = "", wide = f
       <nav id="top-nav" aria-label="Main"><ul>
         ${NAV.map(([h, t]) => `<li><a href="${h}"${h === url ? ' aria-current="page"' : ""}>${t}</a></li>`).join("\n        ")}
       </ul></nav>
+      <p class="clock" aria-hidden="true"><span class="status-dot"></span><span data-clock>--:--:--</span></p>
       <div class="search" role="search">
         <label class="sr-only" for="q">Search the course</label>
         <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
@@ -337,10 +350,12 @@ function page({ url, title, eyebrow = "", lede = "", body, search = "", wide = f
       </div>
     </div>
   </header>
+  ${hero}
   <div class="layout${wide ? " layout-wide" : ""}">
     ${sidebar(url)}
     <main id="main">
-      ${eyebrow || title ? `<header class="page-head">
+      ${!hero && (eyebrow || title) ? `<header class="page-head${banner ? " has-banner" : ""}">
+        ${banner ? `<div class="banner" style="background-image:url('${banner}')" aria-hidden="true"></div>` : ""}
         ${eyebrow ? `<p class="eyebrow">${eyebrow}</p>` : ""}
         <h1>${esc(title)}</h1>
         ${lede ? `<p class="lede">${lede}</p>` : ""}
@@ -361,15 +376,37 @@ function page({ url, title, eyebrow = "", lede = "", body, search = "", wide = f
   writeFileSync(join(dir, "index.html"), html);
 }
 
-const card = (href, label, title, text = "", cls = "") =>
-  `<a class="panel card ${cls}" href="${href}"><span class="panel-bar">${label}</span><span class="card-body"><b>${title}</b>${text ? `<span>${text}</span>` : ""}</span></a>`;
+// ---------- vector parts (milo's picks 2026-12-15: divider A, buttons A, pop-up B, icons A/B) ----------
+// Icons are 48x48 line drawings. Style A (default) strokes with the course gradient;
+// add class "icon-b" for style B (white line, course-color detail) where colors shift.
+const ICONS = {
+  router: '<rect x="6" y="26" width="36" height="12" rx="2"/><path class="acc" d="M12 32h4M20 32h2"/><path d="M15 26v-6M33 26v-6"/><path class="acc" d="M10 16a14 14 0 0 1 10-6M38 16a14 14 0 0 0-10-6"/>',
+  switch: '<rect x="4" y="18" width="40" height="12" rx="2"/><path class="acc" d="M9 24h3M15 24h3M21 24h3M27 24h3"/><path d="M34 24h5"/>',
+  cable: '<path d="M16 6h16v12H16zM20 18v6h8v-6M24 24v8c0 6-12 4-12 10"/><path class="acc" d="M19 10v4M23 10v4M27 10v4"/>',
+  wifi: '<path d="M8 20a23 23 0 0 1 32 0"/><path class="acc" d="M13 26a16 16 0 0 1 22 0"/><path d="M18 32a9 9 0 0 1 12 0"/><circle class="acc" cx="24" cy="38" r="2"/>',
+  secure: '<path d="M24 5l15 6v11c0 10-7 17-15 21C16 39 9 32 9 22V11z"/><path class="acc" d="M18 24l5 5 8-10"/>',
+  terminal: '<rect x="5" y="9" width="38" height="30" rx="3"/><path d="M5 16h38"/><path class="acc" d="M12 24l5 4-5 4M21 32h9"/>',
+  calendar: '<rect x="6" y="10" width="36" height="31" rx="3"/><path d="M6 19h36M15 6v8M33 6v8"/><path class="acc" d="M13 26h4M22 26h4M31 26h4M13 33h4M22 33h4"/>',
+  print: '<path d="M14 18V6h20v12"/><rect x="6" y="18" width="36" height="16" rx="3"/><path d="M14 28h20v14H14z"/><path class="acc" d="M18 33h12M18 37h8"/>',
+  flag: '<path d="M10 43V6"/><path class="acc" d="M10 8h26l-5 8 5 8H10"/>',
+  layers: '<path d="M24 6l18 9-18 9-18-9z"/><path class="acc" d="M6 24l18 9 18-9"/><path d="M6 33l18 9 18-9"/>',
+};
+const icon = (name, cls = "") => `<svg class="icon ${cls}" viewBox="0 0 48 48" aria-hidden="true" focusable="false">${ICONS[name] || ""}</svg>`;
+// One shared gradient for style A icons, in the course colors.
+const ICON_DEFS = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="icon-lean" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="48" y2="48"><stop offset="0" style="stop-color:var(--lean)"/><stop offset="1" style="stop-color:var(--lean-2)"/></linearGradient></defs></svg>`;
+// Section divider A: a patch cable with a packet running along it.
+const divider = () => `<div class="divider" aria-hidden="true"><span class="jack"></span><span class="packet"></span></div>`;
+
+const card = (href, label, title, text = "", cls = "", ico = "", attrs = "") =>
+  `<a class="panel card ${cls}" href="${href}"${attrs}><span class="panel-bar">${label}</span><span class="card-body">${ico ? icon(ico) : ""}<b>${title}</b>${text ? `<span>${text}</span>` : ""}</span></a>`;
 
 // ---------- build ----------
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(join(OUT, "assets", "fonts"), { recursive: true });
+mkdirSync(join(OUT, "assets", "art"), { recursive: true });
 for (const f of readdirSync(join(SRC, "assets"), { recursive: true })) {
   const from = join(SRC, "assets", f);
-  if (/\.(css|js|svg|woff2|txt)$/.test(f)) copyFileSync(from, join(OUT, "assets", f));
+  if (/\.(css|js|svg|woff2|txt|webp)$/.test(f)) copyFileSync(from, join(OUT, "assets", f));
 }
 
 const vela = await velaLabs();
@@ -379,12 +416,71 @@ for (const l of vela) {
   l.unit = t ? t.split(":")[1].split(".")[0] : null;
   l.href = `https://parallax-labs.org/guides/#${l.slug}`;
 }
-const velaCard = (l) => card(l.href, `Vela lab · ${l.minutes ? `${l.minutes} min` : esc(l.mode || "")}`, esc(l.title), l.scenario ? `Scenario ${esc(l.scenario.split(" ")[0])}` : "");
+// Vela lab cards open a pop-up preview (pop-up style B: alert card, gradient rail).
+// Without JavaScript the card is a plain link to the guide.
+const velaCard = (l) => card(l.href, `Vela lab · ${l.minutes ? `${l.minutes} min` : esc(l.mode || "")}`, esc(l.title), l.scenario ? `Scenario ${esc(l.scenario.split(" ")[0])}` : "", "", "", ` data-modal="m-${esc(l.id)}"`)
+  + `<dialog class="modal" id="m-${esc(l.id)}" aria-labelledby="m-${esc(l.id)}-t">
+    <div class="modal-bar"><span class="tag">${esc(l.mode || "Lab")}</span><span>Vela lab${l.minutes ? ` · ${l.minutes} min` : ""}</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-${esc(l.id)}-t">${esc(l.title)}</h3>
+      ${l.scenario ? `<p><b>Scenario:</b> ${esc(l.scenario)}</p>` : ""}
+      ${(l.devices || []).length ? `<p class="small"><span class="muted">Devices:</span> ${l.devices.map((d) => `<code>${esc(d)}</code>`).join(" ")}</p>` : ""}
+      ${(l.tools || []).length ? `<p class="small"><span class="muted">Tools:</span> ${l.tools.map((t) => esc(t.replace(/\s*\(to build\)/, ""))).join(", ")}</p>` : ""}
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="${l.href}">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog>`;
 
 // Home
 {
-  const unitCards = units.map((u) => `<article class="panel unit">
-    <div class="panel-bar"><span>Unit ${u.n}</span><span>${esc(u.months)}${u.days ? ` · ${u.days}` : ""}</span></div>
+  const heroArt = art("hero");
+  const labCount = units.reduce((n, u) => n + u.labs.filter((l) => !l.tools).length, 0);
+  const projectCount = units.filter((u) => u.project).length + bigProjects.length;
+  const words = COURSE.name.split(" ");
+  const consoleRows = units.map((u) => {
+    const span = monthSpan(u.months);
+    return `<li class="job"${span ? ` data-from="${span[0]}" data-to="${span[1]}"` : ""}>
+        <span class="job-id">U${u.n}</span>
+        <a class="job-name" href="${u.url}">${esc(u.title)}</a>
+        <span class="job-when">${esc(u.months.replace(/\s*\(.*?\)/g, ""))}</span>
+        <span class="job-state" data-state>Queued</span>
+      </li>`;
+  }).join("\n      ");
+  const hero = `<section class="hero">
+    ${heroArt ? `<div class="hero-art" style="background-image:url('${heroArt}')" aria-hidden="true"></div>` : ""}
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">${esc(COURSE.eyebrow)}</p>
+        <h1>${esc(words.slice(0, -1).join(" "))} <span class="lean-text">${esc(words[words.length - 1])}</span></h1>
+        <p class="lede">${esc(COURSE.lede)}</p>
+        <p class="actions">
+          <a class="button" href="/start/">Start here</a>
+          <a class="button button-ghost" href="#units">See the units</a>
+        </p>
+      </div>
+      <div class="panel console">
+        <div class="panel-bar"><span>Course monitor</span><span class="live-tag"><span class="live-dot"></span>School year</span></div>
+        <div class="panel-body">
+          <ol class="jobs">
+      ${consoleRows}
+          </ol>
+          <div class="console-foot"><span data-console-note>Units run in order through the year.</span><span class="spark" aria-hidden="true"></span></div>
+        </div>
+      </div>
+    </div>
+    <ul class="stat-row">
+      <li class="panel stat">${icon("layers")}<span class="stat-label">Units</span><b class="stat-value">${units.length}</b><span class="stat-note">${esc(fact("Length") ? plain(inline(fact("Length"), "README.md")) : "Full year")}</span></li>
+      <li class="panel stat">${icon((COURSE.icons || {}).labs || "cable")}<span class="stat-label">Labs</span><b class="stat-value">${labCount}</b><span class="stat-note">hands-on, in class</span></li>
+      ${vela.length ? `<li class="panel stat">${icon("terminal")}<span class="stat-label">Vela labs</span><b class="stat-value">${vela.length}</b><span class="stat-note">on the SOC platform</span></li>` : ""}
+      <li class="panel stat">${icon("flag")}<span class="stat-label">Projects</span><b class="stat-value">${projectCount}</b><span class="stat-note">team scenarios</span></li>
+    </ul>
+  </section>`;
+  const unitCards = units.map((u) => {
+    const pic = art(`unit-${u.n}`);
+    return `<article class="panel unit reveal">
+    <a class="unit-art${pic ? "" : " unit-art-blank"}" href="${u.url}" tabindex="-1" aria-hidden="true"${pic ? ` style="background-image:url('${pic}')"` : ""}>${pic ? "" : `<span>${u.n}</span>`}</a>
+    <div class="panel-bar"><span>Unit ${u.n}</span><span>${esc(u.months.replace(/\s*\(.*?\)/g, ""))}${u.days ? ` · ${u.days}` : ""}</span></div>
     <div class="panel-body">
       <h3><a href="${u.url}">${esc(u.title)}</a></h3>
       <p>${inline(u.forStudents.replace(/^you /, "You "), u.url)}</p>
@@ -394,21 +490,24 @@ const velaCard = (l) => card(l.href, `Vela lab · ${l.minutes ? `${l.minutes} mi
         ${u.project ? `<li><a class="chip-project" href="${u.project.url}">Project ${esc(u.project.title.split(" - ")[0])}</a></li>` : ""}
       </ul>
     </div>
-  </article>`).join("\n");
+  </article>`;
+  }).join("\n");
   const body = `
   <section class="grid quick">
-    ${card("/start/", "Day 1", "Start here", esc(COURSE.startCard), "accent")}
-    ${card("/calendar/", "When", "Course calendar", "What we work on each month.")}
-    ${card("/handouts/", "Print", "Handouts", esc(COURSE.handoutsCard))}
-    ${card("/tools/", "Use", COURSE.tools.title, esc(COURSE.tools.card))}
-    ${COURSE.apExam ? card("/ap-exam/", "May", "AP Exam", esc(COURSE.apExam.card)) : ""}
+    ${card("/start/", "Day 1", "Start here", esc(COURSE.startCard), "accent", "terminal")}
+    ${card("/calendar/", "When", "Course calendar", "What we work on each month.", "", "calendar")}
+    ${card("/handouts/", "Print", "Handouts", esc(COURSE.handoutsCard), "", "print")}
+    ${card("/tools/", "Use", COURSE.tools.title, esc(COURSE.tools.card), "", (COURSE.icons || {}).tools || "router")}
+    ${COURSE.apExam ? card("/ap-exam/", "May", "AP Exam", esc(COURSE.apExam.card), "", "flag") : ""}
   </section>
+  ${divider()}
   <section id="units">
-    <h2>Units</h2>
+    <div class="section-head"><p class="eyebrow">The year</p><h2>Units</h2></div>
     <div class="grid units">${unitCards}</div>
   </section>
-  ${bigProjects.length ? `<section><h2>Projects</h2><div class="grid quick">${bigProjects.map((p) => card(p.url, esc(p.subtitle || "Project"), esc(p.title), esc(p.intro), "accent")).join("")}</div></section>` : ""}
-  <section class="panel">
+  ${divider()}
+  ${bigProjects.length ? `<section><div class="section-head"><p class="eyebrow">Across units</p><h2>Projects</h2></div><div class="grid quick">${bigProjects.map((p) => card(p.url, esc(p.subtitle || "Project"), esc(p.title), esc(p.intro), "accent")).join("")}</div></section>` : ""}
+  <section class="panel reveal">
     <div class="panel-bar"><span>AI skills you are scored on</span><span>${netTargets.length ? `${netTargets[0].id} to ${netTargets[netTargets.length - 1].id}` : ""}</span></div>
     <div class="panel-body">
       <p>Every AI activity has a no-AI path, and you always check AI suggestions before you act on them. These are the AI skills, with the rubric each one is scored on.</p>
@@ -417,7 +516,7 @@ const velaCard = (l) => card(l.href, `Vela lab · ${l.minutes ? `${l.minutes} mi
       </tbody></table>
     </div>
   </section>
-  <section class="panel">
+  <section class="panel reveal">
     <div class="panel-bar"><span>About the course</span></div>
     <div class="panel-body"><dl class="facts">
       ${COURSE.facts.map((f) => `<div><dt>${esc(f)}</dt><dd>${inline(fact(f), "README.md")}</dd></div>`).join("\n      ")}
@@ -426,7 +525,7 @@ const velaCard = (l) => card(l.href, `Vela lab · ${l.minutes ? `${l.minutes} mi
   page({
     url: "/", title: COURSE.name, eyebrow: esc(COURSE.eyebrow),
     lede: esc(COURSE.lede),
-    body,
+    body, hero,
   });
 }
 
@@ -471,6 +570,7 @@ for (const u of units) {
     ${u.assessMd ? `<section class="prose"><h2>How this unit is assessed</h2>${md(u.assessMd, `units/${u.dir}/README.md`)}</section>` : ""}`;
   page({
     url: u.url, title: u.title, eyebrow: `Unit ${u.n} · ${esc(u.months)}${u.days ? ` · ${u.days}` : ""}`,
+    banner: art(`unit-${u.n}`) || art("hero"),
     lede: inline(u.forStudents.replace(/^you /, "You "), u.url), body,
   });
 

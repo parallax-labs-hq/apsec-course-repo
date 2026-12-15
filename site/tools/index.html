@@ -15,10 +15,11 @@
   <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/course.css">
-  <style>:root{--lean: #a78bfa; --lean-2: #f472d0; --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);}</style>
+  <style>:root{--lean: #f472d0; --lean-2: #f43f5e; --lean-gradient: linear-gradient(90deg, #f472d0, #f43f5e);}</style>
   <script src="/assets/course.js" defer></script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="icon-lean" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="48" y2="48"><stop offset="0" style="stop-color:var(--lean)"/><stop offset="1" style="stop-color:var(--lean-2)"/></linearGradient></defs></svg>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="top">
     <div class="top-inner">
@@ -36,6 +37,7 @@
         <li><a href="/tools/" aria-current="page">Tools</a></li>
         <li><a href="/ap-exam/">AP Exam</a></li>
       </ul></nav>
+      <p class="clock" aria-hidden="true"><span class="status-dot"></span><span data-clock>--:--:--</span></p>
       <div class="search" role="search">
         <label class="sr-only" for="q">Search the course</label>
         <input id="q" type="search" placeholder="Search labs, handouts, topics…" autocomplete="off">
@@ -43,6 +45,7 @@
       </div>
     </div>
   </header>
+  
   <div class="layout">
     <nav class="side" aria-label="Course">
   <p class="side-head">Course</p>
@@ -63,11 +66,442 @@
 </nav>
     <main id="main">
       <header class="page-head">
+        
         <p class="eyebrow">Equipment and software</p>
         <h1>Tools and Vela labs</h1>
         <p class="lede">What you work with in the lab, with official links only. Install software only on devices your teacher approves.</p>
       </header>
-      <section><h2>Vela labs</h2><p><a href="https://parallax-labs.org/#vela">Vela</a> is the Parallax Labs SOC platform: you watch, detect and explain traffic on the lab network. Labs open in the Parallax Labs guides.</p><h3>Unit 1 · Introduction to Security</h3><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-02-phish-in-the-queue"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 2: Phish in the queue</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-03-whos-guessing"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 3: Who&#39;s guessing?</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-04-twin-networks"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 4: Twin networks</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-05-threat-brief"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 5: Threat brief</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-06-machine-speed"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 6: Machine speed</b></span></a></div><h3>Unit 2 · Securing Spaces</h3><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-01-rules-of-engagement"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 1: Rules of engagement</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-07-anatomy-of-an-attack"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 7: Anatomy of an attack</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-08-risk-register"><span class="panel-bar">Vela lab · 200 min</span><span class="card-body"><b>Lab 8: Risk register</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-09-tailgate-drill"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 9: Tailgate drill</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-10-the-drop-box"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 10: The drop box</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-11-guard-the-room"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 11: Guard the room</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-12-badge-trail"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 12: Badge trail</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-43-red-vs-blue"><span class="panel-bar">Vela lab · 200 min</span><span class="card-body"><b>Lab 43: Red vs Blue: Defend Snapgram</b></span></a></div><h3>Unit 3 · Securing Networks</h3><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-13-scan-before-they-do"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 13: Scan before they do</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-14-on-the-path"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 14: On the path</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-15-wrong-answers"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 15: Wrong answers</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-16-flood-tank"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 16: Flood tank</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-17-write-the-policy"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 17: Write the policy</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-18-shelter-wifi"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 18: Shelter Wi-Fi</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-19-remote-door"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 19: Remote door</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-20-three-lans-one-hull"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 20: Three LANs, one hull</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-21-two-firewalls"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 21: Two firewalls for the clinic</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-22-signature-or-anomaly"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 22: Signature or anomaly</b></span></a></div><h3>Unit 4 · Securing Devices</h3><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-23-device-inventory"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 23: Device inventory</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-24-malware-zoo"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 24: Malware zoo</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-25-connected-tractor"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 25: The connected tractor</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-26-patch-day"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 26: Patch day</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-27-harden-the-host"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 27: Harden the host</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-28-lock-the-door"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 28: Lock the door</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-29-second-factor"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 29: Second factor</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-30-endpoint-watch"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 30: Endpoint watch</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-31-read-the-logs"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 31: Read the logs</b></span></a></div><h3>Unit 5 · Securing Applications and Data</h3><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-32-lost-laptop"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 32: Lost laptop</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-33-key-length-race"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 33: Key length race</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-34-need-to-know"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 34: Need to know</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-35-breach-response"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 35: Breach response</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-36-sealed-messages"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 36: Sealed messages</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-37-certificates"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 37: Certificates</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-38-store-audit"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 38: Store audit</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-39-clean-the-inputs"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 39: Clean the inputs</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-40-secure-by-design-sprint"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 40: Secure by design sprint</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-41-tripwires"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 41: Tripwires</b></span></a><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-42-log-hunt"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 42: Log hunt</b></span></a></div></section>
+      <section><h2>Vela labs</h2><p><a href="https://parallax-labs.org/#vela">Vela</a> is the Parallax Labs SOC platform: you watch, detect and explain traffic on the lab network. Labs open in the Parallax Labs guides.</p><h3>Unit 1 · Introduction to Security</h3><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-02-phish-in-the-queue" data-modal="m-cyb-02"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 2: Phish in the queue</b></span></a><dialog class="modal" id="m-cyb-02" aria-labelledby="m-cyb-02-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-02-t">Lab 2: Phish in the queue</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>vela-01</code> <code>sen-N1</code> <code>ep-01</code> <code>ep-02</code> <code>ep-10</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-02-phish-in-the-queue">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-03-whos-guessing" data-modal="m-cyb-03"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 3: Who&#39;s guessing?</b></span></a><dialog class="modal" id="m-cyb-03" aria-labelledby="m-cyb-03-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-03-t">Lab 3: Who&#39;s guessing?</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>vela-01</code> <code>sen-N1</code> <code>sen-RT1</code> <code>ep-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-03-whos-guessing">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-04-twin-networks" data-modal="m-cyb-04"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 4: Twin networks</b></span></a><dialog class="modal" id="m-cyb-04" aria-labelledby="m-cyb-04-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-04-t">Lab 4: Twin networks</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ap-01</code> <code>ap-02</code> <code>vela-01</code> <code>sen-N1</code> <code>ep-02</code> <code>ep-10</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-04-twin-networks">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-05-threat-brief" data-modal="m-cyb-05"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 5: Threat brief</b></span></a><dialog class="modal" id="m-cyb-05" aria-labelledby="m-cyb-05-t">
+    <div class="modal-bar"><span class="tag">TEST</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-05-t">Lab 5: Threat brief</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-05-threat-brief">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-06-machine-speed" data-modal="m-cyb-06"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 6: Machine speed</b></span></a><dialog class="modal" id="m-cyb-06" aria-labelledby="m-cyb-06-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-06-t">Lab 6: Machine speed</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>vela-01</code> <code>sen-N1</code> <code>sen-RT1</code> <code>ep-01</code> <code>ep-02</code> <code>ep-10</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-06-machine-speed">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog></div><h3>Unit 2 · Securing Spaces</h3><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-01-rules-of-engagement" data-modal="m-cyb-01"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 1: Rules of engagement</b></span></a><dialog class="modal" id="m-cyb-01" aria-labelledby="m-cyb-01-t">
+    <div class="modal-bar"><span class="tag">TEST</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-01-t">Lab 1: Rules of engagement</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-01-rules-of-engagement">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-07-anatomy-of-an-attack" data-modal="m-cyb-07"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 7: Anatomy of an attack</b></span></a><dialog class="modal" id="m-cyb-07" aria-labelledby="m-cyb-07-t">
+    <div class="modal-bar"><span class="tag">TEST</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-07-t">Lab 7: Anatomy of an attack</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-07-anatomy-of-an-attack">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-08-risk-register" data-modal="m-cyb-08"><span class="panel-bar">Vela lab · 200 min</span><span class="card-body"><b>Lab 8: Risk register</b></span></a><dialog class="modal" id="m-cyb-08" aria-labelledby="m-cyb-08-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 200 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-08-t">Lab 8: Risk register</h3>
+      
+      
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-08-risk-register">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-09-tailgate-drill" data-modal="m-cyb-09"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 9: Tailgate drill</b></span></a><dialog class="modal" id="m-cyb-09" aria-labelledby="m-cyb-09-t">
+    <div class="modal-bar"><span class="tag">TEST</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-09-t">Lab 9: Tailgate drill</h3>
+      
+      
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-09-tailgate-drill">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-10-the-drop-box" data-modal="m-cyb-10"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 10: The drop box</b></span></a><dialog class="modal" id="m-cyb-10" aria-labelledby="m-cyb-10-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-10-t">Lab 10: The drop box</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>rsw-01</code> <code>sw-01</code> <code>vela-01</code> <code>sen-N1</code> <code>ep-01</code> <code>ep-02</code> <code>ep-03</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-10-the-drop-box">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-11-guard-the-room" data-modal="m-cyb-11"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 11: Guard the room</b></span></a><dialog class="modal" id="m-cyb-11" aria-labelledby="m-cyb-11-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-11-t">Lab 11: Guard the room</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-03</code> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-11-guard-the-room">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-12-badge-trail" data-modal="m-cyb-12"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 12: Badge trail</b></span></a><dialog class="modal" id="m-cyb-12" aria-labelledby="m-cyb-12-t">
+    <div class="modal-bar"><span class="tag">TEST</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-12-t">Lab 12: Badge trail</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-12-badge-trail">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-43-red-vs-blue" data-modal="m-cyb-43"><span class="panel-bar">Vela lab · 200 min</span><span class="card-body"><b>Lab 43: Red vs Blue: Defend Snapgram</b></span></a><dialog class="modal" id="m-cyb-43" aria-labelledby="m-cyb-43-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 200 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-43-t">Lab 43: Red vs Blue: Defend Snapgram</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>rsw-01</code> <code>sw-01</code> <code>ap-01</code> <code>vela-01</code> <code>sen-N1</code> <code>sen-H1</code> <code>sen-RT1</code> <code>adm-01</code> <code>ep-01</code> <code>ep-02</code> <code>ep-03</code> <code>ep-10</code> <code>ops-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-43-red-vs-blue">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog></div><h3>Unit 3 · Securing Networks</h3><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-13-scan-before-they-do" data-modal="m-cyb-13"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 13: Scan before they do</b></span></a><dialog class="modal" id="m-cyb-13" aria-labelledby="m-cyb-13-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-13-t">Lab 13: Scan before they do</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>vela-01</code> <code>sen-N1</code> <code>sen-RT1</code> <code>ep-10</code> <code>ep-02</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-13-scan-before-they-do">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-14-on-the-path" data-modal="m-cyb-14"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 14: On the path</b></span></a><dialog class="modal" id="m-cyb-14" aria-labelledby="m-cyb-14-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-14-t">Lab 14: On the path</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>rsw-01</code> <code>sw-01</code> <code>vela-01</code> <code>sen-N1</code> <code>sen-RT1</code> <code>ep-01</code> <code>ep-02</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-14-on-the-path">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-15-wrong-answers" data-modal="m-cyb-15"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 15: Wrong answers</b></span></a><dialog class="modal" id="m-cyb-15" aria-labelledby="m-cyb-15-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-15-t">Lab 15: Wrong answers</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>rsw-01</code> <code>sw-01</code> <code>vela-01</code> <code>sen-N1</code> <code>sen-RT1</code> <code>ep-02</code> <code>ep-10</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-15-wrong-answers">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-16-flood-tank" data-modal="m-cyb-16"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 16: Flood tank</b></span></a><dialog class="modal" id="m-cyb-16" aria-labelledby="m-cyb-16-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-16-t">Lab 16: Flood tank</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-04</code> <code>ep-05</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-16-flood-tank">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-17-write-the-policy" data-modal="m-cyb-17"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 17: Write the policy</b></span></a><dialog class="modal" id="m-cyb-17" aria-labelledby="m-cyb-17-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-17-t">Lab 17: Write the policy</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>rsw-01</code> <code>sw-01</code> <code>ap-01</code> <code>ops-01</code> <code>sen-RT1</code> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-17-write-the-policy">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-18-shelter-wifi" data-modal="m-cyb-18"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 18: Shelter Wi-Fi</b></span></a><dialog class="modal" id="m-cyb-18" aria-labelledby="m-cyb-18-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-18-t">Lab 18: Shelter Wi-Fi</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ap-01</code> <code>rsw-01</code> <code>vela-01</code> <code>sen-N1</code> <code>ep-02</code> <code>ep-03</code> <code>ep-01</code> <code>sen-RT1</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-18-shelter-wifi">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-19-remote-door" data-modal="m-cyb-19"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 19: Remote door</b></span></a><dialog class="modal" id="m-cyb-19" aria-labelledby="m-cyb-19-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-19-t">Lab 19: Remote door</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>rsw-01</code> <code>ep-03</code> <code>ep-02</code> <code>vela-01</code> <code>sen-N1</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-19-remote-door">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-20-three-lans-one-hull" data-modal="m-cyb-20"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 20: Three LANs, one hull</b></span></a><dialog class="modal" id="m-cyb-20" aria-labelledby="m-cyb-20-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-20-t">Lab 20: Three LANs, one hull</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>rsw-01</code> <code>sw-01</code> <code>vela-01</code> <code>sen-N1</code> <code>sen-RT1</code> <code>ep-01</code> <code>ep-02</code> <code>ep-03</code> <code>ops-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-20-three-lans-one-hull">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-21-two-firewalls" data-modal="m-cyb-21"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 21: Two firewalls for the clinic</b></span></a><dialog class="modal" id="m-cyb-21" aria-labelledby="m-cyb-21-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-21-t">Lab 21: Two firewalls for the clinic</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>fw-01</code> <code>rsw-01</code> <code>vela-01</code> <code>sen-N1</code> <code>sen-RT1</code> <code>ep-03</code> <code>ep-10</code> <code>ep-02</code> <code>ep-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-21-two-firewalls">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-22-signature-or-anomaly" data-modal="m-cyb-22"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 22: Signature or anomaly</b></span></a><dialog class="modal" id="m-cyb-22" aria-labelledby="m-cyb-22-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-22-t">Lab 22: Signature or anomaly</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>sen-N1</code> <code>vela-01</code> <code>sen-RT1</code> <code>ep-01</code> <code>ep-10</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-22-signature-or-anomaly">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog></div><h3>Unit 4 · Securing Devices</h3><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-23-device-inventory" data-modal="m-cyb-23"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 23: Device inventory</b></span></a><dialog class="modal" id="m-cyb-23" aria-labelledby="m-cyb-23-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-23-t">Lab 23: Device inventory</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>vela-01</code> <code>sen-N1</code> <code>ops-01</code> <code>ep-01</code> <code>ep-02</code> <code>ep-03</code> <code>ep-10</code> <code>ap-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-23-device-inventory">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-24-malware-zoo" data-modal="m-cyb-24"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 24: Malware zoo</b></span></a><dialog class="modal" id="m-cyb-24" aria-labelledby="m-cyb-24-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-24-t">Lab 24: Malware zoo</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-01</code> <code>ep-02</code> <code>sen-RT1</code> <code>sen-N1</code> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-24-malware-zoo">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-25-connected-tractor" data-modal="m-cyb-25"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 25: The connected tractor</b></span></a><dialog class="modal" id="m-cyb-25" aria-labelledby="m-cyb-25-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-25-t">Lab 25: The connected tractor</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-03</code> <code>ep-01</code> <code>sen-RT1</code> <code>vela-01</code> <code>sen-N1</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-25-connected-tractor">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-26-patch-day" data-modal="m-cyb-26"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 26: Patch day</b></span></a><dialog class="modal" id="m-cyb-26" aria-labelledby="m-cyb-26-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-26-t">Lab 26: Patch day</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-02</code> <code>ep-10</code> <code>sen-RT1</code> <code>vela-01</code> <code>sen-N1</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-26-patch-day">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-27-harden-the-host" data-modal="m-cyb-27"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 27: Harden the host</b></span></a><dialog class="modal" id="m-cyb-27" aria-labelledby="m-cyb-27-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-27-t">Lab 27: Harden the host</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-02</code> <code>ops-01</code> <code>sen-RT1</code> <code>vela-01</code> <code>sen-N1</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-27-harden-the-host">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-28-lock-the-door" data-modal="m-cyb-28"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 28: Lock the door</b></span></a><dialog class="modal" id="m-cyb-28" aria-labelledby="m-cyb-28-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-28-t">Lab 28: Lock the door</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-02</code> <code>sen-RT1</code> <code>vela-01</code> <code>sen-N1</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-28-lock-the-door">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-29-second-factor" data-modal="m-cyb-29"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 29: Second factor</b></span></a><dialog class="modal" id="m-cyb-29" aria-labelledby="m-cyb-29-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-29-t">Lab 29: Second factor</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-02</code> <code>ops-01</code> <code>sen-RT1</code> <code>vela-01</code> <code>sen-N1</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-29-second-factor">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-30-endpoint-watch" data-modal="m-cyb-30"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 30: Endpoint watch</b></span></a><dialog class="modal" id="m-cyb-30" aria-labelledby="m-cyb-30-t">
+    <div class="modal-bar"><span class="tag">ANIMUS</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-30-t">Lab 30: Endpoint watch</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-01</code> <code>ep-10</code> <code>ep-03</code> <code>sen-RT1</code> <code>sen-N1</code> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-30-endpoint-watch">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-31-read-the-logs" data-modal="m-cyb-31"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 31: Read the logs</b></span></a><dialog class="modal" id="m-cyb-31" aria-labelledby="m-cyb-31-t">
+    <div class="modal-bar"><span class="tag">ANIMUS</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-31-t">Lab 31: Read the logs</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-31-read-the-logs">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog></div><h3>Unit 5 · Securing Applications and Data</h3><div class="grid quick"><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-32-lost-laptop" data-modal="m-cyb-32"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 32: Lost laptop</b></span></a><dialog class="modal" id="m-cyb-32" aria-labelledby="m-cyb-32-t">
+    <div class="modal-bar"><span class="tag">TEST</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-32-t">Lab 32: Lost laptop</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-01</code> <code>ops-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-32-lost-laptop">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-33-key-length-race" data-modal="m-cyb-33"><span class="panel-bar">Vela lab · 100 min</span><span class="card-body"><b>Lab 33: Key length race</b></span></a><dialog class="modal" id="m-cyb-33" aria-labelledby="m-cyb-33-t">
+    <div class="modal-bar"><span class="tag">TEST</span><span>Vela lab · 100 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-33-t">Lab 33: Key length race</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ops-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-33-key-length-race">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-34-need-to-know" data-modal="m-cyb-34"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 34: Need to know</b></span></a><dialog class="modal" id="m-cyb-34" aria-labelledby="m-cyb-34-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-34-t">Lab 34: Need to know</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-02</code> <code>ops-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-34-need-to-know">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-35-breach-response" data-modal="m-cyb-35"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 35: Breach response</b></span></a><dialog class="modal" id="m-cyb-35" aria-labelledby="m-cyb-35-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-35-t">Lab 35: Breach response</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-10</code> <code>sen-RT1</code> <code>sen-N1</code> <code>vela-01</code> <code>ops-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-35-breach-response">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-36-sealed-messages" data-modal="m-cyb-36"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 36: Sealed messages</b></span></a><dialog class="modal" id="m-cyb-36" aria-labelledby="m-cyb-36-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-36-t">Lab 36: Sealed messages</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-01</code> <code>ep-02</code> <code>ep-10</code> <code>sen-RT1</code> <code>vela-01</code> <code>sen-N1</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-36-sealed-messages">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-37-certificates" data-modal="m-cyb-37"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 37: Certificates</b></span></a><dialog class="modal" id="m-cyb-37" aria-labelledby="m-cyb-37-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-37-t">Lab 37: Certificates</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ops-01</code> <code>ep-10</code> <code>sen-RT1</code> <code>sen-N1</code> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-37-certificates">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-38-store-audit" data-modal="m-cyb-38"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 38: Store audit</b></span></a><dialog class="modal" id="m-cyb-38" aria-labelledby="m-cyb-38-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-38-t">Lab 38: Store audit</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-10</code> <code>sen-RT1</code> <code>sen-N1</code> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-38-store-audit">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-39-clean-the-inputs" data-modal="m-cyb-39"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 39: Clean the inputs</b></span></a><dialog class="modal" id="m-cyb-39" aria-labelledby="m-cyb-39-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-39-t">Lab 39: Clean the inputs</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-10</code> <code>sen-RT1</code> <code>vela-01</code> <code>sen-N1</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-39-clean-the-inputs">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-40-secure-by-design-sprint" data-modal="m-cyb-40"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 40: Secure by design sprint</b></span></a><dialog class="modal" id="m-cyb-40" aria-labelledby="m-cyb-40-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-40-t">Lab 40: Secure by design sprint</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>ep-02</code> <code>sen-RT1</code> <code>sen-N1</code> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-40-secure-by-design-sprint">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-41-tripwires" data-modal="m-cyb-41"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 41: Tripwires</b></span></a><dialog class="modal" id="m-cyb-41" aria-labelledby="m-cyb-41-t">
+    <div class="modal-bar"><span class="tag">LIVE</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-41-t">Lab 41: Tripwires</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>sen-H1</code> <code>ep-02</code> <code>sen-RT1</code> <code>sen-N1</code> <code>vela-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-41-tripwires">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog><a class="panel card " href="https://parallax-labs.org/guides/#apcyb-42-log-hunt" data-modal="m-cyb-42"><span class="panel-bar">Vela lab · 150 min</span><span class="card-body"><b>Lab 42: Log hunt</b></span></a><dialog class="modal" id="m-cyb-42" aria-labelledby="m-cyb-42-t">
+    <div class="modal-bar"><span class="tag">TEST</span><span>Vela lab · 150 min</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-body">
+      <h3 id="m-cyb-42-t">Lab 42: Log hunt</h3>
+      
+      <p class="small"><span class="muted">Devices:</span> <code>vela-01</code> <code>ops-01</code></p>
+      
+      <p class="small muted">Runs on the isolated lab network. Opens in the Parallax Labs guides.</p>
+      <p class="actions"><a class="button" href="https://parallax-labs.org/guides/#apcyb-42-log-hunt">Open the lab guide</a><button class="button button-ghost" type="button" data-close>Not now</button></p>
+    </div>
+  </dialog></div></section>
       <section class="prose"><h2 id="parts"><a class="anchor" href="#parts" aria-hidden="true" tabindex="-1">#</a>Parts</h2>
 <table>
 <thead>
