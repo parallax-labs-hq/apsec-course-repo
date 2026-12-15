@@ -284,7 +284,8 @@ async function velaLabs() {
       if (r.ok) json = await r.json();
     } catch { /* offline: no Vela labs listed */ }
   }
-  return (json?.labs || []).filter((l) => l.course === COURSE.velaCourse);
+  // Archived single-topic labs stay in labs.json as review material; the site lists the live projects and labs.
+  return (json?.labs || []).filter((l) => l.course === COURSE.velaCourse && l.status !== "archived");
 }
 
 // ---------- art ----------
@@ -427,6 +428,7 @@ for (const f of readdirSync(join(SRC, "assets"), { recursive: true })) {
 }
 
 const vela = await velaLabs();
+const VELA_WORD = vela.some((l) => l.kind === "project") ? "Vela projects" : "Vela labs";
 // Each Vela lab belongs to the unit of its first AP Networking tag (apnet:N.x).
 for (const l of vela) {
   const t = (l.tags || []).find((x) => x.startsWith(`${COURSE.velaCourse}:`));
@@ -437,9 +439,10 @@ for (const l of vela) {
 }
 // Vela lab cards open a pop-up preview (pop-up style B: alert card, gradient rail).
 // Without JavaScript the card is a plain link to the guide.
-const velaCard = (l) => card(l.href, `Vela lab · ${l.minutes ? `${l.minutes} min` : esc(l.mode || "")}`, esc(l.title), l.scenario ? `Scenario ${esc(l.scenario.split(" ")[0])}` : "", "", "", ` data-modal="m-${esc(l.id)}"`)
+const velaKind = (l) => (l.kind === "project" ? "Vela project" : "Vela lab");
+const velaCard = (l) => card(l.href, `${velaKind(l)} · ${l.minutes ? `${l.minutes} min` : esc(l.mode || "")}`, esc(l.title), l.scenario ? `Scenario ${esc(l.scenario.split(" ")[0])}` : "", "", "", ` data-modal="m-${esc(l.id)}"`)
   + `<dialog class="modal" id="m-${esc(l.id)}" aria-labelledby="m-${esc(l.id)}-t">
-    <div class="modal-bar"><span class="tag">${esc(l.mode || "Lab")}</span><span>Vela lab${l.minutes ? ` · ${l.minutes} min` : ""}</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="modal-bar"><span class="tag">${esc(l.mode || "Lab")}</span><span>${velaKind(l)}${l.minutes ? ` · ${l.minutes} min` : ""}</span><button class="modal-close" type="button" data-close aria-label="Close">✕</button></div>
     <div class="modal-body">
       <h3 id="m-${esc(l.id)}-t">${esc(l.title)}</h3>
       ${l.scenario ? `<p><b>Scenario:</b> ${esc(l.scenario)}</p>` : ""}
@@ -491,7 +494,7 @@ const velaCard = (l) => card(l.href, `Vela lab · ${l.minutes ? `${l.minutes} mi
     <ul class="stat-row">
       <li class="panel stat">${icon("layers")}<span class="stat-label">Units</span><b class="stat-value">${units.length}</b><span class="stat-note">${esc(fact("Length") ? plain(inline(fact("Length"), "README.md")) : "Full year")}</span></li>
       ${labCount ? `<li class="panel stat">${icon((COURSE.icons || {}).labs || "cable")}<span class="stat-label">Labs</span><b class="stat-value">${labCount}</b><span class="stat-note">hands-on, in class</span></li>` : ""}
-      ${vela.length ? `<li class="panel stat">${icon("terminal")}<span class="stat-label">Vela labs</span><b class="stat-value">${vela.length}</b><span class="stat-note">on the SOC platform</span></li>` : ""}
+      ${vela.length ? `<li class="panel stat">${icon("terminal")}<span class="stat-label">${VELA_WORD}</span><b class="stat-value">${vela.length}</b><span class="stat-note">on the SOC platform</span></li>` : ""}
       <li class="panel stat">${icon("flag")}<span class="stat-label">Projects</span><b class="stat-value">${projectCount}</b><span class="stat-note">team scenarios</span></li>
     </ul>
   </section>`;
@@ -505,7 +508,7 @@ const velaCard = (l) => card(l.href, `Vela lab · ${l.minutes ? `${l.minutes} mi
       <p>${inline(u.forStudents.replace(/^you /, "You "), u.url)}</p>
       <ul class="chips">
         ${u.labs.filter((l) => !l.tools).map((l) => `<li><a href="${l.url}">${esc(l.label)}</a></li>`).join("")}
-        ${vela.filter((l) => l.unit === u.n).length ? `<li><a href="${u.url}">${vela.filter((l) => l.unit === u.n).length} Vela labs</a></li>` : ""}
+        ${vela.filter((l) => l.unit === u.n).length ? `<li><a href="${u.url}">${vela.filter((l) => l.unit === u.n).length} ${VELA_WORD}</a></li>` : ""}
         ${u.projects.length > 1 ? `<li><a class="chip-project" href="${u.url}#projects">${u.projects.length} projects</a></li>` : u.project ? `<li><a class="chip-project" href="${u.project.url}">Project ${esc(u.project.title.split(" - ")[0])}</a></li>` : ""}
       </ul>
     </div>
@@ -583,7 +586,7 @@ for (const u of units) {
       ${u.projects.map((p, i) => card(p.url, u.projects.length > 1 ? `Project ${u.n}.${(posix.basename(p.file).match(/^p(\d+)/) || [, i + 1])[1]}` : "Unit project", esc(p.title), esc(p.mission.replace(/\*\*/g, "")), "accent")).join("")}
     </div></section>` : ""}
     ${u.handouts.length ? `<section><h2>Handouts</h2><div class="grid quick">${u.handouts.map((h) => card(h.url, "Handout", esc(h.title || ""))).join("")}</div></section>` : ""}
-    ${unitVela.length ? `<section><h2>Vela labs</h2><p class="muted">Hands-on labs on the Vela SOC platform. They open in the Parallax Labs guides.</p><div class="grid quick">${unitVela.map(velaCard).join("")}</div></section>` : ""}
+    ${unitVela.length ? `<section><h2>${VELA_WORD}</h2><p class="muted">Hands-on labs on the Vela SOC platform. They open in the Parallax Labs guides.</p><div class="grid quick">${unitVela.map(velaCard).join("")}</div></section>` : ""}
     ${u.lessons.length ? `<section><h2>Lessons</h2><p class="muted">Open a lesson to see what you will be able to do by the end of it.</p>${lessons}</section>` : ""}
     ${u.aiMd ? `<section class="prose"><h2>AI in this unit</h2>${md(u.aiMd, `${UNITS}/${u.dir}/README.md`)}</section>` : ""}
     ${u.assessMd ? `<section class="prose"><h2>How this unit is assessed</h2>${md(u.assessMd, `${UNITS}/${u.dir}/README.md`)}</section>` : ""}`;
@@ -689,7 +692,7 @@ if (COURSE.apExam) {
   page({
     url: "/tools/", title: T.title, eyebrow: "Equipment and software",
     lede: esc(T.lede),
-    body: `${velaHtml ? `<section><h2>Vela labs</h2><p><a href="https://parallax-labs.org/#vela">Vela</a> is the Parallax Labs SOC platform: you watch, detect and explain traffic on the lab network. Labs open in the Parallax Labs guides.</p>${velaHtml}</section>` : ""}
+    body: `${velaHtml ? `<section><h2>${VELA_WORD}</h2><p><a href="https://parallax-labs.org/#vela">Vela</a> is the Parallax Labs SOC platform: you watch, detect and explain traffic on the lab network. Labs open in the Parallax Labs guides.</p>${velaHtml}</section>` : ""}
       ${eq ? `<section class="prose">${md(eq.md, T.equipment.file)}</section>` : ""}
       <section><h2>Official links</h2>${table(T.links)}</section>
       ${T.practice ? `<section><h2>Practice outside class</h2>${table(T.practice)}</section>` : ""}`,
