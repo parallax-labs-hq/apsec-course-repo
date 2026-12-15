@@ -32,5 +32,6 @@
       ["RouterOS documentation", "https://help.mikrotik.com/docs/", "WinBox", "https://mikrotik.com/download/winbox"],
       ["AP Cybersecurity (for students)", "https://apstudents.collegeboard.org/courses/ap-cybersecurity/about", "", ""]
     ]
-  }
+  },
+  "apExam": {"file": "course-guide/ap-exam.md", "card": "Exam date and format, College Board links and how to get ready.", "lede": "Exam date and format, College Board resources and how to get ready for the AP Cybersecurity Exam."}
 }
