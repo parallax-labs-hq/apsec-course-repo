@@ -4,6 +4,16 @@ Scenarios, projects and labs in this course use the same made-up companies, so s
 
 College Board cases with a setting neither company fits (a hospital, a shelter, a submarine, a utility) keep that setting, with a made-up name, in the student version.
 
+## Where they are: Kestrel Bay
+
+Since 2026-12-16 both companies live in **Kestrel Bay**, the made-up harbor city every Parallax Labs lab shares: one set of companies, schools, people and attackers across the whole pathway, so students who take more than one course meet the same city again. The full world, with every name and who uses it, is on the guides site: [Kestrel Bay: the world of the labs](https://parallax-labs.org/guides/#kestrel-bay) (source: vela `docs/labs/kestrel-bay.md`). What it means for this course:
+
+- **Snapgram** has its headquarters in the Foundry, the city's tech district, a paid tier called Snapgram Gold and a secret prototype, the Snapgram Lens camera glasses, built at **Snapgram Labs** (formerly Brightloom Research). Priya Hale is its security chief.
+- **WorstBuy** has its flagship at Gullwing Mall, a loyalty program called WorstBuy Perks, and the web store that Projects 14 and 15 audit and defend. Gus Moreno manages the Gullwing Mall store.
+- **The attackers** are Velvet Raccoon (criminals after money), the Static Gulls (hacktivists) and Copperhand (an insider after Snapgram's prototypes).
+- **The regulars** are Mr. Gary Pendergast (scared of technology) and Ms. Zara Quill (over-engineers everything), Foundry Tech High teachers who keep bringing each lab its problem.
+- College Board settings keep a made-up Kestrel Bay name: Harbor Point Clinic, the Eastside Community Shelter, the submarine Deep Lantern, Prairie Line Equipment.
+
 ## Who Snapgram is
 
 - **What it does:** a photo- and video-sharing app with user accounts, messages, a content feed, a web site, mobile apps and its own servers.
