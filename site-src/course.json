@@ -5,6 +5,7 @@
   "curriculum": "https://parallax-labs.org/ai-edu/ap-cybersecurity-course/",
   "aiEd": "https://parallax-labs.org/ai-edu/",
   "velaCourse": "apcyb",
+  "theme": "cyb",
   "lean": "--lean: #f472d0; --lean-2: #f43f5e; --lean-gradient: linear-gradient(90deg, #f472d0, #f43f5e);",
   "icons": {"tools": "secure", "labs": "terminal"},
   "eyebrow": "Student site · Digital Technology pathway, course 3",
