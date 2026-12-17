@@ -88,3 +88,9 @@
 @media (max-width: 860px) { .cyb-team { display: none; } }
 @media (prefers-reduced-motion: reduce) { .theme-cyb .divider .packet { animation: none; left: 50%; } .theme-cyb .unit:hover .unit-art::before, .theme-cyb .card.has-art:hover .card-art::before { animation: none; } }
 @media print { .cyb-team, .cyb-flag, .cyb-ctf, .cyb-toast { display: none !important; } .theme-cyb { background: none; } }
+
+/* TEMPORARY gradient trials (remove once a gradient is picked) */
+.cyb-trials { padding: 1.1rem 1.5rem; display: grid; gap: 0.9rem; background: #08080f; border-bottom: 1px solid var(--line); }
+.cyb-trial { display: grid; grid-template-columns: 7.5rem 1fr 22rem; align-items: center; gap: 1rem; font: 600 0.78rem var(--font-mono); color: #c9c9d6; }
+.cyb-trial .bar { height: 6px; border-radius: 3px; }
+.cyb-trial .hex { opacity: 0.7; font-weight: 400; }

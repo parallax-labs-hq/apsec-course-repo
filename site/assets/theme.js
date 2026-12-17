@@ -105,3 +105,25 @@
     });
   });
 })();
+
+// ---------- TEMPORARY gradient trials (parallax 2026-12-17): six numbered lines under the navbar ----------
+// Line 1 = what the site uses now; lines 2-6 = candidates. Remove once a gradient is picked.
+(function () {
+  var top = document.querySelector(".top");
+  if (!top) return;
+  var TRIALS = [
+    ["#dc46f4", "#f831f7 60%", "#fb3fae"],
+    ["#e04ff5", "#f831f7 50%", "#ff5ccc"],
+    ["#ea3cf6", "#f831f7 35%", "#f74a9c"],
+    ["#d64cf6", "#f831f7 75%", "#fd5bb0"],
+    ["#cf5af2", "#f831f7 55%", "#fe7ffe"],
+    ["#e54af5", "#f831f7 65%", "#f9358f"]
+  ];
+  var box = document.createElement("div");
+  box.className = "cyb-trials";
+  box.innerHTML = TRIALS.map(function (s, i) {
+    var g = "linear-gradient(90deg, " + s.join(", ") + ")";
+    return '<div class="cyb-trial"><span class="n">' + (i + 1) + (i === 0 ? " (site now)" : "") + '</span><span class="bar" style="background:' + g + '"></span><span class="hex">' + s.join(" &rarr; ") + "</span></div>";
+  }).join("");
+  top.parentNode.insertBefore(box, top.nextSibling);
+})();
