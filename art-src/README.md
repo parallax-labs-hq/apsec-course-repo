@@ -13,3 +13,4 @@ here untouched so any edit can be redone. Not published to the site.
 | originals/red-team-tool-case-pink-01.png | site-src/assets/art/card-tools.webp (16:9 crop, 1280x720 q72) |
 | originals/apcyb-title-pink.png | site-src/assets/art/title.webp (cut to content, scaled to the AP Networking letter height, 270 px tall, no squeeze) |
 | originals/vault-defender-pink-06.png | site-src/assets/art/unit-5.webp (16:9 crop, 1280x720 q72) |
+| originals/red-team-war-room-pink-02-4k-3840.webp (4K master PNG in project files website/course-art/masters/apcyb-hero-4k.png) | site-src/assets/art/hero.webp (2560x1280 q70); Cadence ap-sec_cadence_bg.webp (1920x960 q72) |
