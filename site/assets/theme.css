@@ -7,15 +7,16 @@
 
 .theme-cyb {
   --font-display: "Chakra Petch", var(--font-heading);
-  --red: #f43f5e;
-  --blue: #38bdf8;
+  --red: #d10a2e;      /* team red (base #ba0021, lifted a touch for dark screens) */
+  --blue: #0a6fc2;     /* team blue (base #005a9c, lifted a touch) */
+  --blue-hi: #3b94e8;  /* team blue for text and thin lines on Night */
   --cut: 12px;
   background-color: var(--room);
   /* scan lines across the whole room, very faint */
   background-image: repeating-linear-gradient(0deg, rgba(248, 49, 247, 0.022) 0 1px, transparent 1px 4px);
 }
 /* Blue team: the switch in the header flips the course accent to defender blue. */
-.theme-cyb.team-blue { --lean: #38bdf8 !important; --lean-2: #6366f1 !important; --lean-gradient: linear-gradient(90deg, #38bdf8, #6366f1) !important; --line: rgba(56, 189, 248, 0.22); --line-strong: rgba(56, 189, 248, 0.45); }
+.theme-cyb.team-blue { --lean: #3b94e8 !important; --lean-2: #0a6fc2 !important; --lean-gradient: linear-gradient(90deg, #005a9c, #3b94e8) !important; --line: rgba(59, 148, 232, 0.22); --line-strong: rgba(59, 148, 232, 0.45); }
 .theme-cyb.team-blue .hero-art, .theme-cyb.team-blue .unit-art, .theme-cyb.team-blue .card-art, .theme-cyb.team-blue .banner { filter: grayscale(1) sepia(0.7) hue-rotate(168deg) saturate(2.6) brightness(0.92); }
 
 .theme-cyb h1, .theme-cyb h2, .theme-cyb h3, .theme-cyb .wm-name { font-family: var(--font-display); }
@@ -30,14 +31,14 @@
 /* Divider: red team on the left, blue team on the right, a shield in the middle,
    and a scanner beam sweeping across. */
 .theme-cyb .divider { height: 30px; margin: 2.8rem 0; }
-.theme-cyb .divider::before { left: 0; right: 50%; top: 14px; height: 2px; margin-right: 22px; background: linear-gradient(90deg, transparent, var(--red) 30%, #f831f7); box-shadow: 0 0 8px rgba(244, 63, 94, 0.6); }
-.theme-cyb .divider::after { content: ""; position: absolute; left: 50%; right: 0; top: 14px; height: 2px; margin-left: 22px; background: linear-gradient(90deg, var(--blue), #6366f1 70%, transparent); box-shadow: 0 0 8px rgba(56, 189, 248, 0.55); }
+.theme-cyb .divider::before { left: 0; right: 50%; top: 14px; height: 2px; margin-right: 22px; background: linear-gradient(90deg, transparent, var(--red) 30%, #f831f7); box-shadow: 0 0 8px rgba(209, 10, 46, 0.6); }
+.theme-cyb .divider::after { content: ""; position: absolute; left: 50%; right: 0; top: 14px; height: 2px; margin-left: 22px; background: linear-gradient(90deg, var(--blue-hi), var(--blue) 70%, transparent); box-shadow: 0 0 8px rgba(59, 148, 232, 0.55); }
 .theme-cyb .divider .jack { display: none; }
-.theme-cyb .divider .d-a { position: absolute; left: 50%; top: 0; width: 30px; height: 30px; margin-left: -15px; background: linear-gradient(135deg, var(--red), #f831f7 50%, var(--blue) 50%, #6366f1); clip-path: path("M15 1 L28 6 V14 C28 22 22 27 15 29 C8 27 2 22 2 14 V6 Z"); }
+.theme-cyb .divider .d-a { position: absolute; left: 50%; top: 0; width: 30px; height: 30px; margin-left: -15px; background: linear-gradient(135deg, var(--red), #f831f7 50%, var(--blue-hi) 50%, var(--blue)); clip-path: path("M15 1 L28 6 V14 C28 22 22 27 15 29 C8 27 2 22 2 14 V6 Z"); }
 .theme-cyb .divider .d-a::after { content: ""; position: absolute; inset: 4px; background: var(--room); clip-path: path("M11 1 L22 5 V11 C22 17 17 21 11 22.5 C5 21 0 17 0 11 V5 Z"); }
 .theme-cyb .divider .d-b, .theme-cyb .divider .d-c { position: absolute; top: 9px; width: 64px; height: 12px; background: repeating-linear-gradient(-45deg, var(--red) 0 6px, transparent 6px 12px); opacity: 0.55; }
 .theme-cyb .divider .d-b { left: 12%; }
-.theme-cyb .divider .d-c { right: 12%; background: repeating-linear-gradient(45deg, var(--blue) 0 6px, transparent 6px 12px); }
+.theme-cyb .divider .d-c { right: 12%; background: repeating-linear-gradient(45deg, var(--blue-hi) 0 6px, transparent 6px 12px); }
 .theme-cyb .divider .packet { top: 0; width: 3px; height: 30px; border-radius: 2px; background: #fff; box-shadow: 0 0 12px 4px var(--lean), 0 0 30px 8px rgba(248, 49, 247, 0.35); animation: cyb-scan 4.5s ease-in-out infinite alternate; }
 @keyframes cyb-scan { 0% { left: 2%; opacity: 0.2; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { left: 98%; opacity: 0.2; } }
 
@@ -60,7 +61,7 @@
 .cyb-team { display: inline-flex; align-items: stretch; border: 1px solid var(--line-strong); font: 700 0.72rem var(--font-display); letter-spacing: 0.1em; text-transform: uppercase; clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px); }
 .cyb-team button { background: transparent; color: var(--muted); border: 0; padding: 0.38rem 0.65rem; font: inherit; letter-spacing: inherit; cursor: pointer; }
 .cyb-team button[aria-pressed="true"]:first-child { background: var(--red); color: #fff; }
-.cyb-team button[aria-pressed="true"]:last-child { background: var(--blue); color: #04121c; }
+.cyb-team button[aria-pressed="true"]:last-child { background: var(--blue); color: #fff; }
 
 /* Decrypting headings (theme.js): characters scramble, then lock in. */
 .cyb-decrypt { font-variant-ligatures: none; }

@@ -10,7 +10,7 @@
   if (clock) {
     var sw = document.createElement("div");
     sw.className = "cyb-team"; sw.setAttribute("role", "group"); sw.setAttribute("aria-label", "Team colors");
-    sw.innerHTML = '<button type="button" data-team="red" title="Red team: attackers (pink and red)">Red team</button><button type="button" data-team="blue" title="Blue team: defenders (blue)">Blue team</button>';
+    sw.innerHTML = '<button type="button" data-team="red" title="Red team: attackers (red)">Red team</button><button type="button" data-team="blue" title="Blue team: defenders (blue)">Blue team</button>';
     clock.parentNode.insertBefore(sw, clock);
     var setTeam = function (t) {
       body.classList.toggle("team-blue", t === "blue");
@@ -72,7 +72,7 @@
     if (!dlg) { dlg = document.createElement("dialog"); dlg.className = "cyb-badge"; body.appendChild(dlg); dlg.addEventListener("click", function (e) { if (e.target === dlg || e.target.closest("[data-close]")) dlg.close(); }); }
     var all = got.length === FLAGS.length;
     dlg.innerHTML = '<div class="in">' +
-      '<svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="cyb-seal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f43f5e"/><stop offset=".5" stop-color="#f831f7"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs>' +
+      '<svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="cyb-seal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d10a2e"/><stop offset=".5" stop-color="#f831f7"/><stop offset=".5" stop-color="#3b94e8"/><stop offset="1" stop-color="#005a9c"/></linearGradient></defs>' +
       '<path d="M60 6 L104 22 V54 C104 84 84 104 60 114 C36 104 16 84 16 54 V22 Z" fill="none" stroke="url(#cyb-seal)" stroke-width="5"/>' +
       (all ? '<path d="M40 60 L54 74 L82 44" fill="none" stroke="#4ade80" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>' : '<text x="60" y="72" text-anchor="middle" font-size="30" font-family="Chakra Petch, sans-serif" font-weight="700" fill="#f831f7">' + got.length + "/" + FLAGS.length + "</text>") + "</svg>" +
       "<h3>" + (all ? "All flags captured" : "Capture the flag") + "</h3>" +
