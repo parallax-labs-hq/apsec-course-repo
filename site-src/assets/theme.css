@@ -89,15 +89,18 @@
 @media (prefers-reduced-motion: reduce) { .theme-cyb .divider .packet { animation: none; left: 50%; } .theme-cyb .unit:hover .unit-art::before, .theme-cyb .card.has-art:hover .card-art::before { animation: none; } }
 @media print { .cyb-team, .cyb-flag, .cyb-ctf, .cyb-toast { display: none !important; } .theme-cyb { background: none; } }
 
-/* Hero mist: four soft fog banks drifting across the hero, like the haze in the art. */
+/* Hero mist: a seamless fog texture (assets/art/mist.webp) in layers that roll sideways
+   at different speeds and directions, like the haze in the art. */
 .cyb-mist { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
-.cyb-mist i { position: absolute; left: -40%; width: 180%; border-radius: 50%; filter: blur(28px); animation: cyb-drift 38s ease-in-out infinite alternate;
-  background: radial-gradient(ellipse 22% 50% at 15% 55%, rgba(248, 49, 247, 0.55), transparent 70%), radial-gradient(ellipse 18% 45% at 45% 50%, rgba(217, 73, 245, 0.45), transparent 70%), radial-gradient(ellipse 20% 50% at 75% 60%, rgba(252, 77, 183, 0.45), transparent 70%); }
-.cyb-mist i:nth-child(1) { bottom: -8%; height: 42%; opacity: 0.9; }
-.cyb-mist i:nth-child(2) { bottom: 6%; height: 34%; opacity: 0.65; animation-duration: 52s; animation-direction: alternate-reverse; transform: scaleX(-1); }
-.cyb-mist i:nth-child(3) { bottom: 30%; height: 30%; opacity: 0.4; animation-duration: 66s; filter: blur(40px); }
-.cyb-mist i:nth-child(4) { top: -10%; height: 30%; opacity: 0.22; animation-duration: 74s; animation-direction: alternate-reverse; filter: blur(44px); }
-@keyframes cyb-drift { from { translate: -10% 0; } to { translate: 12% -5%; } }
-.theme-cyb.team-blue .cyb-mist i { filter: blur(28px) hue-rotate(-95deg); }
+.cyb-mist i { position: absolute; left: 0; right: 0; background: url("/assets/art/mist.webp") repeat-x 0 0 / 1600px 100%; filter: blur(4px); will-change: background-position; animation: cyb-roll 70s linear infinite; }
+.cyb-mist i:nth-child(1) { bottom: -6%; height: 46%; opacity: 0.6; }
+.cyb-mist i:nth-child(2) { bottom: 4%; height: 38%; opacity: 0.45; background-size: 2300px 100%; animation-name: cyb-roll-back; animation-duration: 110s; transform: scaleY(-1); }
+.cyb-mist i:nth-child(3) { bottom: 28%; height: 34%; opacity: 0.2; background-size: 2900px 100%; animation-duration: 150s; filter: blur(10px); }
+.cyb-mist i:nth-child(4) { display: none; }
+@keyframes cyb-roll { from { background-position-x: 0; } to { background-position-x: -1600px; } }
+@keyframes cyb-roll-back { from { background-position-x: 0; } to { background-position-x: 2300px; } }
+.cyb-mist i:nth-child(3) { animation-name: cyb-roll-3; }
+@keyframes cyb-roll-3 { from { background-position-x: 0; } to { background-position-x: -2900px; } }
+.theme-cyb.team-blue .cyb-mist i { filter: blur(4px) hue-rotate(-95deg); }
 @media (prefers-reduced-motion: reduce) { .cyb-mist i { animation: none; } }
 @media print { .cyb-mist { display: none !important; } }
