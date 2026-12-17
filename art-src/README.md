@@ -9,3 +9,4 @@ here untouched so any edit can be redone. Not published to the site.
 | originals/soc-wall-night-pink-01.png | site-src/assets/art/card-calendar.webp (16:9 crop, 1280x720 q72) |
 | originals/exam-hall-back-row-pink-01.png | site-src/assets/art/card-ap-exam.webp (16:9 crop, 1280x720 q72) |
 | originals/analyst-desk-pink-05.png | site-src/assets/art/card-handouts.webp (16:9 crop, 1280x720 q72) |
+| originals/briefing-room-authorized-pink-07.png | site-src/assets/art/card-start.webp (16:9 crop, 1280x720 q72) |
