@@ -7,3 +7,4 @@ here untouched so any edit can be redone. Not published to the site.
 | Original | Used as |
 |---|---|
 | originals/soc-wall-night-pink-01.png | site-src/assets/art/card-calendar.webp (16:9 crop, 1280x720 q72) |
+| originals/exam-hall-back-row-pink-01.png | site-src/assets/art/card-ap-exam.webp (16:9 crop, 1280x720 q72) |
