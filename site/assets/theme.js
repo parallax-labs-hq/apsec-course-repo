@@ -105,3 +105,86 @@
     });
   });
 })();
+
+// ---------- Hero: drifting mist + a target net (pink dots that link up; the cursor locks on) ----------
+(function () {
+  var hero = document.querySelector(".hero");
+  if (!hero) return;
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var shade = hero.querySelector(".hero-shade");
+  var after = shade ? shade.nextSibling : hero.firstChild;
+  // Mist: three soft layers low in the hero, like the fog in the art. CSS animates them.
+  var mist = document.createElement("div");
+  mist.className = "cyb-mist"; mist.setAttribute("aria-hidden", "true");
+  mist.innerHTML = "<i></i><i></i><i></i>";
+  hero.insertBefore(mist, after);
+  if (reduce || !window.HTMLCanvasElement) return;
+  var c = document.createElement("canvas");
+  c.className = "cyb-net"; c.setAttribute("aria-hidden", "true");
+  hero.insertBefore(c, mist.nextSibling);
+  var ctx = c.getContext("2d"), W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+  var nodes = [], packets = [], mouse = { x: -999, y: -999 }, LINK = 160, LOCK = 120;
+  function size() {
+    W = hero.clientWidth; H = hero.clientHeight;
+    c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var want = Math.round((W * H) / 18000);
+    while (nodes.length < want) nodes.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - 0.5) * 0.22, vy: (Math.random() - 0.5) * 0.22, r: Math.random() < 0.18 ? 3 : 1.7, lock: 0 });
+    nodes.length = want;
+    nodes.forEach(function (n) { if (n.x > W) n.x = Math.random() * W; if (n.y > H) n.y = Math.random() * H; });
+  }
+  size(); window.addEventListener("resize", size);
+  if ("ResizeObserver" in window) new ResizeObserver(function () { if (hero.clientWidth !== W || hero.clientHeight !== H) size(); }).observe(hero);
+  hero.addEventListener("mousemove", function (e) { var b = hero.getBoundingClientRect(); mouse.x = e.clientX - b.left; mouse.y = e.clientY - b.top; });
+  hero.addEventListener("mouseleave", function () { mouse.x = mouse.y = -999; });
+  var visible = true;
+  if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }).observe(hero);
+  // Red team = pink, Blue team = blue (follows the team switch).
+  var PAL = {
+    red: { link: "248,49,247", hot: "254,200,250", dot: "rgba(254,127,254,0.75)", small: "rgba(248,49,247,0.5)", glow: "#f831f7" },
+    blue: { link: "56,189,248", hot: "207,236,254", dot: "rgba(125,211,252,0.75)", small: "rgba(56,189,248,0.5)", glow: "#38bdf8" }
+  };
+  function frame() {
+    requestAnimationFrame(frame);
+    if (!visible || document.hidden) return;
+    var P = document.body.classList.contains("team-blue") ? PAL.blue : PAL.red;
+    ctx.clearRect(0, 0, W, H);
+    var i, j, a, b, dx, dy, d;
+    for (i = 0; i < nodes.length; i++) {
+      a = nodes[i]; a.x += a.vx; a.y += a.vy;
+      if (a.x < 0 || a.x > W) a.vx *= -1;
+      if (a.y < 0 || a.y > H) a.vy *= -1;
+      var target = Math.hypot(a.x - mouse.x, a.y - mouse.y) < LOCK ? 1 : 0;
+      a.lock += (target - a.lock) * 0.08;
+    }
+    for (i = 0; i < nodes.length; i++) for (j = i + 1; j < nodes.length; j++) {
+      a = nodes[i]; b = nodes[j]; dx = a.x - b.x; dy = a.y - b.y; d = Math.sqrt(dx * dx + dy * dy);
+      if (d > LINK) continue;
+      var heat = Math.max(a.lock, b.lock);
+      ctx.strokeStyle = "rgba(" + (heat > 0.3 ? P.hot : P.link) + "," + ((0.22 + 0.4 * heat) * (1 - d / LINK)) + ")";
+      ctx.lineWidth = 0.8 + 0.6 * heat;
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      if (packets.length < 22 && Math.random() < (heat > 0.3 ? 0.02 : 0.001)) packets.push({ a: a, b: b, t: 0, s: 0.008 + Math.random() * 0.012 });
+    }
+    for (i = 0; i < nodes.length; i++) {
+      a = nodes[i];
+      ctx.fillStyle = "rgba(8,8,15,0.45)";
+      ctx.beginPath(); ctx.arc(a.x, a.y, a.r + 1.6, 0, 6.283); ctx.fill();
+      ctx.fillStyle = a.r > 2.5 ? P.dot : P.small;
+      ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, 6.283); ctx.fill();
+      if (a.lock > 0.05) {
+        // Target lock: a bracket ring closes in on dots near the cursor.
+        var rr = a.r + 4 + 8 * (1 - a.lock);
+        ctx.strokeStyle = "rgba(" + P.hot + "," + (0.8 * a.lock) + ")"; ctx.lineWidth = 1;
+        for (var q = 0; q < 4; q++) { ctx.beginPath(); ctx.arc(a.x, a.y, rr, q * 1.571 + 0.35, q * 1.571 + 1.22); ctx.stroke(); }
+      }
+    }
+    for (i = packets.length - 1; i >= 0; i--) {
+      var p = packets[i]; p.t += p.s;
+      if (p.t >= 1) { packets.splice(i, 1); continue; }
+      var x = p.a.x + (p.b.x - p.a.x) * p.t, y = p.a.y + (p.b.y - p.a.y) * p.t;
+      ctx.fillStyle = "rgba(" + P.hot + ",0.85)"; ctx.shadowColor = P.glow; ctx.shadowBlur = 10;
+      ctx.beginPath(); ctx.arc(x, y, 2, 0, 6.283); ctx.fill(); ctx.shadowBlur = 0;
+    }
+  }
+  frame();
+})();
