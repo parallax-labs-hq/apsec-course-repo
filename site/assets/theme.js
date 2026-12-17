@@ -116,24 +116,3 @@
   mist.innerHTML = "<i></i><i></i><i></i><i></i>";
   hero.insertBefore(mist, shade ? shade.nextSibling : hero.firstChild);
 })();
-
-// ---------- TEMPORARY gradient trials (parallax 2026-12-17): saturation pass ----------
-// Line 1 = what the site uses now; line 2 = the saturated version. Remove once one is picked.
-(function () {
-  var top = document.querySelector(".top");
-  if (!top) return;
-  var TRIALS = [
-    ["now", "#d949f5", "#f831f7 67%", "#fc4db7"],
-    ["saturated", "#e040fb", "#f831f7 67%", "#ff3dcf"]
-  ];
-  var pct = function (s, i, n) { return /%/.test(s) ? s : s + " (" + (i === 0 ? 0 : i === n - 1 ? 100 : 50) + "%)"; };
-  var box = document.createElement("div");
-  box.style.cssText = "padding:2rem 1.5rem;display:grid;gap:2rem;background:#08080f;border-bottom:1px solid var(--line)";
-  box.innerHTML = TRIALS.map(function (t, i) {
-    var s = t.slice(1);
-    var g = "linear-gradient(90deg, " + s.join(", ") + ")";
-    var label = s.map(function (x, j) { return pct(x, j, s.length).replace(/ (\d+%)$/, " ($1)").replace(/\(\((\d+%)\)\)/, "($1)"); }).join(" &rarr; ");
-    return '<div style="display:grid;grid-template-columns:11rem 1fr 26rem;align-items:center;gap:1rem;font:600 0.78rem var(--font-mono);color:#c9c9d6"><span>' + (i + 1) + " (" + t[0] + ')</span><span style="height:3px;border-radius:2px;background:' + g + '"></span><span style="opacity:.7;font-weight:400">' + label + "</span></div>";
-  }).join("");
-  top.parentNode.insertBefore(box, top.nextSibling);
-})();
