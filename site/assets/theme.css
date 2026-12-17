@@ -104,3 +104,8 @@
 .theme-cyb.team-blue .cyb-mist i { filter: blur(4px) hue-rotate(-95deg); }
 @media (prefers-reduced-motion: reduce) { .cyb-mist i { animation: none; } }
 @media print { .cyb-mist { display: none !important; } }
+
+/* Header text (eyebrows, small labels) takes the warm end of the gradient (#fc4db7), so the page
+   is not all one pink. Blue team keeps its own colors. */
+.theme-cyb:not(.team-blue) .eyebrow, .theme-cyb:not(.team-blue) .live-tag, .theme-cyb:not(.team-blue) .card.accent .panel-bar, .theme-cyb:not(.team-blue) .section-head .eyebrow::before, .theme-cyb:not(.team-blue) details.lesson summary .num { color: #fc4db7; }
+.theme-cyb:not(.team-blue) .live-tag::before { background: #fc4db7; }
