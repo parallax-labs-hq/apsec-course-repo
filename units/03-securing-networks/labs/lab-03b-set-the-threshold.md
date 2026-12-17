@@ -28,7 +28,7 @@ Students explain what an AI detection score means, choose an alert threshold for
 
 **Part B · Choose and defend (Days 1–2)**
 
-4. Run `python threshold_lab.py table`, or use the printed table with the answer column revealed.
+4. Your teacher gives you the full events file. Run `python threshold_lab.py table`, or use the printed table with the answer column revealed.
 5. Your organization card (from the teacher) is one of: a hospital with a 24/7 security team; a small business with one part-time IT person; a school district at night with no staff on duty. Choose a threshold.
 6. Report the alerts, attacks caught, attacks missed and false alarms at your threshold.
 7. Defend the choice: the cost of a missed attack vs. the cost of alert fatigue for **this** organization. Which other control would you add to cover what the threshold misses (for example, a signature-based NIDS, Lesson 3.5)?
@@ -42,3 +42,7 @@ Students explain what an AI detection score means, choose an alert threshold for
 ## Assessment
 
 Score with the **SEC-5 rubric**. **Proficient:** explains probabilistic detection scores, sets a threshold for a scenario, counts the missed attacks and false alarms, and defends the choice. **Advanced:** recommends different thresholds for different assets or times.
+
+## Teacher notes
+
+The data files, the script that makes them and the expected-output key are on the [instructor site](https://instructor.parallax-labs.org/apsec/lab-03b-threshold/) (sign-in required).

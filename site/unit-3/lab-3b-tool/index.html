@@ -72,50 +72,41 @@
         <h1>Lab 3B Tool: Threshold Lab</h1>
         
       </header>
-      <article class="prose"><p>A short Python script for <a href="/unit-3/lab-3b/">Lab 3B</a>. It runs offline on a lab computer. It uses a file of 200 made-up network events, each scored by an AI detection model with a probability of being malicious, and counts what happens at the threshold you choose.</p>
-<p><strong>Setup (teacher):</strong> Python 3 (no extra packages). Save the script and run <code>python threshold_lab.py make</code> once to create <code>scored_events.csv</code>. The file includes the answer column (<code>actually_malicious</code>). For the student version, give students only the event and score columns for Part A, and reveal the full file in Part B.</p>
+      <article class="prose"><p>A short Python script for <a href="/unit-3/lab-3b/">Lab 3B</a>. It runs offline on a lab computer. It reads <code>scored_events.csv</code>, a file of 200 made-up network events that an AI detection model scored with a probability of being malicious, and counts what happens at the threshold you choose.</p>
+<p>You need Python 3 (no extra packages). Your teacher gives you <code>scored_events.csv</code>. Save it in the same folder as the script.</p>
+<ul>
+<li><strong>Part A:</strong> the file has only the event and its score, so the script counts how many alerts a threshold raises.</li>
+<li><strong>Part B:</strong> your teacher gives you the full file, which also says which events were real attacks. Now the script also counts attacks caught, attacks missed and false alarms.</li>
+</ul>
 <pre><code class="language-python">&quot;&quot;&quot;threshold_lab.py: practice choosing an alert threshold for AI threat detection (Lab 3B).
 
 An AI detection model has scored 200 made-up network events with a probability
 that each is malicious (0.00 to 1.00). This script counts, for a threshold you
-choose, how many real attacks you would catch or miss and how many harmless
-events would raise false alarms.
+choose, how many alerts you would get. Once your file says which events were
+real attacks (Part B), it also counts attacks caught, attacks missed and
+harmless events that raise false alarms.
 
 Usage:
-  python threshold_lab.py make          # create scored_events.csv (teacher, once)
   python threshold_lab.py 0.70          # try a threshold
   python threshold_lab.py table         # compare thresholds 0.10 to 0.90
 &quot;&quot;&quot;
 import csv
-import random
 import sys
 
 FILE = &quot;scored_events.csv&quot;
 
 
-def make():
-    random.seed(11)
-    rows = []
-    for i in range(1, 201):
-        malicious = i % 10 == 0  # 20 real attacks among 200 events
-        if malicious:
-            score = min(0.99, max(0.05, random.gauss(0.78, 0.15)))
-        else:
-            score = min(0.95, max(0.01, random.gauss(0.22, 0.15)))
-        rows.append({&quot;event&quot;: f&quot;E{i:03d}&quot;, &quot;ai_score&quot;: round(score, 2),
-                     &quot;actually_malicious&quot;: &quot;yes&quot; if malicious else &quot;no&quot;})
-    with open(FILE, &quot;w&quot;, newline=&quot;&quot;) as f:
-        w = csv.DictWriter(f, fieldnames=[&quot;event&quot;, &quot;ai_score&quot;, &quot;actually_malicious&quot;])
-        w.writeheader()
-        w.writerows(rows)
-    print(f&quot;wrote {FILE}: 200 events, 20 real attacks&quot;)
-
-
-def counts(threshold):
-    caught = missed = false_alarms = quiet = 0
+def load():
     with open(FILE) as f:
-        for r in csv.DictReader(f):
-            alert = float(r[&quot;ai_score&quot;]) &gt;= threshold
+        return list(csv.DictReader(f))
+
+
+def counts(rows, threshold):
+    alerts = caught = missed = false_alarms = 0
+    for r in rows:
+        alert = float(r[&quot;ai_score&quot;]) &gt;= threshold
+        alerts += alert
+        if &quot;actually_malicious&quot; in r:
             bad = r[&quot;actually_malicious&quot;] == &quot;yes&quot;
             if alert and bad:
                 caught += 1
@@ -123,25 +114,29 @@ def counts(threshold):
                 missed += 1
             elif alert:
                 false_alarms += 1
-            else:
-                quiet += 1
-    return caught, missed, false_alarms, quiet
+    return alerts, caught, missed, false_alarms
 
 
 if __name__ == &quot;__main__&quot;:
+    rows = load()
+    answers = &quot;actually_malicious&quot; in rows[0]
     arg = sys.argv[1] if len(sys.argv) &gt; 1 else &quot;table&quot;
-    if arg == &quot;make&quot;:
-        make()
-    elif arg == &quot;table&quot;:
-        print(&quot;threshold  alerts  caught  missed  false_alarms&quot;)
+    if arg == &quot;table&quot;:
+        print(&quot;threshold  alerts&quot; + (&quot;  caught  missed  false_alarms&quot; if answers else &quot;&quot;))
         for t in [x / 10 for x in range(1, 10)]:
-            c, m, fa, _ = counts(t)
-            print(f&quot;   {t:.1f}      {c + fa:4}    {c:4}    {m:4}      {fa:4}&quot;)
+            a, c, m, fa = counts(rows, t)
+            line = f&quot;   {t:.1f}      {a:4}&quot;
+            if answers:
+                line += f&quot;    {c:4}    {m:4}      {fa:4}&quot;
+            print(line)
     else:
         t = float(arg)
-        c, m, fa, q = counts(t)
-        print(f&quot;threshold {t:.2f}: {c + fa} alerts -&gt; {c} real attacks caught, &quot;
-              f&quot;{m} missed, {fa} false alarms ({q} harmless events correctly quiet)&quot;)
+        a, c, m, fa = counts(rows, t)
+        if answers:
+            print(f&quot;threshold {t:.2f}: {a} alerts -&gt; {c} real attacks caught, &quot;
+                  f&quot;{m} missed, {fa} false alarms&quot;)
+        else:
+            print(f&quot;threshold {t:.2f}: {a} alerts out of {len(rows)} events&quot;)
 </code></pre>
 </article>
     </main>
