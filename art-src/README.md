@@ -11,3 +11,4 @@ here untouched so any edit can be redone. Not published to the site.
 | originals/analyst-desk-pink-05.png | site-src/assets/art/card-handouts.webp (16:9 crop, 1280x720 q72) |
 | originals/briefing-room-authorized-pink-07.png | site-src/assets/art/card-start.webp (16:9 crop, 1280x720 q72) |
 | originals/red-team-tool-case-pink-01.png | site-src/assets/art/card-tools.webp (16:9 crop, 1280x720 q72) |
+| originals/apcyb-title-pink.png | site-src/assets/art/title.webp (cut to content, scaled to the AP Networking letter height, 270 px tall, no squeeze) |
