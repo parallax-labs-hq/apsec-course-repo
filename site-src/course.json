@@ -5,7 +5,7 @@
   "curriculum": "https://parallax-labs.org/ai-edu/ap-cybersecurity-course/",
   "aiEd": "https://parallax-labs.org/ai-edu/",
   "velaCourse": "apcyb",
-  "kindsNote": "**Labs** are short skill drills (2 to 3 periods, one skill, often where an AI skill is scored). **Projects** are week-long team scenarios with a client, a mission and a deliverable. **Vela projects** are multi-phase missions on the Vela SOC platform.",
+  "kindsNote": "**Labs** are short skill drills (2 to 3 periods, one skill, often where an AI skill is scored). **Projects** are week-long team scenarios with a client, a mission and a deliverable. **Campaigns** are multi-phase missions on the Vela SOC platform.",
   "theme": "cyb",
   "lean": "--lean: #f472d0; --lean-2: #f43f5e; --lean-gradient: linear-gradient(90deg, #f472d0, #f43f5e);",
   "icons": {"tools": "secure", "labs": "terminal"},
@@ -24,7 +24,7 @@
   ],
   "handoutsCard": "AI-use log, finding verification log, risk report template.",
   "tools": {
-    "title": "Tools and Vela labs",
+    "title": "Tools and campaigns",
     "card": "The lab platform, analyst tools and the Vela SOC labs.",
     "lede": "What you work with in the lab, with official links only. Install software only on devices your teacher approves.",
     "equipment": { "file": "course-guide/lab-platform.md", "keep": ["Parts"] },
