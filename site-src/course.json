@@ -7,7 +7,7 @@
   "velaCourse": "apcyb",
   "kindsNote": "**Labs** are short skill drills (2 to 3 periods, one skill, often where an AI skill is scored). **Projects** are week-long team scenarios with a client, a mission and a deliverable. **Campaigns** are multi-phase missions on the Vela SOC platform.",
   "theme": "cyb",
-  "lean": "--lean: #f831f7; --lean-2: #fe7ffe; --lean-gradient: linear-gradient(90deg, #c95cf0, #f831f7 70%, #f4407a);",
+  "lean": "--lean: #f831f7; --lean-2: #fe7ffe; --lean-gradient: linear-gradient(90deg, #dc46f4, #f831f7 60%, #fb3fae);",
   "icons": {"tools": "secure", "labs": "terminal"},
   "eyebrow": "Student site · Digital Technology pathway, course 3",
   "lede": "Everything you need for AP Cybersecurity in one place: units, labs, projects, handouts and tools. Find, stop and detect attacks, only on lab systems the class owns.",
