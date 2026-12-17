@@ -11,7 +11,9 @@ here untouched so any edit can be redone. Not published to the site.
 | originals/analyst-desk-pink-05.png | site-src/assets/art/card-handouts.webp (16:9 crop, 1280x720 q72) |
 | originals/briefing-room-authorized-pink-07.png | site-src/assets/art/card-start.webp (16:9 crop, 1280x720 q72) |
 | originals/red-team-tool-case-pink-01.png | site-src/assets/art/card-tools.webp (16:9 crop, 1280x720 q72) |
-| originals/apcyb-title-locks-noglow.png | site-src/assets/art/title.webp since 2026-12-17 20:42Z (no-glow version; already transparent; Gemini mark erased, cut to content, letter band scaled to 226 px on a 270 px canvas, no squeeze) |
+| originals/apcyb-title-locks-purple-bottom.png | site-src/assets/art/title.webp since 2026-12-17 20:50Z (redo: pink top fading to purple at the bottom; same recipe) |
+| originals/apcyb-title-locks-pink-bottom.png | alternate redo (purple top, pink bottom), not used |
+| originals/apcyb-title-locks-noglow.png | used 20:42-20:50Z (no-glow version; already transparent; Gemini mark erased, cut to content, letter band scaled to 226 px on a 270 px canvas, no squeeze) |
 | originals/apcyb-title-locks.png | glow version, used 20:40-20:42Z (kept) |
 | originals/apcyb-title-pink.png | previous title.webp (replaced 2026-12-17; kept in git history) |
 | originals/vault-defender-pink-06.png | site-src/assets/art/unit-5.webp (16:9 crop, 1280x720 q72) |
