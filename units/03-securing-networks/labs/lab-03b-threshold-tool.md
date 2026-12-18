@@ -68,3 +68,7 @@ if __name__ == "__main__":
         else:
             print(f"threshold {t:.2f}: {a} alerts out of {len(rows)} events")
 ```
+
+## Teacher notes
+
+**Answer key:** sample answers and rubric-level samples for this lab are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u3-lab3b) (sign-in required).

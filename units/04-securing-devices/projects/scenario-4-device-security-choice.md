@@ -35,3 +35,7 @@ Choose one College Board scenario:
 - **Scenario checklist** (the College Board deliverable).
 - **Free-response practice**, scored with the College Board's published scoring approach for the exam (see AP Classroom).
 - SEC-1 and SEC-4 evidence.
+
+## Teacher notes
+
+**Answer key:** sample answers and rubric-level samples for this scenario are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u4-s4) (sign-in required).

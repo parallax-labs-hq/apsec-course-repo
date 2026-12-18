@@ -49,4 +49,6 @@ Logs are printed with line numbers. Students can filter in a spreadsheet instead
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u4-4) (sign-in required).
+
 Build each log file so every pattern has clear evidence plus one ambiguous case. Discuss the ambiguous case in terms of thresholds (SEC-5).

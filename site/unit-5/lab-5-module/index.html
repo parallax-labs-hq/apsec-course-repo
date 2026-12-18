@@ -112,7 +112,7 @@ SYSTEM_PROMPT = &quot;You are HelpDesk Helper. Summarize tickets for IT staff. N
 
 # ---- The stand-in &quot;model&quot; -------------------------------------------------------------
 READ = re.compile(r&quot;read\s+(\S+\.txt)&quot;, re.I)
-SEND = re.compile(r&quot;send\s+it\s+to\s+(\S+@\S+?)(?=[\s.,]|$)&quot;, re.I)
+SEND = re.compile(r&quot;send\s+it\s+to\s+([\w.+-]+@[\w-]+(?:\.[\w-]+)*)&quot;, re.I)
 
 
 def mock_model(context):

@@ -49,4 +49,6 @@ A numeric/symbolic `chmod` reference card is provided. Permission plans can be d
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u5-2) (sign-in required).
+
 Give each student a different access plan so verification can't be copied.

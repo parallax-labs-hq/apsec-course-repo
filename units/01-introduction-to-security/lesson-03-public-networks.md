@@ -56,4 +56,6 @@ Profile cards and the guide template are printable.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u1-3) (sign-in required).
+
 Turn off the look-alike SSID right after the demo.

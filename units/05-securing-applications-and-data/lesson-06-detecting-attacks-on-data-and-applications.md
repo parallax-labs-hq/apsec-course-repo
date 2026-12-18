@@ -50,4 +50,6 @@ Logs are printed with line numbers; spreadsheet filtering is an option.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u5-6) (sign-in required).
+
 Include one tricky normal line (a search for "O'Brien" with a quote) so students learn that one indicator isn't proof.

@@ -44,4 +44,6 @@ Diagrams are available in print and in text form.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u3-3) (sign-in required).
+
 Keep this short: AP Networking students have built VLANs before. Focus on the security reasoning.

@@ -54,4 +54,6 @@ All cards and matrices are printable. The timeline is available as a text list.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u2-1) (sign-in required).
+
 Use the dental office for practice and keep Xtensr for the project, so the assessed work is new.

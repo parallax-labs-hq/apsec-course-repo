@@ -58,4 +58,6 @@ The rule list and logs are printable.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u1-5) (sign-in required).
+
 Plant one rule that allows everything from any source, and one rule that's shadowed by an earlier rule. These are the same issue types students meet again in the Unit 3 firewall-review lab.

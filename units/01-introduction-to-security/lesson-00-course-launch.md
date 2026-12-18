@@ -56,4 +56,6 @@ All documents are printable and screen-reader friendly.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u1-0) (sign-in required).
+
 Keep the agreements on file. Revisit the three rules at the start of every hands-on lab: one minute, every time.

@@ -37,3 +37,7 @@ Choose one College Board scenario:
 - **Lab proof:** the design works as claimed.
 - **SEC-1 and SEC-6 evidence** (scored on the rubrics if the team's Unit 2 or Unit 6 evidence needs support).
 - **Team skills** (4.A–4.D).
+
+## Teacher notes
+
+**Answer key:** sample answers and rubric-level samples for this scenario are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u3-s3) (sign-in required).

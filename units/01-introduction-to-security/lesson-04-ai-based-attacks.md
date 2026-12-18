@@ -71,4 +71,6 @@ Audio clips come with transcripts. Message samples are printable.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u1-4) (sign-in required).
+
 Make the synthetic voice clip ahead of time with a fictional name and script, and keep it in the class folder. Don't use any real person's voice.

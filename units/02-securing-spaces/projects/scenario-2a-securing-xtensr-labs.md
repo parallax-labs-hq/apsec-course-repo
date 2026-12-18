@@ -47,3 +47,7 @@ Write it up as a **risk report**, using the [risk report template](../../../hand
 - **SEC-1 rubric:** Proficient means threats and solutions are identified, evaluated and documented with and without AI, the report shows what each caught or missed, and AI is used productively in the team's work.
 - **Report checklist:** vulnerabilities, risk ratings with evidence, layered controls, monitoring placement, residual risk.
 - **Team skills** (4.A–4.D).
+
+## Teacher notes
+
+**Answer key:** sample answers and rubric-level samples for this scenario are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u2-s2a) (sign-in required).

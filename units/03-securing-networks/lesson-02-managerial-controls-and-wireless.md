@@ -46,4 +46,6 @@ Policy templates and configuration checklists are printable.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u3-2) (sign-in required).
+
 Exact menus depend on the RouterOS version and wireless package. Test the walkthrough on your hardware first. Students who took AP Networking will recognize these steps; push them on the policy reasoning.

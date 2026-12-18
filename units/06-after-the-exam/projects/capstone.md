@@ -28,3 +28,7 @@ All demos run on the class lab equipment and virtual lab, under the lab agreemen
 ## Scoring
 
 - Plan coverage and quality (risk, controls, detection), the demo, and the AI targets the team chose (scored with their rubrics).
+
+## Teacher notes
+
+**Answer key:** sample answers and rubric-level samples for this capstone are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u6-cap) (sign-in required).

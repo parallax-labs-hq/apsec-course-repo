@@ -46,4 +46,6 @@ Floor plans are available in large print and as tactile versions, and photo card
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u2-2) (sign-in required).
+
 Physical access can bypass technical controls (EK 2.2.C). Connect this to the USB and plug-in device risks in Unit 4.

@@ -42,4 +42,6 @@ Command cards; the padlock model works without devices.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u5-4) (sign-in required).
+
 Private keys stay in each student's lab account and are deleted at the end of the unit.

@@ -41,4 +41,6 @@ A command reference card. The keyspace activity works with a calculator.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u5-3) (sign-in required).
+
 Students use made-up files and class-practice passwords only, never a real password.

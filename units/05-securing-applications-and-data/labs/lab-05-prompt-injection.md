@@ -44,6 +44,8 @@ The Part C security note, scored with the SEC-3 rubric. Evidence: an accurate ex
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lab are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u5-lab5) (sign-in required).
+
 - **Local model setup:** a small helpdesk page on the lab server sends a system prompt, the staff request and the ticket to the local model, and exposes two harmless tools (read a file from a fake folder, write to an internal outbox). Configure the three controls as switches.
 - Results on a real model vary. Treat that as part of the lesson: you can't test your way to "the model will never follow injected text," so limit what the app can do.
 - The [lab platform](../../../course-guide/lab-platform.md) page covers the local model server.

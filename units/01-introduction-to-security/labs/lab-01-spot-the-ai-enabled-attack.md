@@ -21,6 +21,8 @@ Students review a set of messages, recordings and events from a fictional compan
 
 ## Setup (teacher)
 
+**Answer key:** sample answers and rubric-level samples for this lab are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u1-lab1) (sign-in required).
+
 Prepare an evidence packet for a fictional company, *Harbor Supply Co.*, with 10–12 items:
 
 - 4 emails: 2 AI-written phishing messages (perfect grammar, personalized from the company's public profile), 1 ordinary phishing message, 1 legitimate message

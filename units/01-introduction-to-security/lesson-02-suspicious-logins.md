@@ -56,4 +56,6 @@ Logs are printed with highlighted columns. A tactile timeline is available.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u1-2) (sign-in required).
+
 Keep the dictionary discussion at the concept level. Students don't build or run guessing tools in this lesson.

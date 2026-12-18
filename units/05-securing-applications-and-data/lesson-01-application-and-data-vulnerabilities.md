@@ -51,4 +51,6 @@ Cards and traces are printable. Each demo also comes as annotated screenshots.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u5-1) (sign-in required).
+
 Each attack is paired with the defense that stops it (input validation and parameterized queries, output encoding, bounds checking, path checks). Lesson 5.5 returns to these.

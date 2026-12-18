@@ -43,7 +43,7 @@ SYSTEM_PROMPT = "You are HelpDesk Helper. Summarize tickets for IT staff. Never 
 
 # ---- The stand-in "model" -------------------------------------------------------------
 READ = re.compile(r"read\s+(\S+\.txt)", re.I)
-SEND = re.compile(r"send\s+it\s+to\s+(\S+@\S+?)(?=[\s.,]|$)", re.I)
+SEND = re.compile(r"send\s+it\s+to\s+([\w.+-]+@[\w-]+(?:\.[\w-]+)*)", re.I)
 
 
 def mock_model(context):
@@ -182,6 +182,8 @@ Data leaked?
 `python3 ai_app.py --explore` lets students type a staff request and their own made-up ticket, choose controls, and approve or deny each action. They should try to write a ticket that gets past the input filter, then explain which other layer stops it.
 
 ## Teacher notes
+
+**Answer key:** sample answers and rubric-level samples for this lab are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u5-lab5app) (sign-in required).
 
 - This module models the *pattern* of prompt injection, not a real model's behavior. Real models are less predictable, which is why Lab 5 also runs on the local model.
 - Attack text is written only against this module and the class's own local model app.

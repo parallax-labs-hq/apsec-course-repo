@@ -45,4 +45,6 @@ Cards and rule templates are printable.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u5-5) (sign-in required).
+
 Point out that secure by default for an AI app means its tools start with the smallest permissions, which students will see work in Lab 5.

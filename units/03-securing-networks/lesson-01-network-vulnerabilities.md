@@ -50,4 +50,6 @@ Diagrams have text descriptions. Scanner reports are printed with highlights.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u3-1) (sign-in required).
+
 Reset the target VM snapshot after each class's scan.

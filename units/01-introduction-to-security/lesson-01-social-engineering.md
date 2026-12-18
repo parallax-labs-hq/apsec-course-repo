@@ -56,4 +56,6 @@ Messages are printed in large type, with screen-reader text versions.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u1-1) (sign-in required).
+
 Keep examples free of real brands and logos, so students learn the tactics rather than the look of one company.

@@ -51,4 +51,6 @@ The demo output is printed. Policy steps come as a checklist.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u4-2) (sign-in required).
+
 Emphasize defenses: long unique passphrases, password managers, MFA, salted slow hashes, and lockouts against online attacks.

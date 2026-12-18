@@ -50,4 +50,6 @@ Rule templates and the puzzle are printable. Students can talk through rule logi
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u3-4) (sign-in required).
+
 Snapshot every team VM before Day 4. Lockouts happen, and a restore takes seconds.

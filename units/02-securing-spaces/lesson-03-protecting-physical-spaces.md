@@ -42,4 +42,6 @@ Policy templates are printable.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u2-3) (sign-in required).
+
 Keep the privacy discussion focused on the system and the policy, not on any school's real cameras or real students.

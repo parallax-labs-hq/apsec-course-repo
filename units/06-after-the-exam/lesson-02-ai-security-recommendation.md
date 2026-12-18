@@ -38,3 +38,7 @@ Each team writes a recommendation to a made-up organization: either whether to a
 ## Assessment
 
 The written recommendation, scored with the SEC-6 rubric.
+
+## Teacher notes
+
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u6-2) (sign-in required).

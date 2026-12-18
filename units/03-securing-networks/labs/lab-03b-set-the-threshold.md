@@ -45,4 +45,6 @@ Score with the **SEC-5 rubric**. **Proficient:** explains probabilistic detectio
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lab are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u3-lab3b) (sign-in required).
+
 The data files, the script that makes them and the expected-output key are on the [instructor site](https://instructor.parallax-labs.org/apsec/lab-03b-threshold/) (sign-in required).

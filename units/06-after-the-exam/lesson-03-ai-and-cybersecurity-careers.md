@@ -36,5 +36,7 @@ The career plan, scored with the SEC-7 rubric.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u6-3) (sign-in required).
+
 - Check each source for updates and fill in a "last verified" date before using it. Labor data and framework versions change.
 - Present credentials and programs as options, never as endorsements of one provider.

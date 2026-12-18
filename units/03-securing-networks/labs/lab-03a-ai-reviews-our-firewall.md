@@ -21,6 +21,8 @@ Students have AI review a firewall rule set, verify every finding on lab equipme
 
 ## Setup (teacher)
 
+**Answer key:** sample answers and rubric-level samples for this lab are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u3-lab3a) (sign-in required).
+
 Prepare a made-up RouterOS firewall rule set for a small lab network (a server segment, a staff segment, a guest segment) with **5 planted issues:**
 
 1. An "allow everything from anywhere" rule above the specific rules (it shadows them)

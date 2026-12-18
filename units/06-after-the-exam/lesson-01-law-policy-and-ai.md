@@ -41,4 +41,6 @@ All summaries and cards are printable.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u6-1) (sign-in required).
+
 Keep the legal content at the level of "what the law protects and why." This is not legal advice. Verify each summary against its official source before teaching and record the date.

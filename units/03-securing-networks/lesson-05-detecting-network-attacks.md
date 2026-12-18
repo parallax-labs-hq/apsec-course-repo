@@ -51,4 +51,6 @@ Capture excerpts are printed with highlighted packets. Students can pair-read th
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u3-5) (sign-in required).
+
 Record the captures ahead of time on the isolated lab. Students don't generate attack traffic.

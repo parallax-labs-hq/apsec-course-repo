@@ -49,4 +49,6 @@ Case files and cards are printable. The inspection steps come as a written check
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u4-1) (sign-in required).
+
 Snapshot the target VM. Students' inspection commands are read-only. Any "fixing" waits for Lesson 4.3.

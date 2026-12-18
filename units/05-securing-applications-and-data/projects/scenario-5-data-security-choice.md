@@ -32,3 +32,7 @@ Lab VMs only, with made-up staff, folders and messages. Private keys stay in lab
 
 - **Scenario checklist** (the College Board deliverable).
 - SEC-1 evidence (the comparison section).
+
+## Teacher notes
+
+**Answer key:** sample answers and rubric-level samples for this scenario are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u5-s5) (sign-in required).

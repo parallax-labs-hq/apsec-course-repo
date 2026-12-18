@@ -62,6 +62,8 @@ Unsalted, *avery* and *casey* have the same hash (they share a password), and th
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lab are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u4-hash) (sign-in required).
+
 - SHA-256 is used here because it's easy to see. Real systems store passwords with **slow, salted password-hashing functions** designed to make offline guessing expensive. Mention this so students don't think plain SHA-256 is enough.
 - Students don't run password-cracking tools against any real account or system. The "table" is five made-up common passwords.
 - Compare hashes with `sha256sum` (Linux) or `Get-FileHash` (PowerShell) on a made-up text file. The same tools come back for file integrity in Lesson 5.6.

@@ -46,4 +46,6 @@ Logs are printed with column guides. Floor plans are in large print.
 
 ## Teacher notes
 
+**Answer key:** sample answers and rubric-level samples for this lesson are on the [instructor site](https://instructor.parallax-labs.org/apsec/#u2-4) (sign-in required).
+
 This lesson's log-reading skill comes back with network logs (3.5), device logs (4.4) and application logs (5.6).
